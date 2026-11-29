@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd">
-  <responseDate>2026-11-24T08:58:37Z</responseDate>
+  <responseDate>2026-11-29T04:38:21Z</responseDate>
   <request verb="ListRecords" metadataPrefix="oai_dc">https://constraintsystemsinstitute.org/oai.xml</request>
   <ListRecords>
       <record>
@@ -1603,6 +1603,21 @@
             <dc:date>2026-11-23</dc:date>
             <dc:type>Text</dc:type>
             <dc:identifier>https://constraintsystemsinstitute.org/papers/causal-scale-and-the-meaning-of-cosmic-expansion/</dc:identifier>
+            <dc:language>en</dc:language>
+          </oai_dc:dc>
+        </metadata>
+      </record>
+      <record>
+        <header><identifier>oai:constraintsystemsinstitute.org:from-constraint-fields-to-quantum-field-algebras</identifier><datestamp>2026-11-29</datestamp></header>
+        <metadata>
+          <oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+            <dc:title>From Constraint Fields to Quantum Field Algebras: Necessity on an Occupied Source</dc:title>
+            <dc:creator>Amos Jay Maley</dc:creator>
+            <dc:subject>AASC, constraint field theory, quantum field theory, QFT, operator algebras, lattice gauge theory, gauge–Higgs, Wilson loops, source faithfulness</dc:subject>
+            <dc:description>What fixes the algebra of a quantum field? In AASC, the physical source comes first: its constraints specify which operations and calibrated comparisons must be preserved. Where those comparisons are sufficiently complete, the paper proves that they determine the operator algebra on the part of the system they probe.</dc:description>
+            <dc:date>2026-11-29</dc:date>
+            <dc:type>Text</dc:type>
+            <dc:identifier>https://constraintsystemsinstitute.org/papers/from-constraint-fields-to-quantum-field-algebras/</dc:identifier>
             <dc:language>en</dc:language>
           </oai_dc:dc>
         </metadata>

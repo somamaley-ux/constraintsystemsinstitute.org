@@ -6708,5 +6708,35 @@
       "Time and cosmology"
     ],
     "research_groups": []
+  },
+  {
+    "work_id": "csi:work:from-constraint-fields-to-quantum-field-algebras",
+    "title": "From Constraint Fields to Quantum Field Algebras",
+    "subtitle": "Necessity on an Occupied Source",
+    "doi": null,
+    "url": "https://constraintsystemsinstitute.org/papers/from-constraint-fields-to-quantum-field-algebras/",
+    "slug": "from-constraint-fields-to-quantum-field-algebras",
+    "date": "2026-11-29",
+    "date_precision": "institute_release",
+    "updated_date": "2026-11-29",
+    "scholar_date": "2026/11/29",
+    "context": "Featured Institute manuscripts",
+    "description": "What fixes the algebra of a quantum field? In AASC, the physical source comes first: its constraints specify which operations and calibrated comparisons must be preserved. Where those comparisons are sufficiently complete, the paper proves that they determine the operator algebra on the part of the system they probe.",
+    "keywords": "AASC, constraint field theory, quantum field theory, QFT, operator algebras, lattice gauge theory, gauge–Higgs, Wilson loops, source faithfulness",
+    "preferred_edition": {
+      "pdf_url": "https://constraintsystemsinstitute.org/manuscripts/sha256-797d24030d0ae32d32530cabc0b2b7a223068255a195edae87b15029c7ad6554/manuscript.pdf",
+      "doi": null,
+      "publisher_publication_date": null,
+      "publication_status": "institute_manuscript",
+      "sha256": "797d24030d0ae32d32530cabc0b2b7a223068255a195edae87b15029c7ad6554",
+      "pages": 224
+    },
+    "reading_edition_label": "Institute reading edition",
+    "repository_layout": "current-paper-with-collapsed-history",
+    "subjects": [
+      "Gravity and quantum dynamics",
+      "Standard Model"
+    ],
+    "research_groups": []
   }
 ]
