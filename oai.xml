@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd">
-  <responseDate>2026-11-29T04:38:21Z</responseDate>
+  <responseDate>2026-11-29T04:48:45Z</responseDate>
   <request verb="ListRecords" metadataPrefix="oai_dc">https://constraintsystemsinstitute.org/oai.xml</request>
   <ListRecords>
       <record>
@@ -1559,6 +1559,7 @@
             <dc:type>Text</dc:type>
             <dc:identifier>https://constraintsystemsinstitute.org/papers/aasc-constraint-field-theory/</dc:identifier>
             <dc:language>en</dc:language>
+            <dc:identifier>https://doi.org/10.5281/zenodo.24395842</dc:identifier>
           </oai_dc:dc>
         </metadata>
       </record>
@@ -1589,6 +1590,7 @@
             <dc:type>Text</dc:type>
             <dc:identifier>https://constraintsystemsinstitute.org/papers/charge-rotation-and-weak-response-on-one-electroweak-source/</dc:identifier>
             <dc:language>en</dc:language>
+            <dc:identifier>https://doi.org/10.5281/zenodo.24437748</dc:identifier>
           </oai_dc:dc>
         </metadata>
       </record>
@@ -1619,6 +1621,7 @@
             <dc:type>Text</dc:type>
             <dc:identifier>https://constraintsystemsinstitute.org/papers/from-constraint-fields-to-quantum-field-algebras/</dc:identifier>
             <dc:language>en</dc:language>
+            <dc:identifier>https://doi.org/10.5281/zenodo.24642254</dc:identifier>
           </oai_dc:dc>
         </metadata>
       </record>

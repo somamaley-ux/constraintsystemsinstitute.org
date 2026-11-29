@@ -6586,22 +6586,22 @@
     "work_id": "csi:work:aasc-constraint-field-theory",
     "title": "AASC Constraint Field Theory",
     "subtitle": "Structural Unification in an Admissible Interior",
-    "doi": null,
+    "doi": "10.5281/zenodo.24394167",
     "url": "https://constraintsystemsinstitute.org/papers/aasc-constraint-field-theory/",
     "slug": "aasc-constraint-field-theory",
     "date": "2026-11-20",
     "date_precision": "manuscript_cover",
     "updated_date": "2026-11-23",
-    "scholar_date": "2026/11/23",
+    "scholar_date": "2026/11/20",
     "context": "Recent Institute manuscripts",
     "description": "What must a physical domain retain for its tests and continuations to remain faithful? The paper constructs a minimal carrier for exact replay and tests it in fixed-spatial-cutoff Einstein–Schrödinger models.",
     "keywords": "AASC, constraint field theory, exact replay, structural unification, Einstein–Schrödinger dynamics, Klein–Gordon, pressure, admissible interior",
     "preferred_edition": {
       "pdf_url": "https://constraintsystemsinstitute.org/manuscripts/sha256-a7cc0b923e7a0671bdfd1bdcb454a9e05b4ea1c0434870bd0c56585caed65950/manuscript.pdf",
-      "doi": null,
+      "doi": "10.5281/zenodo.24395842",
       "manuscript_date": "2026-11-20",
-      "publisher_publication_date": null,
-      "publication_status": "institute_manuscript",
+      "publisher_publication_date": "2026-11-20",
+      "publication_status": "published_on_zenodo",
       "sha256": "a7cc0b923e7a0671bdfd1bdcb454a9e05b4ea1c0434870bd0c56585caed65950",
       "pages": 84
     },
@@ -6612,7 +6612,9 @@
       "Foundations"
     ],
     "research_groups": [],
-    "external_index_url": "https://philpapers.org/rec/MALACF-2"
+    "external_index_url": "https://philpapers.org/rec/MALACF-2",
+    "doi_url": "https://doi.org/10.5281/zenodo.24394167",
+    "zenodo_record": "https://zenodo.org/records/24395842"
   },
   {
     "work_id": "csi:work:one-rotation-several-readings",
@@ -6676,7 +6678,19 @@
       "Measurement and entanglement"
     ],
     "research_groups": [],
-    "external_index_url": "https://philpapers.org/rec/MALCRA-5"
+    "external_index_url": "https://philpapers.org/rec/MALCRA-5",
+    "publication_records": [
+      {
+        "title": "Charge, Rotation, and Weak Response on One Electroweak Source",
+        "concept_doi": "10.5281/zenodo.24437747",
+        "exact_release_doi": "10.5281/zenodo.24437748",
+        "publisher_url": "https://zenodo.org/records/24437748",
+        "publisher_publication_date": "2026-11-22",
+        "metadata_url": "https://zenodo.org/api/records/24437748",
+        "sha256": "6f97064ae7bde8d4097fdb8e23f71a1f277812cf433eb172847a9593ed2e4042",
+        "edition_role": "publisher_copy"
+      }
+    ]
   },
   {
     "work_id": "csi:work:causal-scale-and-the-meaning-of-cosmic-expansion",
@@ -6708,12 +6722,12 @@
       "Time and cosmology"
     ],
     "research_groups": []
-  },
+  },
   {
     "work_id": "csi:work:from-constraint-fields-to-quantum-field-algebras",
     "title": "From Constraint Fields to Quantum Field Algebras",
     "subtitle": "Necessity on an Occupied Source",
-    "doi": null,
+    "doi": "10.5281/zenodo.24642253",
     "url": "https://constraintsystemsinstitute.org/papers/from-constraint-fields-to-quantum-field-algebras/",
     "slug": "from-constraint-fields-to-quantum-field-algebras",
     "date": "2026-11-29",
@@ -6725,9 +6739,9 @@
     "keywords": "AASC, constraint field theory, quantum field theory, QFT, operator algebras, lattice gauge theory, gauge–Higgs, Wilson loops, source faithfulness",
     "preferred_edition": {
       "pdf_url": "https://constraintsystemsinstitute.org/manuscripts/sha256-797d24030d0ae32d32530cabc0b2b7a223068255a195edae87b15029c7ad6554/manuscript.pdf",
-      "doi": null,
-      "publisher_publication_date": null,
-      "publication_status": "institute_manuscript",
+      "doi": "10.5281/zenodo.24642254",
+      "publisher_publication_date": "2026-11-29",
+      "publication_status": "published_on_zenodo",
       "sha256": "797d24030d0ae32d32530cabc0b2b7a223068255a195edae87b15029c7ad6554",
       "pages": 224
     },
@@ -6737,6 +6751,8 @@
       "Gravity and quantum dynamics",
       "Standard Model"
     ],
-    "research_groups": []
+    "research_groups": [],
+    "doi_url": "https://doi.org/10.5281/zenodo.24642253",
+    "zenodo_record": "https://zenodo.org/records/24642254"
   }
 ]
