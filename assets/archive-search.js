@@ -35,7 +35,7 @@
    const recordDois=[...(p.publication_records||[]).flatMap(record=>[record.concept_doi,record.exact_release_doi]),...(p.earlier_editions||[]).map(edition=>edition.doi)].filter(Boolean);
    const publisher=(p.publication_records||[]).find(record=>record.edition_role==='publisher_copy'&&doiLink(record.exact_release_doi));
    const doi=exact||publisher?.exact_release_doi||p.doi;
-   const label=(publisher&&!exact?'Zenodo copy: ':'DOI: ')+doi+(p.preferred_edition?.publication_status==='unpublished_on_zenodo'?' (unpublished update on site)':'');
+   const label=(publisher&&!exact?(publisher.applies_to_edition_sha256&&publisher.applies_to_edition_sha256!==p.preferred_edition?.sha256?'Earlier Zenodo edition: ':'Zenodo copy: '):'DOI: ')+doi+(p.preferred_edition?.publication_status==='unpublished_on_zenodo'?' (unpublished update on site)':'');
    const legacyLabel=(p.doi||(p.publication_records||[]).map(record=>record.concept_doi).join(' / ')||p.reading_edition_label||'Manuscript')+(p.preferred_edition?.publication_status==='unpublished_on_zenodo'?' · unpublished update':'');
    entries.set(p.work_id||p.doi||href,{href,title:p.title,label:doiLink(doi)?label:legacyLabel,doiHref:doiLink(doi),context:labels.join(' / '),subjects:labels,date:p.updated_date||p.preferred_edition?.publisher_publication_date||p.preferred_release?.publisher_publication_date||p.date,unavailable:!!p.release_status,search:normal(`${p.title} ${p.doi||''} ${exact||''} ${recordDois.join(' ')} ${p.url} ${p.keywords||''} ${p.description||''} ${labels.join(' ')} ${(p.research_groups||[]).join(' ')}`)});count++
   }

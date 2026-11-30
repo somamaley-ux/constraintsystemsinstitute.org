@@ -1641,13 +1641,13 @@
         </metadata>
       </record>
       <record>
-        <header><identifier>oai:constraintsystemsinstitute.org:einsteins-two-criteria-for-a-unified-field-theory</identifier><datestamp>2026-11-30</datestamp></header>
+        <header><identifier>oai:constraintsystemsinstitute.org:einsteins-two-criteria-for-a-unified-field-theory</identifier><datestamp>2026-12-01</datestamp></header>
         <metadata>
           <oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
-            <dc:title>Einstein’s Two Criteria for a Unified Field Theory: Constitutive and Dynamical Unity in AASC</dc:title>
+            <dc:title>Einstein’s Two Criteria for a Unified Field Theory: What an Occupied Gravity–Matter Source Can Identify</dc:title>
             <dc:creator>Amos Jay Maley</dc:creator>
             <dc:subject>Einstein, unified field theory, AASC, constraint field theory, constitutive unity, dynamical unity, Einstein–Schrödinger, variational coupling, first-response projection</dc:subject>
-            <dc:description>Einstein asked for unity of the field itself and of its dynamics. This paper examines both criteria in constraint-field terms: what a faithful description must retain, and when metric and quantum evolutions on the same source cannot be split into autonomous pieces.</dc:description>
+            <dc:description>On one regulated gravity–matter source, the metric and quantum continuations cannot be recombined independently without retaining their shared scale history. A five-scale test distinguishes four native generator responses from at most two for the massive scalar control and one for conformal photons. The result does not exclude separately invariant action terms.</dc:description>
             <dc:date>2026-11-30</dc:date>
             <dc:type>Text</dc:type>
             <dc:identifier>https://constraintsystemsinstitute.org/papers/einsteins-two-criteria-for-a-unified-field-theory/</dc:identifier>

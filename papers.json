@@ -6800,26 +6800,27 @@
   {
     "work_id": "csi:work:einsteins-two-criteria-for-a-unified-field-theory",
     "title": "Einstein’s Two Criteria for a Unified Field Theory",
-    "subtitle": "Constitutive and Dynamical Unity in AASC",
+    "subtitle": "What an Occupied Gravity–Matter Source Can Identify",
     "doi": null,
     "url": "https://constraintsystemsinstitute.org/papers/einsteins-two-criteria-for-a-unified-field-theory/",
     "slug": "einsteins-two-criteria-for-a-unified-field-theory",
     "date": "2026-11-30",
     "date_precision": "institute_release",
-    "updated_date": "2026-11-30",
-    "scholar_date": "2026/11/30",
+    "updated_date": "2026-12-01",
+    "scholar_date": "2026/12/01",
     "context": "Featured Institute manuscripts",
-    "description": "Einstein asked for unity of the field itself and of its dynamics. This paper examines both criteria in constraint-field terms: what a faithful description must retain, and when metric and quantum evolutions on the same source cannot be split into autonomous pieces.",
-    "keywords": "Einstein, unified field theory, AASC, constraint field theory, constitutive unity, dynamical unity, Einstein–Schrödinger, variational coupling, first-response projection",
+    "description": "On one regulated gravity–matter source, the metric and quantum continuations cannot be recombined independently without retaining their shared scale history. A five-scale test distinguishes four native generator responses from at most two for the massive scalar control and one for conformal photons. The result does not exclude separately invariant action terms.",
+    "keywords": "Einstein, unified field theory, AASC, constraint field theory, constitutive unity, dynamical unity, Einstein–Schrödinger, variational coupling, first-response projection, projective comparison, scale-response rank, bounded resolvent",
     "preferred_edition": {
-      "pdf_url": "https://constraintsystemsinstitute.org/manuscripts/sha256-dba4be337e0c51f080be8fb6e5a90da6d126e03ed3b38d8eaa2176a36479148b/manuscript.pdf",
+      "pdf_url": "https://constraintsystemsinstitute.org/manuscripts/sha256-91e07a8b40aef697dec23e4a881d30c55cc8b924947cfa42a949d729f7836451/manuscript.pdf",
       "doi": null,
       "publisher_publication_date": null,
       "publication_status": "institute_manuscript",
-      "sha256": "dba4be337e0c51f080be8fb6e5a90da6d126e03ed3b38d8eaa2176a36479148b",
-      "pages": 13
+      "sha256": "91e07a8b40aef697dec23e4a881d30c55cc8b924947cfa42a949d729f7836451",
+      "pages": 30,
+      "website_updated_date": "2026-12-01"
     },
-    "reading_edition_label": "Projection Edition",
+    "reading_edition_label": "Institute reference edition",
     "repository_layout": "current-paper-with-collapsed-history",
     "subjects": [
       "Gravity and quantum dynamics",
@@ -6831,11 +6832,26 @@
         "title": "Einstein’s Two Criteria for a Unified Field Theory",
         "concept_doi": "10.5281/zenodo.24682501",
         "exact_release_doi": "10.5281/zenodo.24682502",
+        "applies_to_edition_sha256": "dba4be337e0c51f080be8fb6e5a90da6d126e03ed3b38d8eaa2176a36479148b",
         "publisher_url": "https://zenodo.org/records/24682502",
         "publisher_publication_date": "2026-11-30",
         "metadata_url": "https://zenodo.org/api/records/24682502",
         "sha256": "8e3f9e9bdf5faa90e5ffa72e40169b7b1d4d342e36c68f7de13c82da1f2da093",
         "edition_role": "publisher_copy"
+      }
+    ],
+    "earlier_editions": [
+      {
+        "pdf_url": "https://constraintsystemsinstitute.org/manuscripts/sha256-dba4be337e0c51f080be8fb6e5a90da6d126e03ed3b38d8eaa2176a36479148b/manuscript.pdf",
+        "doi": null,
+        "publisher_publication_date": null,
+        "publication_status": "institute_manuscript",
+        "sha256": "dba4be337e0c51f080be8fb6e5a90da6d126e03ed3b38d8eaa2176a36479148b",
+        "pages": 13,
+        "edition_label": "Projection Edition",
+        "website_updated_date": "2026-11-30",
+        "edition_role": "collapsed_alternate_author_accepted",
+        "subtitle": "Constitutive and Dynamical Unity in AASC"
       }
     ]
   }

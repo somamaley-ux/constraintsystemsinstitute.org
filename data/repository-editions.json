@@ -3833,16 +3833,16 @@
       "work_id": "csi:work:einsteins-two-criteria-for-a-unified-field-theory",
       "work_doi": null,
       "exact_release_doi": null,
-      "title": "Einstein’s Two Criteria for a Unified Field Theory: Constitutive and Dynamical Unity in AASC",
-      "edition_label": "Projection Edition",
+      "title": "Einstein’s Two Criteria for a Unified Field Theory: What an Occupied Gravity–Matter Source Can Identify",
+      "edition_label": "Institute reference edition",
       "edition_role": "preferred_reading_edition",
       "publication_status": "institute_manuscript",
       "publisher_publication_date": null,
-      "website_updated_date": "2026-11-30",
-      "sha256": "dba4be337e0c51f080be8fb6e5a90da6d126e03ed3b38d8eaa2176a36479148b",
-      "bytes": 116080,
-      "pages": 13,
-      "pdf_url": "https://constraintsystemsinstitute.org/manuscripts/sha256-dba4be337e0c51f080be8fb6e5a90da6d126e03ed3b38d8eaa2176a36479148b/manuscript.pdf",
+      "website_updated_date": "2026-12-01",
+      "sha256": "91e07a8b40aef697dec23e4a881d30c55cc8b924947cfa42a949d729f7836451",
+      "bytes": 524740,
+      "pages": 30,
+      "pdf_url": "https://constraintsystemsinstitute.org/manuscripts/sha256-91e07a8b40aef697dec23e4a881d30c55cc8b924947cfa42a949d729f7836451/manuscript.pdf",
       "canonical_work_url": "https://constraintsystemsinstitute.org/papers/einsteins-two-criteria-for-a-unified-field-theory/",
       "publisher_url": null,
       "verification": "Exact author-supplied PDF hosted without alteration; SHA-256 recorded. No independent proof audit.",
@@ -3852,6 +3852,7 @@
           "title": "Einstein’s Two Criteria for a Unified Field Theory",
           "concept_doi": "10.5281/zenodo.24682501",
           "exact_release_doi": "10.5281/zenodo.24682502",
+          "applies_to_edition_sha256": "dba4be337e0c51f080be8fb6e5a90da6d126e03ed3b38d8eaa2176a36479148b",
           "publisher_url": "https://zenodo.org/records/24682502",
           "publisher_publication_date": "2026-11-30",
           "metadata_url": "https://zenodo.org/api/records/24682502",
@@ -4040,6 +4041,25 @@
     }
   ],
   "alternate_editions": [
+    {
+      "work_id": "csi:work:einsteins-two-criteria-for-a-unified-field-theory",
+      "work_doi": null,
+      "exact_release_doi": null,
+      "title": "Einstein’s Two Criteria for a Unified Field Theory: Constitutive and Dynamical Unity in AASC",
+      "edition_label": "Projection Edition",
+      "edition_role": "collapsed_alternate_author_accepted",
+      "publication_status": "institute_manuscript",
+      "publisher_publication_date": null,
+      "website_updated_date": "2026-11-30",
+      "sha256": "dba4be337e0c51f080be8fb6e5a90da6d126e03ed3b38d8eaa2176a36479148b",
+      "bytes": 116080,
+      "pages": 13,
+      "pdf_url": "https://constraintsystemsinstitute.org/manuscripts/sha256-dba4be337e0c51f080be8fb6e5a90da6d126e03ed3b38d8eaa2176a36479148b/manuscript.pdf",
+      "canonical_work_url": "https://constraintsystemsinstitute.org/papers/einsteins-two-criteria-for-a-unified-field-theory/",
+      "publisher_url": null,
+      "verification": "Exact author-supplied PDF hosted without alteration; SHA-256 recorded. No independent proof audit.",
+      "conversion": "Authoritative PDF; repository HTML is a reading overview."
+    },
     {
       "work_doi": "10.5281/zenodo.20034766",
       "exact_release_doi": "10.5281/zenodo.20034767",
@@ -4367,7 +4387,7 @@
       }
     }
   ],
-  "updated_utc": "2026-11-30T21:39:26Z",
+  "updated_utc": "2026-11-30T23:04:36Z",
   "preferred_reading_editions": {
     "10.5281/zenodo.20039309": "3aa37d699c266fd5a4cdc2a806c67ec162ae5066b4a9d38e5c3e2275bbbb9ea6",
     "10.5281/zenodo.20129504": "e225d6fb90b476980f246fbbd12b1406397da1c712c63d3989a282009e619de5",
@@ -4581,6 +4601,6 @@
     "10.5281/zenodo.19338549": "b8d9e0ac32cba2ada3e8936c2841fc0da5ede1d5161da307e4cd4cc0432fade8",
     "10.5281/zenodo.23466295": "b216200f4ad4f62c160f8035ee3e411bfa225fdc45211ac02e98cf47a7a88873",
     "csi:work:from-constraint-fields-to-einstein-geometry": "2989f9764454fabd98b3cdc0924d753d9ad801986a1dbaf0ba7e4057b0d5f298",
-    "csi:work:einsteins-two-criteria-for-a-unified-field-theory": "dba4be337e0c51f080be8fb6e5a90da6d126e03ed3b38d8eaa2176a36479148b"
+    "csi:work:einsteins-two-criteria-for-a-unified-field-theory": "91e07a8b40aef697dec23e4a881d30c55cc8b924947cfa42a949d729f7836451"
   }
 }
