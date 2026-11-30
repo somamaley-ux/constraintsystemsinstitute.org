@@ -112,8 +112,8 @@
       "framework": "aasc",
       "area": "Standard Model",
       "owner": "somamaley-ux",
-      "scope": "Historical Lean audit of the generation-cardinality endpoint over SM-1 through SM-6.",
-      "boundary": "The endpoint is encoded as n = 3 in ClosedGenCert. This audit checks closure and transport of the encoded certificate, not an independent derivation of three or a formalization of the September count-first theorem.",
+      "scope": "Conditional Lean model of the September primitive-standing theorem: complete comparison, rephasing quotient, minimal joint adequacy, and the exact-three endpoint.",
+      "boundary": "The current PrimitiveStanding construction derives three before rank one, under explicit licensing and model interfaces. The full physical interpretation of the upstream SM certificates and the joint receipt for every admissible parameter choice are not mechanized. The superseded historical archive encoded n = 3 in ClosedGenCert.",
       "version": "Public repository; consult its pinned releases and audit records.",
       "verification": "Repository documentation inspected; not rebuilt for this catalogue update.",
       "links": [
