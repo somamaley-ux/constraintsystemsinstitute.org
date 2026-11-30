@@ -113,20 +113,21 @@
     const edges = n * (n-1) / 2;
     const cycles = edges - n + 1;
     const points = Array.from({length:n},(_,i) => ({x:240+111*Math.cos(-Math.PI/2+i*Math.PI*2/n),y:140+103*Math.sin(-Math.PI/2+i*Math.PI*2/n)}));
+    const verdict = n < 3 ? 'Too few positions: a non-removable loop is impossible.' : n === 3 ? 'Three is the smallest adequate architecture. Its comparison graph has one independent circuit.' : 'The larger graph can support loops, but a proper triangle can already realize the original duties. Extra positions are not primitive.';
     graph.replaceChildren();
     for (let i=0;i<n;i++) for(let j=i+1;j<n;j++) {
-      // A star is a spanning tree; every remaining edge contributes one independent circuit.
-      graph.append(svgElement('line',{x1:points[i].x,y1:points[i].y,x2:points[j].x,y2:points[j].y,stroke:i===0?'#a69d9f':'#d7a17f','stroke-width':i===0?1.5:2,'stroke-opacity':.8}));
+      // Highlight an illustrative triangle, not an intrinsic choice of roots.
+      graph.append(svgElement('line',{x1:points[i].x,y1:points[i].y,x2:points[j].x,y2:points[j].y,stroke:n>=3 && j<3?'#9ac6e4':'#a69d9f','stroke-width':n>=3 && j<3?3:1.5,'stroke-opacity':n>=3 && j<3?1:.55}));
     }
     points.forEach((point,i) => {
-      graph.append(svgElement('circle',{cx:point.x,cy:point.y,r:15,fill:'#242327',stroke:n===3?'#9ac6e4':'#d8d2cc','stroke-width':1.5}));
+      graph.append(svgElement('circle',{cx:point.x,cy:point.y,r:15,fill:'#242327',stroke:n>=3 && i<3?'#9ac6e4':'#d8d2cc','stroke-width':1.5}));
       graph.append(svgElement('text',{x:point.x,y:point.y+5,fill:'#f4f0ec','text-anchor':'middle','font-family':'system-ui','font-size':15},String.fromCharCode(65+i)));
     });
-    graph.setAttribute('aria-label',`${n} positions with ${edges} connections and ${cycles} independent circuits. ${n===3?'Matches':'Does not match'} rank one.`);
+    graph.setAttribute('aria-label',`${n} positions with ${edges} connections and ${cycles} independent circuits. ${verdict}`);
     $('#root-count-value').value = n; $('#graph-n-label').textContent = n;
     $('#edge-count').textContent = edges; $('#cycle-count').textContent = cycles;
     $('#cycle-plural').textContent = cycles === 1 ? '' : 's';
-    $('#graph-verdict').textContent = n===3 ? "Matches the source's rank-one residue." : cycles===0 ? 'No independent circuit. The required rank-one residue is absent.' : `${cycles} independent circuits. This exceeds the source's rank-one residue.`;
+    $('#graph-verdict').textContent = verdict;
     $('#graph-verdict').dataset.match = String(n===3);
   }
   $('#root-count')?.addEventListener('input',renderGraph); renderGraph();
