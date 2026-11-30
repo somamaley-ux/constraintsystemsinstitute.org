@@ -6754,5 +6754,89 @@
     "research_groups": [],
     "doi_url": "https://doi.org/10.5281/zenodo.24642253",
     "zenodo_record": "https://zenodo.org/records/24642254"
+  },
+  {
+    "work_id": "csi:work:from-constraint-fields-to-einstein-geometry",
+    "title": "From Constraint Fields to Einstein Geometry",
+    "subtitle": "Necessity and Source Balance on an Occupied Interior",
+    "doi": null,
+    "url": "https://constraintsystemsinstitute.org/papers/from-constraint-fields-to-einstein-geometry/",
+    "slug": "from-constraint-fields-to-einstein-geometry",
+    "date": "2026-11-30",
+    "date_precision": "institute_release",
+    "updated_date": "2026-11-30",
+    "scholar_date": "2026/11/30",
+    "context": "Featured Institute manuscripts",
+    "description": "Which geometric response must a metric theory retain to describe the same physical source? On a specified four-dimensional comparison domain, the paper proves that closure forces the Einstein tensor plus a cosmological term. It then checks separately when that geometry balances the matter stress on the original source.",
+    "keywords": "AASC, constraint field theory, Einstein geometry, general relativity, natural tensors, source balance, constraint propagation, Einstein–scalar system",
+    "preferred_edition": {
+      "pdf_url": "https://constraintsystemsinstitute.org/manuscripts/sha256-2989f9764454fabd98b3cdc0924d753d9ad801986a1dbaf0ba7e4057b0d5f298/manuscript.pdf",
+      "doi": null,
+      "publisher_publication_date": null,
+      "publication_status": "institute_manuscript",
+      "sha256": "2989f9764454fabd98b3cdc0924d753d9ad801986a1dbaf0ba7e4057b0d5f298",
+      "pages": 76
+    },
+    "reading_edition_label": "Institute reference edition",
+    "repository_layout": "current-paper-with-collapsed-history",
+    "subjects": [
+      "Gravity and quantum dynamics",
+      "Foundations"
+    ],
+    "research_groups": [],
+    "publication_records": [
+      {
+        "title": "From Constraint Fields to Einstein Geometry",
+        "concept_doi": "10.5281/zenodo.24684037",
+        "exact_release_doi": "10.5281/zenodo.24684038",
+        "publisher_url": "https://zenodo.org/records/24684038",
+        "publisher_publication_date": "2026-11-30",
+        "metadata_url": "https://zenodo.org/api/records/24684038",
+        "sha256": "be88b89410ee3a44fdf651ae9261bf10791da73159475c0dcf944475ce81d679",
+        "edition_role": "publisher_copy"
+      }
+    ]
+  },
+  {
+    "work_id": "csi:work:einsteins-two-criteria-for-a-unified-field-theory",
+    "title": "Einstein’s Two Criteria for a Unified Field Theory",
+    "subtitle": "Constitutive and Dynamical Unity in AASC",
+    "doi": null,
+    "url": "https://constraintsystemsinstitute.org/papers/einsteins-two-criteria-for-a-unified-field-theory/",
+    "slug": "einsteins-two-criteria-for-a-unified-field-theory",
+    "date": "2026-11-30",
+    "date_precision": "institute_release",
+    "updated_date": "2026-11-30",
+    "scholar_date": "2026/11/30",
+    "context": "Featured Institute manuscripts",
+    "description": "Einstein asked for unity of the field itself and of its dynamics. This paper examines both criteria in constraint-field terms: what a faithful description must retain, and when metric and quantum evolutions on the same source cannot be split into autonomous pieces.",
+    "keywords": "Einstein, unified field theory, AASC, constraint field theory, constitutive unity, dynamical unity, Einstein–Schrödinger, variational coupling, first-response projection",
+    "preferred_edition": {
+      "pdf_url": "https://constraintsystemsinstitute.org/manuscripts/sha256-dba4be337e0c51f080be8fb6e5a90da6d126e03ed3b38d8eaa2176a36479148b/manuscript.pdf",
+      "doi": null,
+      "publisher_publication_date": null,
+      "publication_status": "institute_manuscript",
+      "sha256": "dba4be337e0c51f080be8fb6e5a90da6d126e03ed3b38d8eaa2176a36479148b",
+      "pages": 13
+    },
+    "reading_edition_label": "Projection Edition",
+    "repository_layout": "current-paper-with-collapsed-history",
+    "subjects": [
+      "Gravity and quantum dynamics",
+      "Foundations"
+    ],
+    "research_groups": [],
+    "publication_records": [
+      {
+        "title": "Einstein’s Two Criteria for a Unified Field Theory",
+        "concept_doi": "10.5281/zenodo.24682501",
+        "exact_release_doi": "10.5281/zenodo.24682502",
+        "publisher_url": "https://zenodo.org/records/24682502",
+        "publisher_publication_date": "2026-11-30",
+        "metadata_url": "https://zenodo.org/api/records/24682502",
+        "sha256": "8e3f9e9bdf5faa90e5ffa72e40169b7b1d4d342e36c68f7de13c82da1f2da093",
+        "edition_role": "publisher_copy"
+      }
+    ]
   }
 ]

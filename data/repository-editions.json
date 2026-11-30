@@ -3797,6 +3797,68 @@
       "publisher_url": "https://zenodo.org/records/24269892",
       "verification": "Downloaded from the exact public Zenodo release; publisher MD5 and local SHA256 checked. This website publication check is not an independent proof audit.",
       "conversion": "The PDF is authoritative. The web page is an editorial overview, not a complete manuscript conversion."
+    },
+    {
+      "work_id": "csi:work:from-constraint-fields-to-einstein-geometry",
+      "work_doi": null,
+      "exact_release_doi": null,
+      "title": "From Constraint Fields to Einstein Geometry: Necessity and Source Balance on an Occupied Interior",
+      "edition_label": "Institute reference edition",
+      "edition_role": "preferred_reading_edition",
+      "publication_status": "institute_manuscript",
+      "publisher_publication_date": null,
+      "website_updated_date": "2026-11-30",
+      "sha256": "2989f9764454fabd98b3cdc0924d753d9ad801986a1dbaf0ba7e4057b0d5f298",
+      "bytes": 738036,
+      "pages": 76,
+      "pdf_url": "https://constraintsystemsinstitute.org/manuscripts/sha256-2989f9764454fabd98b3cdc0924d753d9ad801986a1dbaf0ba7e4057b0d5f298/manuscript.pdf",
+      "canonical_work_url": "https://constraintsystemsinstitute.org/papers/from-constraint-fields-to-einstein-geometry/",
+      "publisher_url": null,
+      "verification": "Exact author-supplied PDF hosted without alteration; SHA-256 recorded. No independent proof audit.",
+      "conversion": "Authoritative PDF; repository HTML is a reading overview.",
+      "publication_records": [
+        {
+          "title": "From Constraint Fields to Einstein Geometry",
+          "concept_doi": "10.5281/zenodo.24684037",
+          "exact_release_doi": "10.5281/zenodo.24684038",
+          "publisher_url": "https://zenodo.org/records/24684038",
+          "publisher_publication_date": "2026-11-30",
+          "metadata_url": "https://zenodo.org/api/records/24684038",
+          "sha256": "be88b89410ee3a44fdf651ae9261bf10791da73159475c0dcf944475ce81d679",
+          "edition_role": "publisher_copy"
+        }
+      ]
+    },
+    {
+      "work_id": "csi:work:einsteins-two-criteria-for-a-unified-field-theory",
+      "work_doi": null,
+      "exact_release_doi": null,
+      "title": "Einstein’s Two Criteria for a Unified Field Theory: Constitutive and Dynamical Unity in AASC",
+      "edition_label": "Projection Edition",
+      "edition_role": "preferred_reading_edition",
+      "publication_status": "institute_manuscript",
+      "publisher_publication_date": null,
+      "website_updated_date": "2026-11-30",
+      "sha256": "dba4be337e0c51f080be8fb6e5a90da6d126e03ed3b38d8eaa2176a36479148b",
+      "bytes": 116080,
+      "pages": 13,
+      "pdf_url": "https://constraintsystemsinstitute.org/manuscripts/sha256-dba4be337e0c51f080be8fb6e5a90da6d126e03ed3b38d8eaa2176a36479148b/manuscript.pdf",
+      "canonical_work_url": "https://constraintsystemsinstitute.org/papers/einsteins-two-criteria-for-a-unified-field-theory/",
+      "publisher_url": null,
+      "verification": "Exact author-supplied PDF hosted without alteration; SHA-256 recorded. No independent proof audit.",
+      "conversion": "Authoritative PDF; repository HTML is a reading overview.",
+      "publication_records": [
+        {
+          "title": "Einstein’s Two Criteria for a Unified Field Theory",
+          "concept_doi": "10.5281/zenodo.24682501",
+          "exact_release_doi": "10.5281/zenodo.24682502",
+          "publisher_url": "https://zenodo.org/records/24682502",
+          "publisher_publication_date": "2026-11-30",
+          "metadata_url": "https://zenodo.org/api/records/24682502",
+          "sha256": "8e3f9e9bdf5faa90e5ffa72e40169b7b1d4d342e36c68f7de13c82da1f2da093",
+          "edition_role": "publisher_copy"
+        }
+      ]
     }
   ],
   "cited_editions": [
@@ -4305,7 +4367,7 @@
       }
     }
   ],
-  "updated_utc": "2026-11-19T11:53:38.710Z",
+  "updated_utc": "2026-11-30T21:39:26Z",
   "preferred_reading_editions": {
     "10.5281/zenodo.20039309": "3aa37d699c266fd5a4cdc2a806c67ec162ae5066b4a9d38e5c3e2275bbbb9ea6",
     "10.5281/zenodo.20129504": "e225d6fb90b476980f246fbbd12b1406397da1c712c63d3989a282009e619de5",
@@ -4517,6 +4579,8 @@
     "10.5281/zenodo.18477389": "f5f211267f209eebf91692db094f53d574bf4c4ad26ca6d716e9d1eeafd9c26f",
     "10.5281/zenodo.19470169": "1a6605a5c0b74551e83046c2a15f733c9082f994b688be1761771445e5ceee0e",
     "10.5281/zenodo.19338549": "b8d9e0ac32cba2ada3e8936c2841fc0da5ede1d5161da307e4cd4cc0432fade8",
-    "10.5281/zenodo.23466295": "b216200f4ad4f62c160f8035ee3e411bfa225fdc45211ac02e98cf47a7a88873"
+    "10.5281/zenodo.23466295": "b216200f4ad4f62c160f8035ee3e411bfa225fdc45211ac02e98cf47a7a88873",
+    "csi:work:from-constraint-fields-to-einstein-geometry": "2989f9764454fabd98b3cdc0924d753d9ad801986a1dbaf0ba7e4057b0d5f298",
+    "csi:work:einsteins-two-criteria-for-a-unified-field-theory": "dba4be337e0c51f080be8fb6e5a90da6d126e03ed3b38d8eaa2176a36479148b"
   }
 }
