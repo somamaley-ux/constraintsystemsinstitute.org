@@ -6764,20 +6764,21 @@
     "slug": "from-constraint-fields-to-einstein-geometry",
     "date": "2026-11-30",
     "date_precision": "institute_release",
-    "updated_date": "2026-11-30",
-    "scholar_date": "2026/11/30",
+    "updated_date": "2026-12-01",
+    "scholar_date": "2026/12/01",
     "context": "Featured Institute manuscripts",
-    "description": "Which geometric response must a metric theory retain to describe the same physical source? On a specified four-dimensional comparison domain, the paper proves that closure forces the Einstein tensor plus a cosmological term. It then checks separately when that geometry balances the matter stress on the original source.",
+    "description": "On a specified four-dimensional comparison domain, the constraint field governs what the metric description must preserve. Closure fixes the Einstein tensor plus a cosmological term; source balance is checked separately. The introduction explains how the same constraint field also governs retained quantum comparisons on a shared physical source.",
     "keywords": "AASC, constraint field theory, Einstein geometry, general relativity, natural tensors, source balance, constraint propagation, Einstein–scalar system",
     "preferred_edition": {
-      "pdf_url": "https://constraintsystemsinstitute.org/manuscripts/sha256-2989f9764454fabd98b3cdc0924d753d9ad801986a1dbaf0ba7e4057b0d5f298/manuscript.pdf",
-      "doi": null,
-      "publisher_publication_date": null,
-      "publication_status": "institute_manuscript",
-      "sha256": "2989f9764454fabd98b3cdc0924d753d9ad801986a1dbaf0ba7e4057b0d5f298",
-      "pages": 76
+      "pdf_url": "https://constraintsystemsinstitute.org/manuscripts/sha256-910158497afa16f7ef20e818be10fa8045f09c5097dffdfc9d56a04e523112e8/manuscript.pdf",
+      "doi": "10.5281/zenodo.24704867",
+      "publisher_publication_date": "2026-12-01",
+      "publication_status": "published_on_zenodo",
+      "sha256": "910158497afa16f7ef20e818be10fa8045f09c5097dffdfc9d56a04e523112e8",
+      "pages": 77,
+      "website_updated_date": "2026-12-01"
     },
-    "reading_edition_label": "Institute reference edition",
+    "reading_edition_label": "Current reading edition",
     "repository_layout": "current-paper-with-collapsed-history",
     "subjects": [
       "Gravity and quantum dynamics",
@@ -6788,12 +6789,37 @@
       {
         "title": "From Constraint Fields to Einstein Geometry",
         "concept_doi": "10.5281/zenodo.24684037",
+        "exact_release_doi": "10.5281/zenodo.24704867",
+        "applies_to_edition_sha256": "910158497afa16f7ef20e818be10fa8045f09c5097dffdfc9d56a04e523112e8",
+        "publisher_url": "https://zenodo.org/records/24704867",
+        "publisher_publication_date": "2026-12-01",
+        "metadata_url": "https://zenodo.org/api/records/24704867",
+        "sha256": "910158497afa16f7ef20e818be10fa8045f09c5097dffdfc9d56a04e523112e8",
+        "edition_role": "publisher_copy"
+      },
+      {
+        "title": "From Constraint Fields to Einstein Geometry",
+        "concept_doi": "10.5281/zenodo.24684037",
         "exact_release_doi": "10.5281/zenodo.24684038",
         "publisher_url": "https://zenodo.org/records/24684038",
         "publisher_publication_date": "2026-11-30",
         "metadata_url": "https://zenodo.org/api/records/24684038",
         "sha256": "be88b89410ee3a44fdf651ae9261bf10791da73159475c0dcf944475ce81d679",
-        "edition_role": "publisher_copy"
+        "edition_role": "publisher_copy",
+        "applies_to_edition_sha256": "2989f9764454fabd98b3cdc0924d753d9ad801986a1dbaf0ba7e4057b0d5f298"
+      }
+    ],
+    "earlier_editions": [
+      {
+        "pdf_url": "https://constraintsystemsinstitute.org/manuscripts/sha256-2989f9764454fabd98b3cdc0924d753d9ad801986a1dbaf0ba7e4057b0d5f298/manuscript.pdf",
+        "doi": null,
+        "publisher_publication_date": null,
+        "publication_status": "institute_manuscript",
+        "sha256": "2989f9764454fabd98b3cdc0924d753d9ad801986a1dbaf0ba7e4057b0d5f298",
+        "pages": 76,
+        "edition_label": "Earlier Institute reference PDF",
+        "website_updated_date": "2026-11-30",
+        "edition_role": "collapsed_alternate_author_accepted"
       }
     ]
   },
@@ -6807,20 +6833,20 @@
     "date": "2026-11-30",
     "date_precision": "institute_release",
     "updated_date": "2026-12-01",
-    "scholar_date": "2026/12/01",
+    "scholar_date": "2026/11/30",
     "context": "Featured Institute manuscripts",
     "description": "On one regulated gravity–matter source, the metric and quantum continuations cannot be recombined independently without retaining their shared scale history. A five-scale test distinguishes four native generator responses from at most two for the massive scalar control and one for conformal photons. The result does not exclude separately invariant action terms.",
     "keywords": "Einstein, unified field theory, AASC, constraint field theory, constitutive unity, dynamical unity, Einstein–Schrödinger, variational coupling, first-response projection, projective comparison, scale-response rank, bounded resolvent",
     "preferred_edition": {
-      "pdf_url": "https://constraintsystemsinstitute.org/manuscripts/sha256-91e07a8b40aef697dec23e4a881d30c55cc8b924947cfa42a949d729f7836451/manuscript.pdf",
-      "doi": null,
-      "publisher_publication_date": null,
-      "publication_status": "institute_manuscript",
-      "sha256": "91e07a8b40aef697dec23e4a881d30c55cc8b924947cfa42a949d729f7836451",
+      "pdf_url": "https://constraintsystemsinstitute.org/manuscripts/sha256-8b11e0425de5309ec1bf9fc993891dff35f146073bcda4a51260833fe1eaf822/manuscript.pdf",
+      "doi": "10.5281/zenodo.24699278",
+      "publisher_publication_date": "2026-11-30",
+      "publication_status": "published_on_zenodo",
+      "sha256": "8b11e0425de5309ec1bf9fc993891dff35f146073bcda4a51260833fe1eaf822",
       "pages": 30,
       "website_updated_date": "2026-12-01"
     },
-    "reading_edition_label": "Institute reference edition",
+    "reading_edition_label": "Current reading edition",
     "repository_layout": "current-paper-with-collapsed-history",
     "subjects": [
       "Gravity and quantum dynamics",
@@ -6828,6 +6854,27 @@
     ],
     "research_groups": [],
     "publication_records": [
+      {
+        "title": "Einstein’s Two Criteria for a Unified Field Theory",
+        "concept_doi": "10.5281/zenodo.24682501",
+        "exact_release_doi": "10.5281/zenodo.24699278",
+        "applies_to_edition_sha256": "8b11e0425de5309ec1bf9fc993891dff35f146073bcda4a51260833fe1eaf822",
+        "publisher_url": "https://zenodo.org/records/24699278",
+        "publisher_publication_date": "2026-11-30",
+        "metadata_url": "https://zenodo.org/api/records/24699278",
+        "sha256": "8b11e0425de5309ec1bf9fc993891dff35f146073bcda4a51260833fe1eaf822",
+        "edition_role": "publisher_copy"
+      },
+      {
+        "title": "Einstein’s Two Criteria for a Unified Field Theory",
+        "concept_doi": "10.5281/zenodo.24682501",
+        "exact_release_doi": "10.5281/zenodo.24698789",
+        "publisher_url": "https://zenodo.org/records/24698789",
+        "publisher_publication_date": "2026-11-30",
+        "metadata_url": "https://zenodo.org/api/records/24698789",
+        "sha256": "afc44c9d11cef6bc2b0bff3aae97b03776eb5f1f97bf3ee813c119a82ca203c4",
+        "edition_role": "publisher_copy"
+      },
       {
         "title": "Einstein’s Two Criteria for a Unified Field Theory",
         "concept_doi": "10.5281/zenodo.24682501",
@@ -6841,6 +6888,17 @@
       }
     ],
     "earlier_editions": [
+      {
+        "pdf_url": "https://constraintsystemsinstitute.org/manuscripts/sha256-91e07a8b40aef697dec23e4a881d30c55cc8b924947cfa42a949d729f7836451/manuscript.pdf",
+        "doi": null,
+        "publisher_publication_date": null,
+        "publication_status": "institute_manuscript",
+        "sha256": "91e07a8b40aef697dec23e4a881d30c55cc8b924947cfa42a949d729f7836451",
+        "pages": 30,
+        "website_updated_date": "2026-12-01",
+        "edition_label": "Earlier Institute reference PDF",
+        "edition_role": "collapsed_alternate_author_accepted"
+      },
       {
         "pdf_url": "https://constraintsystemsinstitute.org/manuscripts/sha256-dba4be337e0c51f080be8fb6e5a90da6d126e03ed3b38d8eaa2176a36479148b/manuscript.pdf",
         "doi": null,
