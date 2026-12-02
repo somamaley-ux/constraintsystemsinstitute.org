@@ -6912,5 +6912,31 @@
         "subtitle": "Constitutive and Dynamical Unity in AASC"
       }
     ]
+  },
+  {
+    "title": "The Cost of Checkpoints in Exact Tensor Copying",
+    "doi": "10.5281/zenodo.24750220",
+    "doi_url": "https://doi.org/10.5281/zenodo.24750220",
+    "url": "https://constraintsystemsinstitute.org/papers/the-cost-of-checkpoints-in-exact-tensor-copying/",
+    "slug": "the-cost-of-checkpoints-in-exact-tensor-copying",
+    "date": "2026-12-02",
+    "scholar_date": "2026/12/02",
+    "context": "Mathematics",
+    "description": "Two exact tensor-copying protocols can have the same final output yet differ in what they make available along the way. In the independent-wire model, requiring k completed checkpoints can increase the cost by a factor approaching k, even when the convex hull never changes. A Fourier rectangle separates the cost of applying a multiplier from the cost of keeping both labels readable.",
+    "keywords": "AASC, tensor networks, exact copying, checkpoints, asymptotic spectrum of tensors, wire cost, cut rank, finite Fourier transforms, Lean 4",
+    "zenodo_record": "https://zenodo.org/records/24750221",
+    "preferred_edition": {
+      "pdf_url": "https://constraintsystemsinstitute.org/manuscripts/zenodo-24750220/sha256-69feaf68ca58c32a4b52586286985f31e055e6d5e7a0a4f12c0260e5931b8963/manuscript.pdf",
+      "doi": "10.5281/zenodo.24750221",
+      "publisher_publication_date": "2026-12-02",
+      "publication_status": "published_on_zenodo",
+      "sha256": "69feaf68ca58c32a4b52586286985f31e055e6d5e7a0a4f12c0260e5931b8963",
+      "pages": 11
+    },
+    "repository_layout": "current-paper-with-collapsed-history",
+    "subjects": [
+      "Mathematics"
+    ],
+    "research_groups": []
   }
 ]
