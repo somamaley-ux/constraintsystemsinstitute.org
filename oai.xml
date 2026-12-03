@@ -1657,21 +1657,5 @@
           </oai_dc:dc>
         </metadata>
       </record>
-      <record>
-        <header><identifier>oai:constraintsystemsinstitute.org:the-cost-of-checkpoints-in-exact-tensor-copying</identifier><datestamp>2026-12-02</datestamp></header>
-        <metadata>
-          <oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:dc="http://purl.org/dc/elements/1.1/">
-            <dc:title>The Cost of Checkpoints in Exact Tensor Copying</dc:title>
-            <dc:creator>Amos Jay Maley</dc:creator>
-            <dc:subject>AASC, tensor networks, exact copying, checkpoints, asymptotic spectrum of tensors, wire cost, cut rank, finite Fourier transforms, Lean 4</dc:subject>
-            <dc:description>Two exact tensor-copying protocols can have the same final output yet differ in what they make available along the way. In the independent-wire model, requiring k completed checkpoints can increase the cost by a factor approaching k, even when the convex hull never changes. A Fourier rectangle separates the cost of applying a multiplier from the cost of keeping both labels readable.</dc:description>
-            <dc:date>2026-12-02</dc:date>
-            <dc:type>Text</dc:type>
-            <dc:identifier>https://constraintsystemsinstitute.org/papers/the-cost-of-checkpoints-in-exact-tensor-copying/</dc:identifier>
-            <dc:identifier>https://doi.org/10.5281/zenodo.24750221</dc:identifier>
-            <dc:language>en</dc:language>
-          </oai_dc:dc>
-        </metadata>
-      </record>
 </ListRecords>
 </OAI-PMH>

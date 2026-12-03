@@ -2,21 +2,6 @@
   "schema_version": 1,
   "editions": [
     {
-      "work_doi": "10.5281/zenodo.24750220",
-      "exact_release_doi": "10.5281/zenodo.24750221",
-      "title": "The Cost of Checkpoints in Exact Tensor Copying",
-      "publisher_publication_date": "2026-12-02",
-      "publisher_version": null,
-      "sha256": "69feaf68ca58c32a4b52586286985f31e055e6d5e7a0a4f12c0260e5931b8963",
-      "bytes": 322376,
-      "pages": 11,
-      "pdf_url": "https://constraintsystemsinstitute.org/manuscripts/zenodo-24750220/sha256-69feaf68ca58c32a4b52586286985f31e055e6d5e7a0a4f12c0260e5931b8963/manuscript.pdf",
-      "canonical_work_url": "https://constraintsystemsinstitute.org/papers/the-cost-of-checkpoints-in-exact-tensor-copying/",
-      "publisher_url": "https://zenodo.org/records/24750221",
-      "verification": "Exact Zenodo PDF; publisher MD5 and SHA-256 checked.",
-      "conversion": "Authoritative PDF; repository HTML is a reading overview."
-    },
-    {
       "work_doi": "10.5281/zenodo.20039309",
       "exact_release_doi": "10.5281/zenodo.20039310",
       "title": "A Classification Theorem for Admissible Standard-Model Structures",
@@ -4437,7 +4422,6 @@
   ],
   "updated_utc": "2026-11-30T23:04:36Z",
   "preferred_reading_editions": {
-    "10.5281/zenodo.24750220": "69feaf68ca58c32a4b52586286985f31e055e6d5e7a0a4f12c0260e5931b8963",
     "10.5281/zenodo.20039309": "3aa37d699c266fd5a4cdc2a806c67ec162ae5066b4a9d38e5c3e2275bbbb9ea6",
     "10.5281/zenodo.20129504": "e225d6fb90b476980f246fbbd12b1406397da1c712c63d3989a282009e619de5",
     "10.5281/zenodo.20129593": "5fd817156e3539804686455ea0bfb81a97b53384ed01269c4da49dd54aa8bdff",
