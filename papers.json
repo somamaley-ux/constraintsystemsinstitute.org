@@ -6913,4 +6913,216 @@
       }
     ]
   }
+,
+  {
+    "work_id": "csi:work:the-cost-of-checkpoints-in-exact-tensor-copying",
+    "title": "The Cost of Checkpoints in Exact Tensor Copying",
+    "doi": "10.5281/zenodo.24822132",
+    "doi_url": "https://doi.org/10.5281/zenodo.24822132",
+    "url": "https://constraintsystemsinstitute.org/papers/the-cost-of-checkpoints-in-exact-tensor-copying/",
+    "slug": "the-cost-of-checkpoints-in-exact-tensor-copying",
+    "date": "2026-12-04",
+    "updated_date": "2026-12-04",
+    "scholar_date": "2026/12/04",
+    "context": "AASC Extensions of Frontier Research",
+    "description": "Shows that delivering exact copies at intermediate deadlines can cost more than delivering the same final tensor, even when the convex hull does not change.",
+    "keywords": "AASC, exact tensor copying, checkpointing, wire cost, tensor rank, Lean 4",
+    "subjects": [
+      "AASC Extensions of Frontier Research",
+      "Mathematics"
+    ],
+    "research_groups": [
+      "openai-tensor-geometry"
+    ],
+    "preferred_edition": {
+      "pdf_url": "https://zenodo.org/records/24822132/files/The-Cost-of-Checkpoints-in-Exact-Tensor-Copying.pdf",
+      "doi": "10.5281/zenodo.24822132",
+      "publisher_publication_date": "2026-12-04",
+      "publication_status": "published_on_zenodo",
+      "publisher_url": "https://zenodo.org/records/24822132",
+      "publisher_version": "v1"
+    },
+    "publication_records": [
+      {
+        "title": "The Cost of Checkpoints in Exact Tensor Copying",
+        "exact_release_doi": "10.5281/zenodo.24822132",
+        "publisher_url": "https://zenodo.org/records/24822132",
+        "publisher_publication_date": "2026-12-04",
+        "edition_role": "publisher_copy"
+      }
+    ],
+    "frontier_extension": {
+      "lab": "OpenAI",
+      "upstream_url": "https://github.com/openai/math/tree/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026",
+      "lean_url": "https://github.com/somamaley-ux/checkpointed-tensor-copying"
+    }
+  },
+  {
+    "work_id": "csi:work:bounded-memory-checkpoints-in-exact-tensor-copying",
+    "title": "Bounded-Memory Checkpoints in Exact Tensor Copying",
+    "doi": "10.5281/zenodo.24822302",
+    "doi_url": "https://doi.org/10.5281/zenodo.24822302",
+    "url": "https://constraintsystemsinstitute.org/papers/bounded-memory-checkpoints-in-exact-tensor-copying/",
+    "slug": "bounded-memory-checkpoints-in-exact-tensor-copying",
+    "date": "2026-12-04",
+    "updated_date": "2026-12-04",
+    "scholar_date": "2026/12/04",
+    "context": "AASC Extensions of Frontier Research",
+    "description": "Determines exact small-block costs and limiting trade-offs between communication and the private memory retained at specified sites and deadlines.",
+    "keywords": "AASC, bounded memory, checkpointed tensor copying, finite-resource tensor geometry, dyadic copying",
+    "subjects": [
+      "AASC Extensions of Frontier Research",
+      "Mathematics"
+    ],
+    "research_groups": [
+      "openai-tensor-geometry"
+    ],
+    "preferred_edition": {
+      "pdf_url": "https://zenodo.org/records/24822302/files/Bounded-memory%20checkpoints%20in%20exact%20tensor%20copying.pdf",
+      "doi": "10.5281/zenodo.24822302",
+      "publisher_publication_date": "2026-12-04",
+      "publication_status": "published_on_zenodo",
+      "publisher_url": "https://zenodo.org/records/24822302",
+      "publisher_version": "v1"
+    },
+    "publication_records": [
+      {
+        "title": "Bounded-Memory Checkpoints in Exact Tensor Copying",
+        "exact_release_doi": "10.5281/zenodo.24822302",
+        "publisher_url": "https://zenodo.org/records/24822302",
+        "publisher_publication_date": "2026-12-04",
+        "edition_role": "publisher_copy"
+      }
+    ],
+    "frontier_extension": {
+      "lab": "OpenAI",
+      "upstream_url": "https://github.com/openai/math/tree/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026"
+    }
+  },
+  {
+    "work_id": "csi:work:coherent-logical-readout-on-a-five-qubit-code",
+    "title": "The Cost of Coherent Logical Readout on a Five-Qubit Holographic Code",
+    "doi": "10.5281/zenodo.24822422",
+    "doi_url": "https://doi.org/10.5281/zenodo.24822422",
+    "url": "https://constraintsystemsinstitute.org/papers/coherent-logical-readout-on-a-five-qubit-code/",
+    "slug": "coherent-logical-readout-on-a-five-qubit-code",
+    "date": "2026-12-04",
+    "updated_date": "2026-12-04",
+    "scholar_date": "2026/12/04",
+    "context": "AASC Extensions of Frontier Research",
+    "description": "Prices coherent logical readout with the code and its reference preserved, and shows exactly when adding a relay lowers the cost in a Euclidean example.",
+    "keywords": "AASC, holographic codes, quantum error correction, coherent logical readout, relay, HaPPY",
+    "subjects": [
+      "AASC Extensions of Frontier Research",
+      "Mathematics"
+    ],
+    "research_groups": [
+      "openai-tensor-geometry"
+    ],
+    "preferred_edition": {
+      "pdf_url": "https://zenodo.org/records/24822422/files/Coherent%20logical%20readout%20on%20a%20five-qubit%20code.pdf",
+      "doi": "10.5281/zenodo.24822422",
+      "publisher_publication_date": "2026-12-04",
+      "publication_status": "published_on_zenodo",
+      "publisher_url": "https://zenodo.org/records/24822422",
+      "publisher_version": "v1"
+    },
+    "publication_records": [
+      {
+        "title": "The Cost of Coherent Logical Readout on a Five-Qubit Holographic Code",
+        "exact_release_doi": "10.5281/zenodo.24822422",
+        "publisher_url": "https://zenodo.org/records/24822422",
+        "publisher_publication_date": "2026-12-04",
+        "edition_role": "publisher_copy"
+      }
+    ],
+    "frontier_extension": {
+      "lab": "OpenAI",
+      "upstream_url": "https://github.com/openai/math/tree/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026"
+    }
+  },
+  {
+    "work_id": "csi:work:barrier-aware-tensor-compilation",
+    "title": "Barrier-Aware Tensor Compilation",
+    "doi": "10.5281/zenodo.24822653",
+    "doi_url": "https://doi.org/10.5281/zenodo.24822653",
+    "url": "https://constraintsystemsinstitute.org/papers/barrier-aware-tensor-compilation/",
+    "slug": "barrier-aware-tensor-compilation",
+    "date": "2026-12-04",
+    "updated_date": "2026-12-04",
+    "scholar_date": "2026/12/04",
+    "context": "AASC Extensions of Frontier Research",
+    "description": "Identifies which required handover a reset breaks and prices exact repair. It distinguishes complex-linear reconstruction from deterministic coherent quantum repair.",
+    "keywords": "AASC, barrier-aware compilation, rematerialization, communication, quantum side information",
+    "subjects": [
+      "AASC Extensions of Frontier Research",
+      "Mathematics"
+    ],
+    "research_groups": [
+      "openai-tensor-geometry"
+    ],
+    "preferred_edition": {
+      "pdf_url": "https://zenodo.org/records/24822653/files/Barrier-aware%20tensor%20compilation.pdf",
+      "doi": "10.5281/zenodo.24822653",
+      "publisher_publication_date": "2026-12-04",
+      "publication_status": "published_on_zenodo",
+      "publisher_url": "https://zenodo.org/records/24822653",
+      "publisher_version": "v1"
+    },
+    "publication_records": [
+      {
+        "title": "Barrier-Aware Tensor Compilation",
+        "exact_release_doi": "10.5281/zenodo.24822653",
+        "publisher_url": "https://zenodo.org/records/24822653",
+        "publisher_publication_date": "2026-12-04",
+        "edition_role": "publisher_copy"
+      }
+    ],
+    "frontier_extension": {
+      "lab": "OpenAI",
+      "upstream_url": "https://github.com/openai/math/tree/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026"
+    }
+  },
+  {
+    "work_id": "csi:work:invariant-subspaces-and-the-persistence-of-retained-tests",
+    "title": "Invariant Subspaces and the Persistence of Retained Tests",
+    "doi": "10.5281/zenodo.24822863",
+    "doi_url": "https://doi.org/10.5281/zenodo.24822863",
+    "url": "https://constraintsystemsinstitute.org/papers/invariant-subspaces-and-the-persistence-of-retained-tests/",
+    "slug": "invariant-subspaces-and-the-persistence-of-retained-tests",
+    "date": "2026-12-04",
+    "updated_date": "2026-12-04",
+    "scholar_date": "2026/12/04",
+    "context": "AASC Extensions of Frontier Research",
+    "description": "Builds on Anthropic’s invariant-subspace counterexample to distinguish convergence on every fixed preparation from uniform certification, and gives finite tests for specified continuation classes.",
+    "keywords": "AASC, invariant subspaces, transitive operators, strong operator topology, finite certification, Gaussian channels",
+    "subjects": [
+      "AASC Extensions of Frontier Research",
+      "Mathematics"
+    ],
+    "research_groups": [
+      "anthropic-invariant-subspaces"
+    ],
+    "preferred_edition": {
+      "pdf_url": "https://zenodo.org/records/24822863/files/Invariant-Subspaces-and-the-Persistence-of-Retained-Tests.pdf",
+      "doi": "10.5281/zenodo.24822863",
+      "publisher_publication_date": "2026-12-04",
+      "publication_status": "published_on_zenodo",
+      "publisher_url": "https://zenodo.org/records/24822863",
+      "publisher_version": "v1"
+    },
+    "publication_records": [
+      {
+        "title": "Invariant Subspaces and the Persistence of Retained Tests",
+        "exact_release_doi": "10.5281/zenodo.24822863",
+        "publisher_url": "https://zenodo.org/records/24822863",
+        "publisher_publication_date": "2026-12-04",
+        "edition_role": "publisher_copy"
+      }
+    ],
+    "frontier_extension": {
+      "lab": "Anthropic",
+      "upstream_url": "https://hexagonmath.org/2612.00240v1"
+    }
+  }
 ]

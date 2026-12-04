@@ -1657,5 +1657,35 @@
           </oai_dc:dc>
         </metadata>
       </record>
+      <record>
+        <header><identifier>oai:constraintsystemsinstitute.org:the-cost-of-checkpoints-in-exact-tensor-copying</identifier><datestamp>2026-12-04</datestamp></header>
+        <metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:title>The Cost of Checkpoints in Exact Tensor Copying</dc:title><dc:creator>Amos Jay Maley</dc:creator><dc:subject>AASC Extensions of Frontier Research, exact tensor copying, checkpointing, wire cost, tensor rank, Lean 4</dc:subject><dc:description>Shows that delivering exact copies at intermediate deadlines can cost more than delivering the same final tensor, even when the convex hull does not change.</dc:description><dc:date>2026-12-04</dc:date><dc:type>Text</dc:type><dc:identifier>https://doi.org/10.5281/zenodo.24822132</dc:identifier><dc:identifier>https://constraintsystemsinstitute.org/papers/the-cost-of-checkpoints-in-exact-tensor-copying/</dc:identifier><dc:language>en</dc:language>
+        </oai_dc:dc></metadata>
+      </record>
+      <record>
+        <header><identifier>oai:constraintsystemsinstitute.org:bounded-memory-checkpoints-in-exact-tensor-copying</identifier><datestamp>2026-12-04</datestamp></header>
+        <metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:title>Bounded-Memory Checkpoints in Exact Tensor Copying</dc:title><dc:creator>Amos Jay Maley</dc:creator><dc:subject>AASC Extensions of Frontier Research, bounded memory, checkpointed tensor copying, finite-resource tensor geometry, dyadic copying</dc:subject><dc:description>Determines exact small-block costs and limiting trade-offs between communication and the private memory retained at specified sites and deadlines.</dc:description><dc:date>2026-12-04</dc:date><dc:type>Text</dc:type><dc:identifier>https://doi.org/10.5281/zenodo.24822302</dc:identifier><dc:identifier>https://constraintsystemsinstitute.org/papers/bounded-memory-checkpoints-in-exact-tensor-copying/</dc:identifier><dc:language>en</dc:language>
+        </oai_dc:dc></metadata>
+      </record>
+      <record>
+        <header><identifier>oai:constraintsystemsinstitute.org:coherent-logical-readout-on-a-five-qubit-code</identifier><datestamp>2026-12-04</datestamp></header>
+        <metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:title>The Cost of Coherent Logical Readout on a Five-Qubit Holographic Code</dc:title><dc:creator>Amos Jay Maley</dc:creator><dc:subject>AASC Extensions of Frontier Research, holographic codes, quantum error correction, coherent logical readout, relay, HaPPY</dc:subject><dc:description>Prices coherent logical readout with the code and its reference preserved, and shows exactly when adding a relay lowers the cost in a Euclidean example.</dc:description><dc:date>2026-12-04</dc:date><dc:type>Text</dc:type><dc:identifier>https://doi.org/10.5281/zenodo.24822422</dc:identifier><dc:identifier>https://constraintsystemsinstitute.org/papers/coherent-logical-readout-on-a-five-qubit-code/</dc:identifier><dc:language>en</dc:language>
+        </oai_dc:dc></metadata>
+      </record>
+      <record>
+        <header><identifier>oai:constraintsystemsinstitute.org:barrier-aware-tensor-compilation</identifier><datestamp>2026-12-04</datestamp></header>
+        <metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:title>Barrier-Aware Tensor Compilation</dc:title><dc:creator>Amos Jay Maley</dc:creator><dc:subject>AASC Extensions of Frontier Research, barrier-aware compilation, rematerialization, communication, quantum side information</dc:subject><dc:description>Identifies which required handover a reset breaks and prices exact repair. It distinguishes complex-linear reconstruction from deterministic coherent quantum repair.</dc:description><dc:date>2026-12-04</dc:date><dc:type>Text</dc:type><dc:identifier>https://doi.org/10.5281/zenodo.24822653</dc:identifier><dc:identifier>https://constraintsystemsinstitute.org/papers/barrier-aware-tensor-compilation/</dc:identifier><dc:language>en</dc:language>
+        </oai_dc:dc></metadata>
+      </record>
+      <record>
+        <header><identifier>oai:constraintsystemsinstitute.org:invariant-subspaces-and-the-persistence-of-retained-tests</identifier><datestamp>2026-12-04</datestamp></header>
+        <metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:title>Invariant Subspaces and the Persistence of Retained Tests</dc:title><dc:creator>Amos Jay Maley</dc:creator><dc:subject>AASC Extensions of Frontier Research, invariant subspaces, transitive operators, strong operator topology, finite certification, Gaussian channels</dc:subject><dc:description>Builds on Anthropic’s invariant-subspace counterexample to distinguish convergence on every fixed preparation from uniform certification, and gives finite tests for specified continuation classes.</dc:description><dc:date>2026-12-04</dc:date><dc:type>Text</dc:type><dc:identifier>https://doi.org/10.5281/zenodo.24822863</dc:identifier><dc:identifier>https://constraintsystemsinstitute.org/papers/invariant-subspaces-and-the-persistence-of-retained-tests/</dc:identifier><dc:language>en</dc:language>
+        </oai_dc:dc></metadata>
+      </record>
 </ListRecords>
 </OAI-PMH>
