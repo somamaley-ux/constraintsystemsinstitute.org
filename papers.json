@@ -6578,9 +6578,11 @@
     "repository_layout": "current-paper-with-collapsed-history",
     "subjects": [
       "Gravity and quantum dynamics",
-      "Measurement and entanglement"
+      "Measurement and entanglement",
+      "AASC Extensions of Frontier Research"
     ],
-    "research_groups": []
+    "research_groups": ["christie-et-al-false-vacuum"],
+    "frontier_extension": {"upstream_authors":["Robson Christie","Jaewoo Joo","Greg Kaplanek","Vincent Vennin","David Wands"],"upstream_url":"https://doi.org/10.1088/1475-7516/2026/09/125"}
   },
   {
     "work_id": "csi:work:aasc-constraint-field-theory",
