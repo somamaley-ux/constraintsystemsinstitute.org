@@ -1687,5 +1687,11 @@
           <dc:title>Invariant Subspaces and the Persistence of Retained Tests</dc:title><dc:creator>Amos Jay Maley</dc:creator><dc:subject>AASC Extensions of Frontier Research, invariant subspaces, transitive operators, strong operator topology, finite certification, Gaussian channels</dc:subject><dc:description>Builds on Anthropic’s invariant-subspace counterexample to distinguish convergence on every fixed preparation from uniform certification, and gives finite tests for specified continuation classes.</dc:description><dc:date>2026-12-04</dc:date><dc:type>Text</dc:type><dc:identifier>https://doi.org/10.5281/zenodo.24822863</dc:identifier><dc:identifier>https://constraintsystemsinstitute.org/papers/invariant-subspaces-and-the-persistence-of-retained-tests/</dc:identifier><dc:language>en</dc:language>
         </oai_dc:dc></metadata>
       </record>
+      <record>
+        <header><identifier>oai:constraintsystemsinstitute.org:what-spin-alignment-determines</identifier><datestamp>2026-12-05</datestamp></header>
+        <metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:title>What Spin Alignment Determines</dc:title><dc:creator>Amos Jay Maley</dc:creator><dc:subject>AASC Extensions of Frontier Research, AASC, quantum entanglement, spin alignment, concurrence, parity interference, vector-current decays, tau polarimetry</dc:subject><dc:description>Extends Chen and Peng’s vector-current result with the exact range of entanglement compatible with a known spin alignment. It shows how requiring one preparation across a range of angles can tighten that bound and compares what angular and calibrated daughter-spin measurements can certify.</dc:description><dc:date>2026-12-05</dc:date><dc:type>Text</dc:type><dc:identifier>https://doi.org/10.5281/zenodo.24853715</dc:identifier><dc:identifier>https://constraintsystemsinstitute.org/papers/what-spin-alignment-determines/</dc:identifier><dc:language>en</dc:language>
+        </oai_dc:dc></metadata>
+      </record>
 </ListRecords>
 </OAI-PMH>

@@ -7124,5 +7124,51 @@
       "lab": "Anthropic",
       "upstream_url": "https://hexagonmath.org/2612.00240v1"
     }
+  },
+  {
+    "work_id": "csi:work:what-spin-alignment-determines",
+    "title": "What Spin Alignment Determines",
+    "doi": "10.5281/zenodo.24853715",
+    "doi_url": "https://doi.org/10.5281/zenodo.24853715",
+    "url": "https://constraintsystemsinstitute.org/papers/what-spin-alignment-determines/",
+    "slug": "what-spin-alignment-determines",
+    "date": "2026-12-05",
+    "updated_date": "2026-12-05",
+    "scholar_date": "2026/12/05",
+    "context": "AASC Extensions of Frontier Research",
+    "description": "Extends Chen and Peng’s vector-current result with the exact range of entanglement compatible with a known spin alignment. It shows how requiring one preparation across a range of angles can tighten that bound and compares what angular and calibrated daughter-spin measurements can certify.",
+    "keywords": "AASC, quantum entanglement, spin alignment, concurrence, parity interference, vector-current decays, tau polarimetry",
+    "subjects": [
+      "AASC Extensions of Frontier Research",
+      "Quantum foundations"
+    ],
+    "research_groups": [
+      "chen-peng-spin-alignment"
+    ],
+    "preferred_edition": {
+      "pdf_url": "https://zenodo.org/records/24853715/files/What%20spin%20alignment%20determines.pdf",
+      "doi": "10.5281/zenodo.24853715",
+      "publisher_publication_date": "2026-12-05",
+      "publication_status": "published_on_zenodo",
+      "publisher_url": "https://zenodo.org/records/24853715"
+    },
+    "publication_records": [
+      {
+        "title": "What Spin Alignment Determines",
+        "exact_release_doi": "10.5281/zenodo.24853715",
+        "publisher_url": "https://zenodo.org/records/24853715",
+        "publisher_publication_date": "2026-12-05",
+        "edition_role": "publisher_copy",
+        "concept_doi": "10.5281/zenodo.24853714"
+      }
+    ],
+    "frontier_extension": {
+      "upstream_authors": [
+        "Chunyang Chen",
+        "Yuhao Peng"
+      ],
+      "upstream_url": "https://arxiv.org/abs/2612.04428v1"
+    },
+    "subtitle": "Entanglement Bounds, Parity Interference, and Spin Measurements in Vector-Current Decays"
   }
 ]
