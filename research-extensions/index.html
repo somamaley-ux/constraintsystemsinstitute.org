@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AASC Extensions of Frontier Research | Constraint Systems Institute</title>
+<meta name="description" content="Papers by Amos Jay Maley that use AASC constraint theory to build on results from other researchers. Each group links to the original result and explains what the extension adds.">
+<link rel="canonical" href="https://constraintsystemsinstitute.org/research-extensions/">
+<link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/assets/lean-catalogue.css?v=archive">
+<link rel="stylesheet" href="/assets/site-quality.css">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Constraint Systems Institute"><meta property="og:title" content="AASC Extensions of Frontier Research"><meta property="og:description" content="Papers by Amos Jay Maley that use AASC constraint theory to build on results from other researchers. Each group links to the original result and explains what the extension adds."><meta property="og:url" content="https://constraintsystemsinstitute.org/research-extensions/"><meta property="og:image" content="https://constraintsystemsinstitute.org/assets/social/site.jpg">
+<style>.extensions-page .extensions-intro{margin-bottom:2rem;padding-top:clamp(1rem,3vw,2.5rem)}.extensions-page .extensions-intro h1{font-size:clamp(2.25rem,6vw,4.5rem);line-height:1.08;max-width:20ch}.extensions-page .lean-entry-card h2{font-size:clamp(1.65rem,3vw,2.55rem);overflow-wrap:anywhere}.extensions-page .lean-entry-card+.lean-entry-card{margin-top:1.25rem}.extensions-page .extensions-jump{display:flex;flex-wrap:wrap;gap:.55rem 1.25rem;margin:1rem 0 1.5rem}.extensions-page .extensions-jump a{padding-block:.25rem}.extensions-page article[id]{scroll-margin-top:7rem;min-width:0}.extensions-page .lean-entry-route small{overflow-wrap:anywhere}</style>
+</head>
+<body class="archive-home extensions-page">
+<a class="site-skip-link" href="#main-content">Skip to content</a>
+<header class="site-header"><a class="brand" href="/" aria-label="Constraint Systems Institute home"><span class="brand-mark" aria-hidden="true"></span><span>Constraint Systems<br>Institute</span></a><nav class="nav" aria-label="Primary navigation"><a class="corpus-guide-link" href="https://csi-corpus-guide-preview.centeredsnow1.chatgpt.site/"><img src="/assets/corpus-guide-einstein.webp" width="34" height="34" decoding="async" alt=""><span>Corpus Guide</span></a><a href="/#guided-tours">Tours</a><a href="/papers/">Papers</a><a href="/research-extensions/" aria-current="page">Research Extensions</a><a href="/lean/">Lean 4</a></nav></header>
+<main id="main-content" tabindex="-1">
+      <section class="section lean-entry-section" id="frontier-research" aria-labelledby="frontier-research-title">
+        <div class="section-heading extensions-intro">
+          <p class="eyebrow">Research collection</p>
+          <h1 id="frontier-research-title">AASC Extensions of Frontier Research</h1>
+          <p>Papers by Amos Jay Maley that use AASC constraint theory to build on results from other researchers. Each group links to the original result and explains what the extension adds.</p>
+          <nav class="extensions-jump" aria-label="Browse by original research">
+          <a href="#openai-tensor-geometry">OpenAI · Tensor geometry</a>
+          <a href="#anthropic-invariant-subspaces">Anthropic · Invariant subspaces</a>
+          <a href="#christie-et-al-false-vacuum">Christie et al. · False-vacuum dynamics</a>
+          <a href="#chen-peng-spin-alignment">Chen and Peng · Spin alignment</a>
+          </nav>
+          <p><a href="/papers/?subject=AASC%20Extensions%20of%20Frontier%20Research">Browse this collection in the Papers catalogue &rarr;</a></p>
+        </div>
+        <article class="arc-focus-card lean-entry-card" id="openai-tensor-geometry" aria-labelledby="openai-tensor-geometry-title">
+          <div>
+            <p class="repo-type">Upstream research · OpenAI</p>
+            <h2 id="openai-tensor-geometry-title">Euclidean Geometry in the Asymptotic Spectrum of Tensors</h2>
+            <p>The upstream result gives an asymptotic geometric price. The AASC papers ask what it costs to preserve exact intermediate handovers, private memory, coherent readout, and the registers a later operation needs.</p>
+            <a class="lean-entry-all" href="https://github.com/openai/math/tree/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026">Read the OpenAI paper &rarr;</a>
+            <p><a href="https://github.com/somamaley-ux/checkpointed-tensor-copying">Lean 4 proof companion for the checkpoint paper</a></p>
+          </div>
+          <div class="lean-entry-routes" aria-label="OpenAI extensions">
+            <a class="lean-entry-route" href="/papers/the-cost-of-checkpoints-in-exact-tensor-copying/"><strong>The Cost of Checkpoints in Exact Tensor Copying</strong><small>Series foundation · DOI 10.5281/zenodo.24822132</small></a>
+            <a class="lean-entry-route" href="/papers/bounded-memory-checkpoints-in-exact-tensor-copying/"><strong>Bounded-Memory Checkpoints in Exact Tensor Copying</strong><small>Paper I · DOI 10.5281/zenodo.24822302</small></a>
+            <a class="lean-entry-route" href="/papers/coherent-logical-readout-on-a-five-qubit-code/"><strong>The Cost of Coherent Logical Readout on a Five-Qubit Holographic Code</strong><small>Paper II · DOI 10.5281/zenodo.24822422</small></a>
+            <a class="lean-entry-route" href="/papers/barrier-aware-tensor-compilation/"><strong>Barrier-Aware Tensor Compilation</strong><small>Paper III · DOI 10.5281/zenodo.24822653</small></a>
+          </div>
+        </article>
+        <article class="arc-focus-card lean-entry-card" id="anthropic-invariant-subspaces" aria-labelledby="anthropic-invariant-subspaces-title">
+          <div>
+            <p class="repo-type">Upstream research · Anthropic</p>
+            <h2 id="anthropic-invariant-subspaces-title">A Counterexample to the Invariant Subspace Problem on ℓ²</h2>
+            <p>The upstream construction provides the operator limit. The AASC extension asks which tests still certify a distinction as the system changes, and when fixed-preparation evidence falls short of a uniform guarantee.</p>
+            <a class="lean-entry-all" href="https://hexagonmath.org/2612.00240v1">Read the Anthropic paper &rarr;</a>
+          </div>
+          <div class="lean-entry-routes" aria-label="Anthropic extensions">
+            <a class="lean-entry-route" href="/papers/invariant-subspaces-and-the-persistence-of-retained-tests/"><strong>Invariant Subspaces and the Persistence of Retained Tests</strong><small>Operator theory · DOI 10.5281/zenodo.24822863</small></a>
+          </div>
+        </article>
+        <article class="arc-focus-card lean-entry-card" id="christie-et-al-false-vacuum" aria-labelledby="christie-et-al-false-vacuum-title">
+          <div>
+            <p class="repo-type">Upstream research · Christie and colleagues</p>
+            <h2 id="christie-et-al-false-vacuum-title">Cosmic Lockdown: When Decoherence Saves the Universe from Tunneling</h2>
+            <p>The original paper studies whether environmental monitoring can slow tunneling out of a false vacuum. The AASC extension tracks energy across the system, bath, and reference fields, and shows why loss of purity does not by itself imply higher false-well retention.</p>
+            <a class="lean-entry-all" href="https://doi.org/10.1088/1475-7516/2026/09/125">Read the Christie et al. paper &rarr;</a>
+          </div>
+          <div class="lean-entry-routes" aria-label="Christie et al. extension">
+            <a class="lean-entry-route" href="/papers/beyond-purity-loss-24269891/"><strong>Beyond Purity Loss</strong><small>Source-Accounted Quantum Dynamics and False-Well Retention · DOI 10.5281/zenodo.24269892</small></a>
+          </div>
+        </article>
+        <article class="arc-focus-card lean-entry-card" id="chen-peng-spin-alignment" aria-labelledby="chen-peng-spin-alignment-title">
+          <div>
+            <p class="repo-type">Upstream research · Chen and Peng</p>
+            <h2 id="chen-peng-spin-alignment-title">Limits of Spin-Alignment-Based Entanglement Certification in Vector-Current Decays</h2>
+            <p>Chen and Peng show why the same spin alignment can hide different entanglement. This AASC extension gives the exact range and asks what additional records are needed to certify entanglement.</p>
+            <a class="lean-entry-all" href="https://arxiv.org/abs/2612.04428v1">Read the Chen and Peng paper &rarr;</a>
+          </div>
+          <div class="lean-entry-routes" aria-label="Chen and Peng extension">
+            <a class="lean-entry-route" href="/papers/what-spin-alignment-determines/"><strong>What Spin Alignment Determines</strong><small>Entanglement · DOI 10.5281/zenodo.24853715</small></a>
+          </div>
+        </article>
+      </section>
+</main>
+<footer class="site-footer"><a href="/">Constraint Systems Institute</a></footer>
+</body>
+</html>
