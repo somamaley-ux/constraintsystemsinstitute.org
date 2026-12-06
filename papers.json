@@ -1308,24 +1308,23 @@
     ]
   },
   {
-    "title": "Quantum Entanglement as Boundary-Level Compatibility",
+    "title": "Bell-Nonlocal Quantum Entanglement as Boundary-Level Compatibility",
     "doi": "10.5281/zenodo.19401432",
     "doi_url": "https://doi.org/10.5281/zenodo.19401432",
     "url": "https://constraintsystemsinstitute.org/papers/quantum-entanglement-as-boundary-level-compatibility-10-5281-zenodo-19401432/",
     "slug": "quantum-entanglement-as-boundary-level-compatibility-10-5281-zenodo-19401432",
     "date": "2026-05-09",
-    "scholar_date": "2026/05/09",
+    "scholar_date": "2026/12/05",
     "context": "Gravity / Quantum Unification",
     "report_number": "CSI-GQ",
-    "description": "Quantum Entanglement as Boundary-Level Compatibility Unique Same-Domain Admissible Classification on the Bell Scope This paper develops a fixed-domain structural classification of quantum entanglement within the AASC admissibility-and-standing framework. The manuscript does not introduce hidden variables, modify quantum mechanics, derive the Hilbert formalism from below, or propose a new signaling mechanism. Instead, it asks a narrower and more structural question: once Bell-type operational data are treated as...",
-    "keywords": "AASC, Constraint Systems Institute, theoretical physics, mathematical foundations, Gravity / Quantum Unification, gravity, quantum theory, Einstein dynamics, Schrodinger dynamics, quantum entanglement; Bell nonlocality; quantum foundations; standing conservation; admissibility; Bell correlations",
-    "zenodo_record": "https://zenodo.org/records/20095707",
+    "description": "Establishes when the admission of a certified Bell witness is independent of metric data. It separates the Bell probability law from the tests that identify the same trial, preserve its records and support later readout. It does not derive the correlations or propose a signaling mechanism.",
+    "keywords": "AASC, quantum entanglement, Bell nonlocality, quantum foundations, standing conservation, admissibility, Bell correlations",
+    "zenodo_record": "https://zenodo.org/records/24869439",
     "preferred_edition": {
-      "pdf_url": "https://constraintsystemsinstitute.org/manuscripts/zenodo-19401432/sha256-d9fec2e370b3b9b5d4d9bb9b41c19ef7c8ed5899d791b40cb1963d9e949b3a02/manuscript.pdf",
-      "doi": "10.5281/zenodo.21306673",
-      "publisher_publication_date": "2026-07-11",
-      "sha256": "d9fec2e370b3b9b5d4d9bb9b41c19ef7c8ed5899d791b40cb1963d9e949b3a02",
-      "pages": 71
+      "doi": "10.5281/zenodo.24869439",
+      "publisher_publication_date": "2026-12-05",
+      "publication_status": "published_on_zenodo",
+      "publisher_url": "https://zenodo.org/records/24869439"
     },
     "repository_layout": "current-paper-with-collapsed-history",
     "subjects": [
@@ -1335,6 +1334,39 @@
     "research_groups": [
       "Gravity / Quantum Unification",
       "Quantum Measurement and Entanglement"
+    ],
+    "subtitle": "Joint Standing and Metric Independence on a Certified Bell Interface",
+    "updated_date": "2026-12-05",
+    "publication_records": [
+      {
+        "title": "Bell-Nonlocal Quantum Entanglement as Boundary-Level Compatibility",
+        "concept_doi": "10.5281/zenodo.19401432",
+        "exact_release_doi": "10.5281/zenodo.24869439",
+        "publisher_url": "https://zenodo.org/records/24869439",
+        "publisher_publication_date": "2026-12-05",
+        "edition_role": "publisher_copy"
+      },
+      {
+        "concept_doi": "10.5281/zenodo.19401432",
+        "exact_release_doi": "10.5281/zenodo.24868183",
+        "publisher_url": "https://zenodo.org/records/24868183",
+        "publisher_publication_date": "2026-12-05",
+        "edition_role": "earlier_publisher_copy"
+      },
+      {
+        "concept_doi": "10.5281/zenodo.19401432",
+        "exact_release_doi": "10.5281/zenodo.21306673",
+        "publisher_url": "https://zenodo.org/records/21306673",
+        "publisher_publication_date": "2026-07-11",
+        "edition_role": "earlier_publisher_copy"
+      },
+      {
+        "concept_doi": "10.5281/zenodo.19401432",
+        "exact_release_doi": "10.5281/zenodo.20095707",
+        "publisher_url": "https://zenodo.org/records/20095707",
+        "publisher_publication_date": "2026-05-09",
+        "edition_role": "earlier_publisher_copy"
+      }
     ]
   },
   {
@@ -7172,5 +7204,79 @@
       "upstream_url": "https://arxiv.org/abs/2612.04428v1"
     },
     "subtitle": "Entanglement Bounds, Parity Interference, and Spin Measurements in Vector-Current Decays"
+  },
+  {
+    "title": "Standing Localization and the Structural Inevitability of Life",
+    "subtitle": "Life, Intelligence, and Technology",
+    "doi": "10.5281/zenodo.18515437",
+    "doi_url": "https://doi.org/10.5281/zenodo.18515437",
+    "url": "https://constraintsystemsinstitute.org/papers/standing-localization-and-the-structural-inevitability-of-life/",
+    "slug": "standing-localization-and-the-structural-inevitability-of-life",
+    "date": "2026-12-05",
+    "updated_date": "2026-12-05",
+    "scholar_date": "2026/12/05",
+    "context": "Recent Institute manuscripts",
+    "description": "Develops a substrate-neutral test for minimal life based on retaining identity and repairing disturbances under a specified burden. It distinguishes persistence from first emergence and gives explicit first-completion conditions on a fixed source.",
+    "keywords": "AASC",
+    "zenodo_record": "https://zenodo.org/records/24865648",
+    "preferred_edition": {
+      "doi": "10.5281/zenodo.24865648",
+      "publisher_publication_date": "2026-12-05",
+      "publication_status": "published_on_zenodo",
+      "publisher_url": "https://zenodo.org/records/24865648"
+    },
+    "repository_layout": "current-paper-with-collapsed-history",
+    "subjects": [
+      "Foundations",
+      "Other research"
+    ],
+    "research_groups": [],
+    "publication_records": [
+      {
+        "title": "Standing Localization and the Structural Inevitability of Life",
+        "concept_doi": "10.5281/zenodo.18515437",
+        "exact_release_doi": "10.5281/zenodo.24865648",
+        "publisher_url": "https://zenodo.org/records/24865648",
+        "publisher_publication_date": "2026-12-05",
+        "edition_role": "publisher_copy"
+      }
+    ]
+  },
+  {
+    "title": "Life, Intelligence, and Technology in the Milky Way",
+    "subtitle": "A Structural Drake Census and the Fermi Paradox",
+    "doi": "10.5281/zenodo.24865705",
+    "doi_url": "https://doi.org/10.5281/zenodo.24865705",
+    "url": "https://constraintsystemsinstitute.org/papers/life-intelligence-and-technology-in-the-milky-way/",
+    "slug": "life-intelligence-and-technology-in-the-milky-way",
+    "date": "2026-12-05",
+    "updated_date": "2026-12-05",
+    "scholar_date": "2026/12/05",
+    "context": "Recent Institute manuscripts",
+    "description": "Builds a model-conditional census of life, intelligence and technology in the Milky Way. It reports estimates and uncertainty ranges separately from the question of which signals a specified search could detect.",
+    "keywords": "AASC, structural Drake equation, Milky Way census, astrobiology, origin of life, minimal life carriers, intelligence evolution, technological civilizations, Fermi paradox, SETI, radio surveys, population modeling, habitability, signal detectability, Bayesian model updating",
+    "zenodo_record": "https://zenodo.org/records/24865706",
+    "preferred_edition": {
+      "doi": "10.5281/zenodo.24865706",
+      "publisher_publication_date": "2026-12-05",
+      "publication_status": "published_on_zenodo",
+      "publisher_url": "https://zenodo.org/records/24865706"
+    },
+    "repository_layout": "current-paper-with-collapsed-history",
+    "subjects": [
+      "Time and cosmology",
+      "Other research"
+    ],
+    "research_groups": [],
+    "publication_records": [
+      {
+        "title": "Life, Intelligence, and Technology in the Milky Way",
+        "concept_doi": "10.5281/zenodo.24865705",
+        "exact_release_doi": "10.5281/zenodo.24865706",
+        "publisher_url": "https://zenodo.org/records/24865706",
+        "publisher_publication_date": "2026-12-05",
+        "edition_role": "publisher_copy"
+      }
+    ]
   }
 ]

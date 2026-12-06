@@ -681,7 +681,8 @@
       "canonical_work_url": "https://constraintsystemsinstitute.org/papers/quantum-entanglement-as-boundary-level-compatibility-10-5281-zenodo-19401432/",
       "publisher_url": "https://zenodo.org/records/21306673",
       "verification": "Publisher checksum and SHA256 checked; searchable original PDF, no independent proof audit.",
-      "conversion": "No complete manuscript HTML conversion. Repository descriptions are attributed reading aids or publisher metadata."
+      "conversion": "No complete manuscript HTML conversion. Repository descriptions are attributed reading aids or publisher metadata.",
+      "edition_role": "archived_publisher_edition"
     },
     {
       "work_doi": "10.5281/zenodo.21254589",
@@ -3893,6 +3894,42 @@
           "edition_role": "publisher_copy"
         }
       ]
+    },
+    {
+      "work_doi": "10.5281/zenodo.19401432",
+      "exact_release_doi": "10.5281/zenodo.24869439",
+      "title": "Bell-Nonlocal Quantum Entanglement as Boundary-Level Compatibility: Joint Standing and Metric Independence on a Certified Bell Interface",
+      "edition_role": "preferred_reading_edition",
+      "publication_status": "published_on_zenodo",
+      "publisher_publication_date": "2026-12-05",
+      "website_updated_date": "2026-12-06",
+      "canonical_work_url": "https://constraintsystemsinstitute.org/papers/quantum-entanglement-as-boundary-level-compatibility-10-5281-zenodo-19401432/",
+      "publisher_url": "https://zenodo.org/records/24869439",
+      "verification": "Exact DOI and version relation verified in publisher registration metadata; PDF hosted by publisher."
+    },
+    {
+      "work_doi": "10.5281/zenodo.18515437",
+      "exact_release_doi": "10.5281/zenodo.24865648",
+      "title": "Standing Localization and the Structural Inevitability of Life: Life, Intelligence, and Technology",
+      "edition_role": "preferred_reading_edition",
+      "publication_status": "published_on_zenodo",
+      "publisher_publication_date": "2026-12-05",
+      "website_updated_date": "2026-12-06",
+      "canonical_work_url": "https://constraintsystemsinstitute.org/papers/standing-localization-and-the-structural-inevitability-of-life/",
+      "publisher_url": "https://zenodo.org/records/24865648",
+      "verification": "Exact DOI and version relation verified in publisher registration metadata; PDF hosted by publisher."
+    },
+    {
+      "work_doi": "10.5281/zenodo.24865705",
+      "exact_release_doi": "10.5281/zenodo.24865706",
+      "title": "Life, Intelligence, and Technology in the Milky Way: A Structural Drake Census and the Fermi Paradox",
+      "edition_role": "preferred_reading_edition",
+      "publication_status": "published_on_zenodo",
+      "publisher_publication_date": "2026-12-05",
+      "website_updated_date": "2026-12-06",
+      "canonical_work_url": "https://constraintsystemsinstitute.org/papers/life-intelligence-and-technology-in-the-milky-way/",
+      "publisher_url": "https://zenodo.org/records/24865706",
+      "verification": "Exact DOI and version relation verified in publisher registration metadata; PDF hosted by publisher."
     }
   ],
   "cited_editions": [
@@ -4420,7 +4457,7 @@
       }
     }
   ],
-  "updated_utc": "2026-11-30T23:04:36Z",
+  "updated_utc": "2026-12-06T08:40:41.609Z",
   "preferred_reading_editions": {
     "10.5281/zenodo.20039309": "3aa37d699c266fd5a4cdc2a806c67ec162ae5066b4a9d38e5c3e2275bbbb9ea6",
     "10.5281/zenodo.20129504": "e225d6fb90b476980f246fbbd12b1406397da1c712c63d3989a282009e619de5",
@@ -4466,7 +4503,6 @@
     "10.5281/zenodo.18521955": "c1286a6bda3beca4eacc1b861a73cb215196f65cc87068cddd940df3a3c59bae",
     "10.5281/zenodo.18514647": "4bac86a66390c1dbe72a373850cc5815a9b9ef577f07aab5fcae7ff18f5a5725",
     "10.5281/zenodo.20538579": "0ddfb56194d7ee5c7f3f2e71aa72f61a2bdef629dd4f6e29b80344d7aeccc063",
-    "10.5281/zenodo.19401432": "d9fec2e370b3b9b5d4d9bb9b41c19ef7c8ed5899d791b40cb1963d9e949b3a02",
     "10.5281/zenodo.21254589": "a05b2c3c07d433caa0178b701b590bd5ff02aeacf3ccc6a936be4c59239e6cad",
     "10.5281/zenodo.21255943": "4e3be8e23e4775cfc9bfa6d8a22c11304eae30ea98eac983a2224f0484302930",
     "10.5281/zenodo.18620373": "de073bd0123caa52f2b70c570fa6c0ef36c3f830892a8a5adf88885fffc366c9",

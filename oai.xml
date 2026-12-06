@@ -663,20 +663,8 @@
         </metadata>
       </record>
       <record>
-        <header><identifier>oai:constraintsystemsinstitute.org:quantum-entanglement-as-boundary-level-compatibility-10-5281-zenodo-19401432</identifier><datestamp>2026-05-09</datestamp></header>
-        <metadata>
-          <oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
-            <dc:title>Quantum Entanglement as Boundary-Level Compatibility</dc:title>
-            <dc:creator>Amos Jay Maley</dc:creator>
-            <dc:subject>AASC, Constraint Systems Institute, theoretical physics, mathematical foundations, Gravity / Quantum Unification, gravity, quantum theory, Einstein dynamics, Schrodinger dynamics, quantum entanglement; Bell nonlocality; quantum foundations; standing conservation; admissibility; Bell correlations</dc:subject>
-            <dc:description>Quantum Entanglement as Boundary-Level Compatibility Unique Same-Domain Admissible Classification on the Bell Scope This paper develops a fixed-domain structural classification of quantum entanglement within the AASC admissibility-and-standing framework. The manuscript does not introduce hidden variables, modify quantum mechanics, derive the Hilbert formalism from below, or propose a new signaling mechanism. Instead, it asks a narrower and more structural question: once Bell-type operational data are treated as...</dc:description>
-            <dc:date>2026-05-09</dc:date>
-            <dc:type>Text</dc:type>
-            <dc:identifier>https://doi.org/10.5281/zenodo.19401432</dc:identifier>
-            <dc:identifier>https://constraintsystemsinstitute.org/papers/quantum-entanglement-as-boundary-level-compatibility-10-5281-zenodo-19401432/</dc:identifier>
-            <dc:language>en</dc:language>
-          </oai_dc:dc>
-        </metadata>
+        <header><identifier>oai:constraintsystemsinstitute.org:quantum-entanglement-as-boundary-level-compatibility-10-5281-zenodo-19401432</identifier><datestamp>2026-12-06</datestamp></header>
+        <metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:dc="http://purl.org/dc/elements/1.1/"><dc:title>Bell-Nonlocal Quantum Entanglement as Boundary-Level Compatibility</dc:title><dc:creator>Amos Jay Maley</dc:creator><dc:date>2026-12-05</dc:date><dc:identifier>https://constraintsystemsinstitute.org/papers/quantum-entanglement-as-boundary-level-compatibility-10-5281-zenodo-19401432/</dc:identifier><dc:identifier>https://doi.org/10.5281/zenodo.24869439</dc:identifier><dc:relation>https://doi.org/10.5281/zenodo.19401432</dc:relation><dc:description>Establishes when the admission of a certified Bell witness is independent of metric data. It separates the Bell probability law from the tests that identify the same trial, preserve its records and support later readout. It does not derive the correlations or propose a signaling mechanism.</dc:description></oai_dc:dc></metadata>
       </record>
       <record>
         <header><identifier>oai:constraintsystemsinstitute.org:schr-dinger-dynamics-as-the-unique-minimal-first-response-hamiltonian-projection-of-aa</identifier><datestamp>2026-07-08</datestamp></header>
@@ -1693,5 +1681,13 @@
           <dc:title>What Spin Alignment Determines</dc:title><dc:creator>Amos Jay Maley</dc:creator><dc:subject>AASC Extensions of Frontier Research, AASC, quantum entanglement, spin alignment, concurrence, parity interference, vector-current decays, tau polarimetry</dc:subject><dc:description>Extends Chen and Peng’s vector-current result with the exact range of entanglement compatible with a known spin alignment. It shows how requiring one preparation across a range of angles can tighten that bound and compares what angular and calibrated daughter-spin measurements can certify.</dc:description><dc:date>2026-12-05</dc:date><dc:type>Text</dc:type><dc:identifier>https://doi.org/10.5281/zenodo.24853715</dc:identifier><dc:identifier>https://constraintsystemsinstitute.org/papers/what-spin-alignment-determines/</dc:identifier><dc:language>en</dc:language>
         </oai_dc:dc></metadata>
       </record>
-</ListRecords>
+      <record>
+        <header><identifier>oai:constraintsystemsinstitute.org:standing-localization-and-the-structural-inevitability-of-life</identifier><datestamp>2026-12-06</datestamp></header>
+        <metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:dc="http://purl.org/dc/elements/1.1/"><dc:title>Standing Localization and the Structural Inevitability of Life</dc:title><dc:creator>Amos Jay Maley</dc:creator><dc:date>2026-12-05</dc:date><dc:identifier>https://constraintsystemsinstitute.org/papers/standing-localization-and-the-structural-inevitability-of-life/</dc:identifier><dc:identifier>https://doi.org/10.5281/zenodo.24865648</dc:identifier><dc:relation>https://doi.org/10.5281/zenodo.18515437</dc:relation><dc:description>Develops a substrate-neutral test for minimal life based on retaining identity and repairing disturbances under a specified burden. It distinguishes persistence from first emergence and gives explicit first-completion conditions on a fixed source.</dc:description></oai_dc:dc></metadata>
+      </record>
+        <record>
+        <header><identifier>oai:constraintsystemsinstitute.org:life-intelligence-and-technology-in-the-milky-way</identifier><datestamp>2026-12-06</datestamp></header>
+        <metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:dc="http://purl.org/dc/elements/1.1/"><dc:title>Life, Intelligence, and Technology in the Milky Way</dc:title><dc:creator>Amos Jay Maley</dc:creator><dc:date>2026-12-05</dc:date><dc:identifier>https://constraintsystemsinstitute.org/papers/life-intelligence-and-technology-in-the-milky-way/</dc:identifier><dc:identifier>https://doi.org/10.5281/zenodo.24865706</dc:identifier><dc:relation>https://doi.org/10.5281/zenodo.24865705</dc:relation><dc:description>Builds a model-conditional census of life, intelligence and technology in the Milky Way. It reports estimates and uncertainty ranges separately from the question of which signals a specified search could detect.</dc:description></oai_dc:dc></metadata>
+      </record>
+  </ListRecords>
 </OAI-PMH>
