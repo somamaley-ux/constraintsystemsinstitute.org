@@ -6625,21 +6625,22 @@
     "slug": "aasc-constraint-field-theory",
     "date": "2026-11-20",
     "date_precision": "manuscript_cover",
-    "updated_date": "2026-11-23",
+    "updated_date": "2026-12-07",
     "scholar_date": "2026/11/20",
     "context": "Recent Institute manuscripts",
     "description": "What must a physical domain retain for its tests and continuations to remain faithful? The paper constructs a minimal carrier for exact replay and tests it in fixed-spatial-cutoff Einstein–Schrödinger models.",
     "keywords": "AASC, constraint field theory, exact replay, structural unification, Einstein–Schrödinger dynamics, Klein–Gordon, pressure, admissible interior",
     "preferred_edition": {
-      "pdf_url": "https://constraintsystemsinstitute.org/manuscripts/sha256-a7cc0b923e7a0671bdfd1bdcb454a9e05b4ea1c0434870bd0c56585caed65950/manuscript.pdf",
-      "doi": "10.5281/zenodo.24395842",
-      "manuscript_date": "2026-11-20",
-      "publisher_publication_date": "2026-11-20",
-      "publication_status": "published_on_zenodo",
-      "sha256": "a7cc0b923e7a0671bdfd1bdcb454a9e05b4ea1c0434870bd0c56585caed65950",
-      "pages": 84
+      "pdf_url": "https://constraintsystemsinstitute.org/manuscripts/sha256-6afd8321ca8dcdb16f95a109034262070c2cafdba816ab5a169b9fcee10ce07f/manuscript.pdf",
+      "doi": null,
+      "publication_status": "unpublished_on_zenodo",
+      "sha256": "6afd8321ca8dcdb16f95a109034262070c2cafdba816ab5a169b9fcee10ce07f",
+      "pages": 85,
+      "website_updated_date": "2026-12-07",
+      "edition_label": "Revised Institute reading edition",
+      "revision_note": "The introduction uses the local color Gauss law to show how a constraint can rule out a description without itself supplying an equation of motion."
     },
-    "reading_edition_label": "Institute manuscript",
+    "reading_edition_label": "Revised Institute reading edition",
     "repository_layout": "current-paper-with-collapsed-history",
     "subjects": [
       "Gravity and quantum dynamics",
@@ -6648,7 +6649,32 @@
     "research_groups": [],
     "external_index_url": "https://philpapers.org/rec/MALACF-2",
     "doi_url": "https://doi.org/10.5281/zenodo.24394167",
-    "zenodo_record": "https://zenodo.org/records/24395842"
+    "zenodo_record": "https://zenodo.org/records/24395842",
+    "earlier_editions": [
+      {
+        "pdf_url": "https://constraintsystemsinstitute.org/manuscripts/sha256-a7cc0b923e7a0671bdfd1bdcb454a9e05b4ea1c0434870bd0c56585caed65950/manuscript.pdf",
+        "doi": "10.5281/zenodo.24395842",
+        "manuscript_date": "2026-11-20",
+        "publisher_publication_date": "2026-11-20",
+        "publication_status": "published_on_zenodo",
+        "sha256": "a7cc0b923e7a0671bdfd1bdcb454a9e05b4ea1c0434870bd0c56585caed65950",
+        "pages": 84,
+        "edition_label": "Earlier published Zenodo edition"
+      }
+    ],
+    "publication_records": [
+      {
+        "title": "AASC Constraint Field Theory",
+        "concept_doi": "10.5281/zenodo.24394167",
+        "exact_release_doi": "10.5281/zenodo.24395842",
+        "applies_to_edition_sha256": "a7cc0b923e7a0671bdfd1bdcb454a9e05b4ea1c0434870bd0c56585caed65950",
+        "publisher_url": "https://zenodo.org/records/24395842",
+        "publisher_publication_date": "2026-11-20",
+        "metadata_url": "https://zenodo.org/api/records/24395842",
+        "sha256": "a7cc0b923e7a0671bdfd1bdcb454a9e05b4ea1c0434870bd0c56585caed65950",
+        "edition_role": "publisher_copy"
+      }
+    ]
   },
   {
     "work_id": "csi:work:one-rotation-several-readings",
@@ -6766,20 +6792,22 @@
     "slug": "from-constraint-fields-to-quantum-field-algebras",
     "date": "2026-11-29",
     "date_precision": "institute_release",
-    "updated_date": "2026-11-29",
+    "updated_date": "2026-12-07",
     "scholar_date": "2026/11/29",
     "context": "Featured Institute manuscripts",
     "description": "What fixes the algebra of a quantum field? In AASC, the physical source comes first: its constraints specify which operations and calibrated comparisons must be preserved. Where those comparisons are sufficiently complete, the paper proves that they determine the operator algebra on the part of the system they probe.",
     "keywords": "AASC, constraint field theory, quantum field theory, QFT, operator algebras, lattice gauge theory, gauge–Higgs, Wilson loops, source faithfulness",
     "preferred_edition": {
-      "pdf_url": "https://constraintsystemsinstitute.org/manuscripts/sha256-797d24030d0ae32d32530cabc0b2b7a223068255a195edae87b15029c7ad6554/manuscript.pdf",
-      "doi": "10.5281/zenodo.24642254",
-      "publisher_publication_date": "2026-11-29",
-      "publication_status": "published_on_zenodo",
-      "sha256": "797d24030d0ae32d32530cabc0b2b7a223068255a195edae87b15029c7ad6554",
-      "pages": 224
+      "pdf_url": "https://constraintsystemsinstitute.org/manuscripts/sha256-fb4f64299a9d9afe4e450c2340e8888e8451ef3239d506a6d536ac4b4a9bc7ee/manuscript.pdf",
+      "doi": null,
+      "publication_status": "unpublished_on_zenodo",
+      "sha256": "fb4f64299a9d9afe4e450c2340e8888e8451ef3239d506a6d536ac4b4a9bc7ee",
+      "pages": 224,
+      "website_updated_date": "2026-12-07",
+      "edition_label": "Revised Institute reading edition",
+      "revision_note": "The introduction uses the gauge analogy to distinguish a faithful algebra forced by the retained comparisons from a choice of unconstrained representation."
     },
-    "reading_edition_label": "Institute reading edition",
+    "reading_edition_label": "Revised Institute reading edition",
     "repository_layout": "current-paper-with-collapsed-history",
     "subjects": [
       "Gravity and quantum dynamics",
@@ -6787,7 +6815,31 @@
     ],
     "research_groups": [],
     "doi_url": "https://doi.org/10.5281/zenodo.24642253",
-    "zenodo_record": "https://zenodo.org/records/24642254"
+    "zenodo_record": "https://zenodo.org/records/24642254",
+    "earlier_editions": [
+      {
+        "pdf_url": "https://constraintsystemsinstitute.org/manuscripts/sha256-797d24030d0ae32d32530cabc0b2b7a223068255a195edae87b15029c7ad6554/manuscript.pdf",
+        "doi": "10.5281/zenodo.24642254",
+        "publisher_publication_date": "2026-11-29",
+        "publication_status": "published_on_zenodo",
+        "sha256": "797d24030d0ae32d32530cabc0b2b7a223068255a195edae87b15029c7ad6554",
+        "pages": 224,
+        "edition_label": "Earlier published Zenodo edition"
+      }
+    ],
+    "publication_records": [
+      {
+        "title": "From Constraint Fields to Quantum Field Algebras",
+        "concept_doi": "10.5281/zenodo.24642253",
+        "exact_release_doi": "10.5281/zenodo.24642254",
+        "applies_to_edition_sha256": "797d24030d0ae32d32530cabc0b2b7a223068255a195edae87b15029c7ad6554",
+        "publisher_url": "https://zenodo.org/records/24642254",
+        "publisher_publication_date": "2026-11-29",
+        "metadata_url": "https://zenodo.org/api/records/24642254",
+        "sha256": "797d24030d0ae32d32530cabc0b2b7a223068255a195edae87b15029c7ad6554",
+        "edition_role": "publisher_copy"
+      }
+    ]
   },
   {
     "work_id": "csi:work:from-constraint-fields-to-einstein-geometry",
@@ -6798,21 +6850,22 @@
     "slug": "from-constraint-fields-to-einstein-geometry",
     "date": "2026-11-30",
     "date_precision": "institute_release",
-    "updated_date": "2026-12-01",
+    "updated_date": "2026-12-07",
     "scholar_date": "2026/12/01",
     "context": "Featured Institute manuscripts",
     "description": "On a specified four-dimensional comparison domain, the constraint field governs what the metric description must preserve. Closure fixes the Einstein tensor plus a cosmological term; source balance is checked separately. The introduction explains how the same constraint field also governs retained quantum comparisons on a shared physical source.",
     "keywords": "AASC, constraint field theory, Einstein geometry, general relativity, natural tensors, source balance, constraint propagation, Einstein–scalar system",
     "preferred_edition": {
-      "pdf_url": "https://constraintsystemsinstitute.org/manuscripts/sha256-910158497afa16f7ef20e818be10fa8045f09c5097dffdfc9d56a04e523112e8/manuscript.pdf",
-      "doi": "10.5281/zenodo.24704867",
-      "publisher_publication_date": "2026-12-01",
-      "publication_status": "published_on_zenodo",
-      "sha256": "910158497afa16f7ef20e818be10fa8045f09c5097dffdfc9d56a04e523112e8",
+      "pdf_url": "https://constraintsystemsinstitute.org/manuscripts/sha256-ea53cd1345ef5fb42aebca16149ee3b21da3f2b9494f3816a8ea286cb7ed36a8/manuscript.pdf",
+      "doi": null,
+      "publication_status": "unpublished_on_zenodo",
+      "sha256": "ea53cd1345ef5fb42aebca16149ee3b21da3f2b9494f3816a8ea286cb7ed36a8",
       "pages": 77,
-      "website_updated_date": "2026-12-01"
+      "website_updated_date": "2026-12-07",
+      "edition_label": "Revised Institute reading edition",
+      "revision_note": "The introduction distinguishes what the original comparisons require of a faithful metric realization from what the bare constraint supplies."
     },
-    "reading_edition_label": "Current reading edition",
+    "reading_edition_label": "Revised Institute reading edition",
     "repository_layout": "current-paper-with-collapsed-history",
     "subjects": [
       "Gravity and quantum dynamics",
@@ -6844,6 +6897,16 @@
       }
     ],
     "earlier_editions": [
+      {
+        "pdf_url": "https://constraintsystemsinstitute.org/manuscripts/sha256-910158497afa16f7ef20e818be10fa8045f09c5097dffdfc9d56a04e523112e8/manuscript.pdf",
+        "doi": "10.5281/zenodo.24704867",
+        "publisher_publication_date": "2026-12-01",
+        "publication_status": "published_on_zenodo",
+        "sha256": "910158497afa16f7ef20e818be10fa8045f09c5097dffdfc9d56a04e523112e8",
+        "pages": 77,
+        "website_updated_date": "2026-12-01",
+        "edition_label": "Earlier published Zenodo edition"
+      },
       {
         "pdf_url": "https://constraintsystemsinstitute.org/manuscripts/sha256-2989f9764454fabd98b3cdc0924d753d9ad801986a1dbaf0ba7e4057b0d5f298/manuscript.pdf",
         "doi": null,
@@ -7295,16 +7358,16 @@
     "keywords": "AASC, constraint field theory, general relativity, Einstein coupling, vacuum curvature, cosmological constant, shared material work, source balance, cosmology",
     "zenodo_record": "https://zenodo.org/records/24902706",
     "preferred_edition": {
-      "pdf_url": "https://constraintsystemsinstitute.org/manuscripts/sha256-c59eb3ddb7c9adc42f1ba2eed214ec538912658c97f59ca2456aea40c0e8c72d/manuscript.pdf",
-      "doi": "10.5281/zenodo.24902706",
-      "publisher_publication_date": "2026-12-06",
-      "publication_status": "published_on_zenodo",
-      "sha256": "c59eb3ddb7c9adc42f1ba2eed214ec538912658c97f59ca2456aea40c0e8c72d",
-      "pages": 60,
+      "pdf_url": "https://constraintsystemsinstitute.org/manuscripts/sha256-5806e5c49dde40926b03cde1ae395262939b2f03b3006350f26971e1cc1135ff/manuscript.pdf",
+      "doi": null,
+      "publication_status": "unpublished_on_zenodo",
+      "sha256": "5806e5c49dde40926b03cde1ae395262939b2f03b3006350f26971e1cc1135ff",
+      "pages": 61,
       "website_updated_date": "2026-12-07",
-      "publisher_url": "https://zenodo.org/records/24902706"
+      "edition_label": "Revised Institute reading edition",
+      "revision_note": "The introduction clarifies what the shared-work comparisons force on the tested source, without treating the Kernel as the source of those comparisons."
     },
-    "reading_edition_label": "Current reading edition",
+    "reading_edition_label": "Revised Institute reading edition",
     "repository_layout": "current-paper-with-collapsed-history",
     "subjects": [
       "Gravity and quantum dynamics",
@@ -7322,6 +7385,19 @@
         "metadata_url": "https://zenodo.org/api/records/24902706",
         "sha256": "c59eb3ddb7c9adc42f1ba2eed214ec538912658c97f59ca2456aea40c0e8c72d",
         "edition_role": "publisher_copy"
+      }
+    ],
+    "earlier_editions": [
+      {
+        "pdf_url": "https://constraintsystemsinstitute.org/manuscripts/sha256-c59eb3ddb7c9adc42f1ba2eed214ec538912658c97f59ca2456aea40c0e8c72d/manuscript.pdf",
+        "doi": "10.5281/zenodo.24902706",
+        "publisher_publication_date": "2026-12-06",
+        "publication_status": "published_on_zenodo",
+        "sha256": "c59eb3ddb7c9adc42f1ba2eed214ec538912658c97f59ca2456aea40c0e8c72d",
+        "pages": 60,
+        "website_updated_date": "2026-12-07",
+        "publisher_url": "https://zenodo.org/records/24902706",
+        "edition_label": "Earlier published Zenodo edition"
       }
     ]
   }
