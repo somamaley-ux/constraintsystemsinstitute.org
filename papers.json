@@ -7278,5 +7278,51 @@
         "edition_role": "publisher_copy"
       }
     ]
+  },
+  {
+    "work_id": "csi:work:from-constraint-fields-to-einstein-coupling-and-vacuum-curvature",
+    "title": "From Constraint Fields to Einstein Coupling and Vacuum Curvature",
+    "subtitle": "Shared material work, minimal metric response, and tests on cosmological histories",
+    "doi": "10.5281/zenodo.24902705",
+    "doi_url": "https://doi.org/10.5281/zenodo.24902705",
+    "url": "https://constraintsystemsinstitute.org/papers/from-constraint-fields-to-einstein-coupling-and-vacuum-curvature/",
+    "slug": "from-constraint-fields-to-einstein-coupling-and-vacuum-curvature",
+    "date": "2026-12-06",
+    "updated_date": "2026-12-07",
+    "scholar_date": "2026/12/06",
+    "context": "Recent Institute manuscripts",
+    "description": "On a source with independently established shared material work and minimal metric response, faithful descriptions must preserve the same coupling between complete material stress and Einstein curvature. Exact source examples separate this necessity from numerical calibration; cosmological tests estimate the coupling and effective vacuum curvature on a specified constant-vacuum branch.",
+    "keywords": "AASC, constraint field theory, general relativity, Einstein coupling, vacuum curvature, cosmological constant, shared material work, source balance, cosmology",
+    "zenodo_record": "https://zenodo.org/records/24902706",
+    "preferred_edition": {
+      "pdf_url": "https://constraintsystemsinstitute.org/manuscripts/sha256-c59eb3ddb7c9adc42f1ba2eed214ec538912658c97f59ca2456aea40c0e8c72d/manuscript.pdf",
+      "doi": "10.5281/zenodo.24902706",
+      "publisher_publication_date": "2026-12-06",
+      "publication_status": "published_on_zenodo",
+      "sha256": "c59eb3ddb7c9adc42f1ba2eed214ec538912658c97f59ca2456aea40c0e8c72d",
+      "pages": 60,
+      "website_updated_date": "2026-12-07",
+      "publisher_url": "https://zenodo.org/records/24902706"
+    },
+    "reading_edition_label": "Current reading edition",
+    "repository_layout": "current-paper-with-collapsed-history",
+    "subjects": [
+      "Gravity and quantum dynamics",
+      "Time and cosmology"
+    ],
+    "research_groups": [],
+    "publication_records": [
+      {
+        "title": "From Constraint Fields to Einstein Coupling and Vacuum Curvature",
+        "concept_doi": "10.5281/zenodo.24902705",
+        "exact_release_doi": "10.5281/zenodo.24902706",
+        "applies_to_edition_sha256": "c59eb3ddb7c9adc42f1ba2eed214ec538912658c97f59ca2456aea40c0e8c72d",
+        "publisher_url": "https://zenodo.org/records/24902706",
+        "publisher_publication_date": "2026-12-06",
+        "metadata_url": "https://zenodo.org/api/records/24902706",
+        "sha256": "c59eb3ddb7c9adc42f1ba2eed214ec538912658c97f59ca2456aea40c0e8c72d",
+        "edition_role": "publisher_copy"
+      }
+    ]
   }
 ]

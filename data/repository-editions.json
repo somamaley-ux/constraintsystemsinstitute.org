@@ -3930,6 +3930,38 @@
       "canonical_work_url": "https://constraintsystemsinstitute.org/papers/life-intelligence-and-technology-in-the-milky-way/",
       "publisher_url": "https://zenodo.org/records/24865706",
       "verification": "Exact DOI and version relation verified in publisher registration metadata; PDF hosted by publisher."
+    },
+    {
+      "work_id": "csi:work:from-constraint-fields-to-einstein-coupling-and-vacuum-curvature",
+      "work_doi": "10.5281/zenodo.24902705",
+      "exact_release_doi": "10.5281/zenodo.24902706",
+      "title": "From Constraint Fields to Einstein Coupling and Vacuum Curvature",
+      "edition_label": "Current reading edition",
+      "edition_role": "preferred_reading_edition",
+      "publication_status": "published_on_zenodo",
+      "publisher_publication_date": "2026-12-06",
+      "website_updated_date": "2026-12-07",
+      "sha256": "c59eb3ddb7c9adc42f1ba2eed214ec538912658c97f59ca2456aea40c0e8c72d",
+      "bytes": 924193,
+      "pages": 60,
+      "pdf_url": "https://constraintsystemsinstitute.org/manuscripts/sha256-c59eb3ddb7c9adc42f1ba2eed214ec538912658c97f59ca2456aea40c0e8c72d/manuscript.pdf",
+      "canonical_work_url": "https://constraintsystemsinstitute.org/papers/from-constraint-fields-to-einstein-coupling-and-vacuum-curvature/",
+      "publisher_url": "https://zenodo.org/records/24902706",
+      "verification": "Exact Zenodo download; publisher MD5 verified and SHA-256 recorded.",
+      "conversion": "Authoritative PDF; repository HTML is a reading overview.",
+      "publication_records": [
+        {
+          "title": "From Constraint Fields to Einstein Coupling and Vacuum Curvature",
+          "concept_doi": "10.5281/zenodo.24902705",
+          "exact_release_doi": "10.5281/zenodo.24902706",
+          "applies_to_edition_sha256": "c59eb3ddb7c9adc42f1ba2eed214ec538912658c97f59ca2456aea40c0e8c72d",
+          "publisher_url": "https://zenodo.org/records/24902706",
+          "publisher_publication_date": "2026-12-06",
+          "metadata_url": "https://zenodo.org/api/records/24902706",
+          "sha256": "c59eb3ddb7c9adc42f1ba2eed214ec538912658c97f59ca2456aea40c0e8c72d",
+          "edition_role": "publisher_copy"
+        }
+      ]
     }
   ],
   "cited_editions": [
