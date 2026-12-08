@@ -5172,25 +5172,26 @@
     ]
   },
   {
-    "title": "Eadem Natura Duo Spectra",
+    "title": "Eadem Natura, Duo Spectra",
     "doi": "10.5281/zenodo.18522113",
     "doi_url": "https://doi.org/10.5281/zenodo.18522113",
     "url": "https://constraintsystemsinstitute.org/papers/eadem-natura-duo-spectra-18522113/",
     "slug": "eadem-natura-duo-spectra-18522113",
     "date": "2026-06-21",
-    "scholar_date": "2026/06/21",
+    "scholar_date": "2026/12/08",
     "context": "Post-closure classification",
     "report_number": "CSI-ZENODO-18522113",
-    "description": "The manuscript classifies mathematical and physical construction after admissibility and standing have closed: they share a standing-relevant construction profile while differing by fixation mode. Its logical core is D1-D5; D6 supplies physical substantiation and D7-D8 are projection witnesses. The claim is not ontic identity or universal disciplinary reduction. The eight cited DOI families do not pin the exact imported editions.",
-    "keywords": "AASC, Foundations, Post-closure classification",
-    "zenodo_record": "https://zenodo.org/records/20782793",
+    "description": "Mathematics and physics can preserve the same profile of admissible tests and continuations while drawing their warrant from different sources. The paper uses the tagged Lean construction of Einstein-form response, free Schrödinger evolution, and the operational Lorentz interval to show what the original tests force.",
+    "keywords": "AASC, Foundations, post-closure classification, continuation profiles, mathematical physics, philosophy of mathematics, empirical anchoring, Lean 4",
+    "zenodo_record": "https://zenodo.org/records/24972540",
     "preferred_edition": {
-      "pdf_url": "https://constraintsystemsinstitute.org/manuscripts/zenodo-18522113/sha256-60d5f53bcd3ce3cc949af4351ed06d922487e015252b82dfed34dc9c8f14b9cd/manuscript.pdf",
-      "doi": "10.5281/zenodo.20782793",
-      "publisher_publication_date": "2026-06-21",
-      "manuscript_date": null,
-      "sha256": "60d5f53bcd3ce3cc949af4351ed06d922487e015252b82dfed34dc9c8f14b9cd",
-      "pages": 42
+      "pdf_url": "https://zenodo.org/records/24972540/files/Eadem-Natura-Duo-Spectra-Private.pdf?download=1",
+      "doi": "10.5281/zenodo.24972540",
+      "publisher_publication_date": "2026-12-08",
+      "publication_status": "published_on_zenodo",
+      "publisher_url": "https://zenodo.org/records/24972540",
+      "sha256": "1ad4b09c032e729012de1a21788c0fda478cdb69fd5c78fb210c3c3f29de66ea",
+      "pages": 28
     },
     "repository_layout": "current-paper-with-collapsed-history",
     "subjects": [
@@ -5198,7 +5199,44 @@
     ],
     "research_groups": [
       "Post-closure classification"
-    ]
+    ],
+    "subtitle": "On the Unreasonable Effectiveness of Mathematics in Physics",
+    "updated_date": "2026-12-08",
+    "earlier_editions": [
+      {
+        "pdf_url": "https://constraintsystemsinstitute.org/manuscripts/zenodo-18522113/sha256-60d5f53bcd3ce3cc949af4351ed06d922487e015252b82dfed34dc9c8f14b9cd/manuscript.pdf",
+        "doi": "10.5281/zenodo.20782793",
+        "publisher_publication_date": "2026-06-21",
+        "manuscript_date": null,
+        "sha256": "60d5f53bcd3ce3cc949af4351ed06d922487e015252b82dfed34dc9c8f14b9cd",
+        "pages": 42,
+        "publisher_url": "https://zenodo.org/records/20782793",
+        "edition_role": "superseded"
+      }
+    ],
+    "publication_records": [
+      {
+        "title": "Eadem Natura, Duo Spectra",
+        "concept_doi": "10.5281/zenodo.18522113",
+        "exact_release_doi": "10.5281/zenodo.24972540",
+        "applies_to_edition_sha256": "1ad4b09c032e729012de1a21788c0fda478cdb69fd5c78fb210c3c3f29de66ea",
+        "publisher_url": "https://zenodo.org/records/24972540",
+        "publisher_publication_date": "2026-12-08",
+        "sha256": "1ad4b09c032e729012de1a21788c0fda478cdb69fd5c78fb210c3c3f29de66ea",
+        "edition_role": "publisher_copy"
+      },
+      {
+        "title": "Eadem Natura, Duo Spectra",
+        "concept_doi": "10.5281/zenodo.18522113",
+        "exact_release_doi": "10.5281/zenodo.20782793",
+        "applies_to_edition_sha256": "60d5f53bcd3ce3cc949af4351ed06d922487e015252b82dfed34dc9c8f14b9cd",
+        "publisher_url": "https://zenodo.org/records/20782793",
+        "publisher_publication_date": "2026-06-21",
+        "sha256": "60d5f53bcd3ce3cc949af4351ed06d922487e015252b82dfed34dc9c8f14b9cd",
+        "edition_role": "earlier_publisher_copy"
+      }
+    ],
+    "reading_edition_label": "Current published edition"
   },
   {
     "title": "The Strong-CP Boundary Endpoint",
