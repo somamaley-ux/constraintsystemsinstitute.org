@@ -471,6 +471,40 @@
           "url": "https://doi.org/10.5281/zenodo.24287570"
         }
       ]
+    },
+    {
+      "id": "lean-einstein-derivation",
+      "title": "LeanEinsteinDerivation · C19 Field Sectors",
+      "framework": "beyond-aasc",
+      "area": "Lattice-model mathematical physics",
+      "author": "Greg Partin (G. D. Partin)",
+      "owner": "gpartin",
+      "scope": "Lean 4 formalization of three scoped results for a declared two-field C19 lattice action: an energy-sourced inverse-distance Green law for a clock-amplitude readout on a selected rotating populated family, a source-free Maxwell wave on a vacuum branch, and a free linearized Dirac sector with a checked action bridge.",
+      "version": "v1.0.0 · commit e30a7ca6ec72e5f1f3bb55879993af4def112fe8 · Lean 4.35.0-rc2. The public repository now uses the name C19FieldSectors.",
+      "verification": "CSI rebuilt the exact tagged project (3,932 jobs) on 9 December 2026 using pinned cached Mathlib artifacts. Stage 1 and Stage 2 audits passed for all 36 listed theorems, with only the standard Lean axioms. The related LeanPool port was reviewed and merged separately.",
+      "boundary": "The clock readout is the field magnitude |χ|/19, not a derived physical ticking rate. The three results have different prepared states. No spatial metric, complete weak-field Einstein equation, light propagating alongside the same populated body, or experimental validation is established. External work; inclusion does not imply CSI affiliation or endorsement.",
+      "links": [
+        {
+          "label": "Tagged source v1.0.0",
+          "url": "https://github.com/gpartin/C19FieldSectors/tree/v1.0.0"
+        },
+        {
+          "label": "Stage 2 scope & results",
+          "url": "https://github.com/gpartin/C19FieldSectors/blob/e30a7ca6ec72e5f1f3bb55879993af4def112fe8/results/stage2/THREE_SECTORS.md"
+        },
+        {
+          "label": "Stage 2 Lean audit",
+          "url": "https://github.com/gpartin/C19FieldSectors/blob/e30a7ca6ec72e5f1f3bb55879993af4def112fe8/tools/Stage2Audit.lean"
+        },
+        {
+          "label": "Associated paper · Zenodo",
+          "url": "https://doi.org/10.5281/zenodo.24899715"
+        },
+        {
+          "label": "Related LeanPool import",
+          "url": "https://github.com/LeanPool/lean-pool/pull/1194"
+        }
+      ]
     }
   ]
 }
