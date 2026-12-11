@@ -1,5 +1,513 @@
 [
   {
+    "work_id": "csi:work:absolute-polarization-calibration-in-a-relative-network",
+    "title": "Absolute polarization calibration in a relative network",
+    "subtitle": "Identifiability, calibration design, and sharp separation thresholds",
+    "doi": "10.5281/zenodo.25079993",
+    "doi_url": "https://doi.org/10.5281/zenodo.25079993",
+    "zenodo_record": "https://zenodo.org/records/25079994",
+    "url": "https://constraintsystemsinstitute.org/papers/absolute-polarization-calibration-in-a-relative-network/",
+    "slug": "absolute-polarization-calibration-in-a-relative-network",
+    "date": "2026-12-11",
+    "updated_date": "2026-12-11",
+    "scholar_date": "2026/12/11",
+    "context": "Time and cosmology",
+    "description": "Relative polarization spectra leave a common angle undetermined. In a specified unwrapped linear model, this paper gives exact tests for which independent calibration readings identify the sky angle in the presence of drift, and how to allocate measurement time.",
+    "keywords": "Time and cosmology, Measurement and entanglement",
+    "subjects": [
+      "Time and cosmology",
+      "Measurement and entanglement"
+    ],
+    "research_groups": [],
+    "preferred_edition": {
+      "pdf_url": "https://zenodo.org/records/25079994/files/Absolute%20polarization%20calibration.pdf?download=1",
+      "doi": "10.5281/zenodo.25079994",
+      "publisher_publication_date": "2026-12-11",
+      "publication_status": "published_on_zenodo",
+      "publisher_url": "https://zenodo.org/records/25079994",
+      "sha256": "c107a7b233781587d28901d600c9bc16dbaffae8884364027558f483822c6add",
+      "pages": 14
+    },
+    "reading_edition_label": "Current published edition",
+    "publication_records": [
+      {
+        "title": "Absolute polarization calibration in a relative network",
+        "concept_doi": "10.5281/zenodo.25079993",
+        "exact_release_doi": "10.5281/zenodo.25079994",
+        "publisher_url": "https://zenodo.org/records/25079994",
+        "publisher_publication_date": "2026-12-11",
+        "metadata_url": "https://zenodo.org/api/records/25079994",
+        "applies_to_edition_sha256": "c107a7b233781587d28901d600c9bc16dbaffae8884364027558f483822c6add",
+        "sha256": "c107a7b233781587d28901d600c9bc16dbaffae8884364027558f483822c6add",
+        "edition_role": "publisher_copy"
+      }
+    ]
+  },
+  {
+    "work_id": "csi:work:one-use-noncontextuality-and-two-use-obstruction-for-quantum-switch",
+    "title": "One-use noncontextuality and a two-use obstruction for the quantum SWITCH",
+    "doi": "10.5281/zenodo.25079796",
+    "doi_url": "https://doi.org/10.5281/zenodo.25079796",
+    "zenodo_record": "https://zenodo.org/records/25079797",
+    "url": "https://constraintsystemsinstitute.org/papers/one-use-noncontextuality-and-two-use-obstruction-for-quantum-switch/",
+    "slug": "one-use-noncontextuality-and-two-use-obstruction-for-quantum-switch",
+    "date": "2026-12-11",
+    "updated_date": "2026-12-11",
+    "scholar_date": "2026/12/11",
+    "context": "Quantum foundations",
+    "description": "A two-state noncontextual model reproduces the specified one-use quantum SWITCH data. A native repeated-channel test excludes models that preserve the one-use midpoint equivalence and reuse the same transition rule. The exclusion is not a model-independent claim about the SWITCH supermap.",
+    "keywords": "Quantum foundations, Measurement and entanglement",
+    "subjects": [
+      "Quantum foundations",
+      "Measurement and entanglement"
+    ],
+    "research_groups": [],
+    "preferred_edition": {
+      "pdf_url": "https://zenodo.org/records/25079797/files/Quantum_SWITCH_One_Use_and_Reuse.pdf?download=1",
+      "doi": "10.5281/zenodo.25079797",
+      "publisher_publication_date": "2026-12-11",
+      "publication_status": "published_on_zenodo",
+      "publisher_url": "https://zenodo.org/records/25079797",
+      "sha256": "f4e89f133215edbe2c2d2fc6550a58b9dbfe33f897ebb6def36638b180c87a85",
+      "pages": 12
+    },
+    "reading_edition_label": "Current published edition",
+    "publication_records": [
+      {
+        "title": "One-use noncontextuality and a two-use obstruction for the quantum SWITCH",
+        "concept_doi": "10.5281/zenodo.25079796",
+        "exact_release_doi": "10.5281/zenodo.25079797",
+        "publisher_url": "https://zenodo.org/records/25079797",
+        "publisher_publication_date": "2026-12-11",
+        "metadata_url": "https://zenodo.org/api/records/25079797",
+        "applies_to_edition_sha256": "f4e89f133215edbe2c2d2fc6550a58b9dbfe33f897ebb6def36638b180c87a85",
+        "sha256": "f4e89f133215edbe2c2d2fc6550a58b9dbfe33f897ebb6def36638b180c87a85",
+        "edition_role": "publisher_copy"
+      }
+    ]
+  },
+  {
+    "work_id": "csi:work:sharp-common-source-bounds-for-coincidence-conditioned-quadrature-witnesses",
+    "title": "Sharp common-source bounds for coincidence-conditioned quadrature witnesses",
+    "doi": "10.5281/zenodo.25079650",
+    "doi_url": "https://doi.org/10.5281/zenodo.25079650",
+    "zenodo_record": "https://zenodo.org/records/25079651",
+    "url": "https://constraintsystemsinstitute.org/papers/sharp-common-source-bounds-for-coincidence-conditioned-quadrature-witnesses/",
+    "slug": "sharp-common-source-bounds-for-coincidence-conditioned-quadrature-witnesses",
+    "date": "2026-12-11",
+    "updated_date": "2026-12-11",
+    "scholar_date": "2026/12/11",
+    "context": "Measurement and entanglement",
+    "description": "This paper derives sharp separability bounds for accepted quadrature data when selection changes the mixture of source components but leaves each component’s response unchanged. The bounds track common-source overlap, finite squeezing, and calibrated selection.",
+    "keywords": "Measurement and entanglement, Quantum foundations",
+    "subjects": [
+      "Measurement and entanglement",
+      "Quantum foundations"
+    ],
+    "research_groups": [],
+    "preferred_edition": {
+      "pdf_url": "https://zenodo.org/records/25079651/files/common_source_witnesses.pdf?download=1",
+      "doi": "10.5281/zenodo.25079651",
+      "publisher_publication_date": "2026-12-11",
+      "publication_status": "published_on_zenodo",
+      "publisher_url": "https://zenodo.org/records/25079651",
+      "sha256": "9a2b15f58e8afd945be42ecc72fa719cc39b9d463028d8b586c8bded22019258",
+      "pages": 15
+    },
+    "reading_edition_label": "Current published edition",
+    "publication_records": [
+      {
+        "title": "Sharp common-source bounds for coincidence-conditioned quadrature witnesses",
+        "concept_doi": "10.5281/zenodo.25079650",
+        "exact_release_doi": "10.5281/zenodo.25079651",
+        "publisher_url": "https://zenodo.org/records/25079651",
+        "publisher_publication_date": "2026-12-11",
+        "metadata_url": "https://zenodo.org/api/records/25079651",
+        "applies_to_edition_sha256": "9a2b15f58e8afd945be42ecc72fa719cc39b9d463028d8b586c8bded22019258",
+        "sha256": "9a2b15f58e8afd945be42ecc72fa719cc39b9d463028d8b586c8bded22019258",
+        "edition_role": "publisher_copy"
+      }
+    ]
+  },
+  {
+    "work_id": "csi:work:finite-data-entanglement-certification-with-unknown-measurement-identities",
+    "title": "Finite-data entanglement certification with unknown measurement identities",
+    "doi": "10.5281/zenodo.25079481",
+    "doi_url": "https://doi.org/10.5281/zenodo.25079481",
+    "zenodo_record": "https://zenodo.org/records/25079482",
+    "url": "https://constraintsystemsinstitute.org/papers/finite-data-entanglement-certification-with-unknown-measurement-identities/",
+    "slug": "finite-data-entanglement-certification-with-unknown-measurement-identities",
+    "date": "2026-12-11",
+    "updated_date": "2026-12-11",
+    "scholar_date": "2026/12/11",
+    "context": "Measurement and entanglement",
+    "description": "Exact identifiability does not guarantee a uniform sample budget when measurement identities must be learned from the same data. This paper gives finite-sample tests under separation and conditioning assumptions and examples showing the cost of a closing rank gap.",
+    "keywords": "Measurement and entanglement, Quantum foundations",
+    "subjects": [
+      "Measurement and entanglement",
+      "Quantum foundations"
+    ],
+    "research_groups": [],
+    "preferred_edition": {
+      "pdf_url": "https://zenodo.org/records/25079482/files/Finite-data%20entanglement%20certification.pdf?download=1",
+      "doi": "10.5281/zenodo.25079482",
+      "publisher_publication_date": "2026-12-11",
+      "publication_status": "published_on_zenodo",
+      "publisher_url": "https://zenodo.org/records/25079482",
+      "sha256": "ea4ce93f82422b03b33e0f0e3af930a8da0b43b69a769a446f31c6cb3516c068",
+      "pages": 18
+    },
+    "reading_edition_label": "Current published edition",
+    "publication_records": [
+      {
+        "title": "Finite-data entanglement certification with unknown measurement identities",
+        "concept_doi": "10.5281/zenodo.25079481",
+        "exact_release_doi": "10.5281/zenodo.25079482",
+        "publisher_url": "https://zenodo.org/records/25079482",
+        "publisher_publication_date": "2026-12-11",
+        "metadata_url": "https://zenodo.org/api/records/25079482",
+        "applies_to_edition_sha256": "ea4ce93f82422b03b33e0f0e3af930a8da0b43b69a769a446f31c6cb3516c068",
+        "sha256": "ea4ce93f82422b03b33e0f0e3af930a8da0b43b69a769a446f31c6cb3516c068",
+        "edition_role": "publisher_copy"
+      }
+    ]
+  },
+  {
+    "work_id": "csi:work:radial-threshold-of-five-dimensional-topological-stars",
+    "title": "The radial threshold of five-dimensional topological stars",
+    "subtitle": "A constrained spectral analysis at the magnetic and local axionic folds",
+    "doi": "10.5281/zenodo.25079215",
+    "doi_url": "https://doi.org/10.5281/zenodo.25079215",
+    "zenodo_record": "https://zenodo.org/records/25079216",
+    "url": "https://constraintsystemsinstitute.org/papers/radial-threshold-of-five-dimensional-topological-stars/",
+    "slug": "radial-threshold-of-five-dimensional-topological-stars",
+    "date": "2026-12-11",
+    "updated_date": "2026-12-11",
+    "scholar_date": "2026/12/11",
+    "context": "Gravity and quantum dynamics",
+    "description": "The constrained radial operator determines how many unstable modes occur in the stated spherical, zero-momentum sector. At the magnetic fold the threshold is a resonance, not a normalizable zero mode; the analysis follows it to a local axionic family.",
+    "keywords": "Gravity and quantum dynamics, Kaluza–Klein, topological stars",
+    "subjects": [
+      "Gravity and quantum dynamics"
+    ],
+    "research_groups": [],
+    "preferred_edition": {
+      "pdf_url": "https://zenodo.org/records/25079216/files/KK-Radial-Spectrum.pdf?download=1",
+      "doi": "10.5281/zenodo.25079216",
+      "publisher_publication_date": "2026-12-11",
+      "publication_status": "published_on_zenodo",
+      "publisher_url": "https://zenodo.org/records/25079216",
+      "sha256": "7a5b0ea1e8663dd4deb59427431df97459c41b70246256dd2c1ee5434fcd5bd7",
+      "pages": 12
+    },
+    "reading_edition_label": "Current published edition",
+    "publication_records": [
+      {
+        "title": "The radial threshold of five-dimensional topological stars",
+        "concept_doi": "10.5281/zenodo.25079215",
+        "exact_release_doi": "10.5281/zenodo.25079216",
+        "publisher_url": "https://zenodo.org/records/25079216",
+        "publisher_publication_date": "2026-12-11",
+        "metadata_url": "https://zenodo.org/api/records/25079216",
+        "applies_to_edition_sha256": "7a5b0ea1e8663dd4deb59427431df97459c41b70246256dd2c1ee5434fcd5bd7",
+        "sha256": "7a5b0ea1e8663dd4deb59427431df97459c41b70246256dd2c1ee5434fcd5bd7",
+        "edition_role": "publisher_copy"
+      }
+    ]
+  },
+  {
+    "work_id": "csi:work:identifying-branches-of-five-dimensional-topological-stars",
+    "title": "Identifying branches of five-dimensional topological stars",
+    "subtitle": "Sharp error bounds for circle and clock measurements",
+    "doi": "10.5281/zenodo.25078921",
+    "doi_url": "https://doi.org/10.5281/zenodo.25078921",
+    "zenodo_record": "https://zenodo.org/records/25078922",
+    "url": "https://constraintsystemsinstitute.org/papers/identifying-branches-of-five-dimensional-topological-stars/",
+    "slug": "identifying-branches-of-five-dimensional-topological-stars",
+    "date": "2026-12-11",
+    "updated_date": "2026-12-11",
+    "scholar_date": "2026/12/11",
+    "context": "Gravity and quantum dynamics",
+    "description": "Two static topological stars share the same prescribed asymptotic inputs. This paper gives sharp bounded-error thresholds for distinguishing the branches with circle and clock readings, and establishes a local static extension of the fold.",
+    "keywords": "Gravity and quantum dynamics, Kaluza–Klein, topological stars",
+    "subjects": [
+      "Gravity and quantum dynamics"
+    ],
+    "research_groups": [],
+    "preferred_edition": {
+      "pdf_url": "https://zenodo.org/records/25078922/files/KK-Branch-Identification.pdf?download=1",
+      "doi": "10.5281/zenodo.25078922",
+      "publisher_publication_date": "2026-12-11",
+      "publication_status": "published_on_zenodo",
+      "publisher_url": "https://zenodo.org/records/25078922",
+      "sha256": "9cabfbad86a84e4c119ea072e5c11546a1b487898225d83694d5b0101ba5510c",
+      "pages": 16
+    },
+    "reading_edition_label": "Current published edition",
+    "publication_records": [
+      {
+        "title": "Identifying branches of five-dimensional topological stars",
+        "concept_doi": "10.5281/zenodo.25078921",
+        "exact_release_doi": "10.5281/zenodo.25078922",
+        "publisher_url": "https://zenodo.org/records/25078922",
+        "publisher_publication_date": "2026-12-11",
+        "metadata_url": "https://zenodo.org/api/records/25078922",
+        "applies_to_edition_sha256": "9cabfbad86a84e4c119ea072e5c11546a1b487898225d83694d5b0101ba5510c",
+        "sha256": "9cabfbad86a84e4c119ea072e5c11546a1b487898225d83694d5b0101ba5510c",
+        "edition_role": "publisher_copy"
+      }
+    ]
+  },
+  {
+    "work_id": "csi:work:signed-returns-and-finite-prediction-in-retained-family-gns",
+    "title": "Signed Returns and Finite Prediction in Retained-Family GNS",
+    "subtitle": "Positive-block fibres, Wilson-source separation, and finite prediction",
+    "doi": "10.5281/zenodo.25045465",
+    "doi_url": "https://doi.org/10.5281/zenodo.25045465",
+    "zenodo_record": "https://zenodo.org/records/25045466",
+    "url": "https://constraintsystemsinstitute.org/papers/signed-returns-and-finite-prediction-in-retained-family-gns/",
+    "slug": "signed-returns-and-finite-prediction-in-retained-family-gns",
+    "date": "2026-12-10",
+    "updated_date": "2026-12-11",
+    "scholar_date": "2026/12/10",
+    "context": "Mathematics",
+    "description": "One-letter records can fix a family of quantum tests while leaving a signed return undetermined. The paper describes the allowed returns by positive-block constraints and shows what longer words add to finite prediction.",
+    "keywords": "Mathematics, Gravity and quantum dynamics",
+    "subjects": [
+      "Mathematics",
+      "Gravity and quantum dynamics"
+    ],
+    "research_groups": [],
+    "preferred_edition": {
+      "pdf_url": "https://zenodo.org/records/25045466/files/Signed-Returns-and-Finite-Prediction-in-Retained-Family-GNS-Revision-3.pdf?download=1",
+      "doi": "10.5281/zenodo.25045466",
+      "publisher_publication_date": "2026-12-10",
+      "publication_status": "published_on_zenodo",
+      "publisher_url": "https://zenodo.org/records/25045466",
+      "sha256": "bb138d8894d6f13879cb97a72063e1fa3a8f2d3e712417b28d19f39c9e3cd35e",
+      "pages": 18
+    },
+    "reading_edition_label": "Current published edition",
+    "publication_records": [
+      {
+        "title": "Signed Returns and Finite Prediction in Retained-Family GNS",
+        "concept_doi": "10.5281/zenodo.25045465",
+        "exact_release_doi": "10.5281/zenodo.25045466",
+        "publisher_url": "https://zenodo.org/records/25045466",
+        "publisher_publication_date": "2026-12-10",
+        "metadata_url": "https://zenodo.org/api/records/25045466",
+        "applies_to_edition_sha256": "bb138d8894d6f13879cb97a72063e1fa3a8f2d3e712417b28d19f39c9e3cd35e",
+        "sha256": "bb138d8894d6f13879cb97a72063e1fa3a8f2d3e712417b28d19f39c9e3cd35e",
+        "edition_role": "publisher_copy"
+      }
+    ]
+  },
+  {
+    "work_id": "csi:work:exact-hilbert-fits-of-weighted-four-cycle-metrics",
+    "title": "Exact Hilbert Fits of Weighted Four-Cycle Metrics",
+    "subtitle": "Sharp lattice thresholds and extreme-value laws",
+    "doi": "10.5281/zenodo.25044902",
+    "doi_url": "https://doi.org/10.5281/zenodo.25044902",
+    "zenodo_record": "https://zenodo.org/records/25044903",
+    "url": "https://constraintsystemsinstitute.org/papers/exact-hilbert-fits-of-weighted-four-cycle-metrics/",
+    "slug": "exact-hilbert-fits-of-weighted-four-cycle-metrics",
+    "date": "2026-12-10",
+    "updated_date": "2026-12-11",
+    "scholar_date": "2026/12/10",
+    "context": "Mathematics",
+    "description": "A signed relation between the diagonals gives the exact least absolute and relative Hilbert fitting errors for weighted four-cycles. The paper applies the result to weighted square lattices and to rare near-exact fits.",
+    "keywords": "Mathematics",
+    "subjects": [
+      "Mathematics"
+    ],
+    "research_groups": [],
+    "preferred_edition": {
+      "pdf_url": "https://zenodo.org/records/25044903/files/Exact-Hilbert-Fits-of-Weighted-Four-Cycle-Metrics-v3.pdf?download=1",
+      "doi": "10.5281/zenodo.25044903",
+      "publisher_publication_date": "2026-12-10",
+      "publication_status": "published_on_zenodo",
+      "publisher_url": "https://zenodo.org/records/25044903",
+      "sha256": "1f9a827ac31e6131f4cf05e73a6e69dcded09c24664c9764fa2ca3703e3fb72e",
+      "pages": 20
+    },
+    "reading_edition_label": "Current published edition",
+    "publication_records": [
+      {
+        "title": "Exact Hilbert Fits of Weighted Four-Cycle Metrics",
+        "concept_doi": "10.5281/zenodo.25044902",
+        "exact_release_doi": "10.5281/zenodo.25044903",
+        "publisher_url": "https://zenodo.org/records/25044903",
+        "publisher_publication_date": "2026-12-10",
+        "metadata_url": "https://zenodo.org/api/records/25044903",
+        "applies_to_edition_sha256": "1f9a827ac31e6131f4cf05e73a6e69dcded09c24664c9764fa2ca3703e3fb72e",
+        "sha256": "1f9a827ac31e6131f4cf05e73a6e69dcded09c24664c9764fa2ca3703e3fb72e",
+        "edition_role": "publisher_copy"
+      }
+    ]
+  },
+  {
+    "work_id": "csi:work:from-joint-compatibility-to-causal-licensing",
+    "title": "From Joint Compatibility to Causal Licensing",
+    "subtitle": "Quantum Spacetime States under Admissibility and Standing Constraints",
+    "doi": "10.5281/zenodo.25032650",
+    "doi_url": "https://doi.org/10.5281/zenodo.25032650",
+    "zenodo_record": "https://zenodo.org/records/25035003",
+    "url": "https://constraintsystemsinstitute.org/papers/from-joint-compatibility-to-causal-licensing/",
+    "slug": "from-joint-compatibility-to-causal-licensing",
+    "date": "2026-12-10",
+    "updated_date": "2026-12-11",
+    "scholar_date": "2026/12/10",
+    "context": "Quantum foundations",
+    "description": "Separate interference measurements can agree while leaving causal order unsettled. For specified quantum event records, the paper gives sharp bounds for common total order, common relative order, and mixtures, then tests which conclusions survive intervention and reuse.",
+    "keywords": "Quantum foundations, Measurement and entanglement, Gravity and quantum dynamics",
+    "subjects": [
+      "Quantum foundations",
+      "Measurement and entanglement",
+      "Gravity and quantum dynamics"
+    ],
+    "research_groups": [],
+    "preferred_edition": {
+      "pdf_url": "https://zenodo.org/records/25035003/files/From-Joint-Compatibility-to-Causal-Licensing.pdf?download=1",
+      "doi": "10.5281/zenodo.25035003",
+      "publisher_publication_date": "2026-12-10",
+      "publication_status": "published_on_zenodo",
+      "publisher_url": "https://zenodo.org/records/25035003",
+      "sha256": "9e77d0eb6fbf37edf0fb44fa9ef32be8fe8dd79137f696595273b4eff1f23f02",
+      "pages": 51
+    },
+    "reading_edition_label": "Current published edition",
+    "publication_records": [
+      {
+        "title": "From Joint Compatibility to Causal Licensing",
+        "concept_doi": "10.5281/zenodo.25032650",
+        "exact_release_doi": "10.5281/zenodo.25035003",
+        "publisher_url": "https://zenodo.org/records/25035003",
+        "publisher_publication_date": "2026-12-10",
+        "metadata_url": "https://zenodo.org/api/records/25035003",
+        "applies_to_edition_sha256": "9e77d0eb6fbf37edf0fb44fa9ef32be8fe8dd79137f696595273b4eff1f23f02",
+        "sha256": "9e77d0eb6fbf37edf0fb44fa9ef32be8fe8dd79137f696595273b4eff1f23f02",
+        "edition_role": "publisher_copy"
+      },
+      {
+        "title": "From Joint Compatibility to Causal Licensing",
+        "concept_doi": "10.5281/zenodo.25032650",
+        "exact_release_doi": "10.5281/zenodo.25032651",
+        "publisher_url": "https://zenodo.org/records/25032651",
+        "publisher_publication_date": "2026-12-10",
+        "metadata_url": "https://zenodo.org/api/records/25032651",
+        "applies_to_edition_sha256": "99a86ac211aba43acf82e9c3d1031d596d91d27ed5bcb9381ca39adf61815a99",
+        "sha256": "99a86ac211aba43acf82e9c3d1031d596d91d27ed5bcb9381ca39adf61815a99",
+        "edition_role": "publisher_copy"
+      }
+    ]
+  },
+  {
+    "work_id": "csi:work:identifying-a-higher-derivative-correction-to-einstein-maxwell-forces",
+    "title": "Identifying a Higher-Derivative Correction to Einstein–Maxwell Forces",
+    "subtitle": "From black-hole work to polarized light",
+    "doi": "10.5281/zenodo.25012717",
+    "doi_url": "https://doi.org/10.5281/zenodo.25012717",
+    "zenodo_record": "https://zenodo.org/records/25012718",
+    "url": "https://constraintsystemsinstitute.org/papers/identifying-a-higher-derivative-correction-to-einstein-maxwell-forces/",
+    "slug": "identifying-a-higher-derivative-correction-to-einstein-maxwell-forces",
+    "date": "2026-12-09",
+    "updated_date": "2026-12-11",
+    "scholar_date": "2026/12/09",
+    "context": "AASC Extensions of Frontier Research",
+    "description": "Combining signed black-hole work with polarized-light contrasts identifies a higher-derivative correction within a specified first-order operator sector. The paper extends Valentino Dore’s Lean gravity construction analytically; it does not modify his formalization or claim an observation.",
+    "keywords": "AASC Extensions of Frontier Research, Black holes, Gravity and quantum dynamics, Valentino Dore, Einstein–Maxwell, Lean 4",
+    "subjects": [
+      "AASC Extensions of Frontier Research",
+      "Black holes",
+      "Gravity and quantum dynamics"
+    ],
+    "research_groups": [
+      "dore-gravity-bootstrap"
+    ],
+    "preferred_edition": {
+      "pdf_url": "https://zenodo.org/records/25012718/files/Identifying%20a%20Higher-Derivative%20Correction%20to%20Einstein%E2%80%93Maxwell%20Forces.pdf?download=1",
+      "doi": "10.5281/zenodo.25012718",
+      "publisher_publication_date": "2026-12-09",
+      "publication_status": "published_on_zenodo",
+      "publisher_url": "https://zenodo.org/records/25012718",
+      "sha256": "e466ae174b86eeb284924f8a42571b649a5a92e4d1c3776fcbccd2d84f100d3f",
+      "pages": 26
+    },
+    "reading_edition_label": "Current published edition",
+    "publication_records": [
+      {
+        "title": "Identifying a Higher-Derivative Correction to Einstein–Maxwell Forces",
+        "concept_doi": "10.5281/zenodo.25012717",
+        "exact_release_doi": "10.5281/zenodo.25012718",
+        "publisher_url": "https://zenodo.org/records/25012718",
+        "publisher_publication_date": "2026-12-09",
+        "metadata_url": "https://zenodo.org/api/records/25012718",
+        "applies_to_edition_sha256": "e466ae174b86eeb284924f8a42571b649a5a92e4d1c3776fcbccd2d84f100d3f",
+        "sha256": "e466ae174b86eeb284924f8a42571b649a5a92e4d1c3776fcbccd2d84f100d3f",
+        "edition_role": "publisher_copy"
+      }
+    ],
+    "frontier_extension": {
+      "upstream_authors": [
+        "Valentino Dore"
+      ],
+      "upstream_url": "https://github.com/tin0d0/grav-smatrix-bootstrap-lean/releases/tag/v1.0"
+    }
+  },
+  {
+    "work_id": "csi:work:a-shape-dependent-sign-reversal-in-the-connected-four-black-hole-force",
+    "title": "A Shape-Dependent Sign Reversal in the Connected Four-Black-Hole Force",
+    "subtitle": "An AASC extension of Valentino Dore’s Lean gravity bootstrap",
+    "doi": "10.5281/zenodo.25012505",
+    "doi_url": "https://doi.org/10.5281/zenodo.25012505",
+    "zenodo_record": "https://zenodo.org/records/25012506",
+    "url": "https://constraintsystemsinstitute.org/papers/a-shape-dependent-sign-reversal-in-the-connected-four-black-hole-force/",
+    "slug": "a-shape-dependent-sign-reversal-in-the-connected-four-black-hole-force",
+    "date": "2026-12-09",
+    "updated_date": "2026-12-11",
+    "scholar_date": "2026/12/09",
+    "context": "AASC Extensions of Frontier Research",
+    "description": "For four equal extremal charged black holes, the connected fixed-flux correction has opposite signs for a regular tetrahedron and an equally spaced line. The comparison holds charges and other calibration choices fixed and subtracts every proper subset at its inherited positions.",
+    "keywords": "AASC Extensions of Frontier Research, Black holes, Gravity and quantum dynamics, Valentino Dore, Einstein–Maxwell, Lean 4",
+    "subjects": [
+      "AASC Extensions of Frontier Research",
+      "Black holes",
+      "Gravity and quantum dynamics"
+    ],
+    "research_groups": [
+      "dore-gravity-bootstrap"
+    ],
+    "preferred_edition": {
+      "pdf_url": "https://zenodo.org/records/25012506/files/A%20Shape-Dependent%20Sign%20Reversal%20in%20the%20Connected%20Four-Black-Hole%20Force.pdf?download=1",
+      "doi": "10.5281/zenodo.25012506",
+      "publisher_publication_date": "2026-12-09",
+      "publication_status": "published_on_zenodo",
+      "publisher_url": "https://zenodo.org/records/25012506",
+      "sha256": "12d307ede6147a6dc0411cc0eceb51eb9c7c8db22682ae92aa57576119545508",
+      "pages": 25
+    },
+    "reading_edition_label": "Current published edition",
+    "publication_records": [
+      {
+        "title": "A Shape-Dependent Sign Reversal in the Connected Four-Black-Hole Force",
+        "concept_doi": "10.5281/zenodo.25012505",
+        "exact_release_doi": "10.5281/zenodo.25012506",
+        "publisher_url": "https://zenodo.org/records/25012506",
+        "publisher_publication_date": "2026-12-09",
+        "metadata_url": "https://zenodo.org/api/records/25012506",
+        "applies_to_edition_sha256": "12d307ede6147a6dc0411cc0eceb51eb9c7c8db22682ae92aa57576119545508",
+        "sha256": "12d307ede6147a6dc0411cc0eceb51eb9c7c8db22682ae92aa57576119545508",
+        "edition_role": "publisher_copy"
+      }
+    ],
+    "frontier_extension": {
+      "upstream_authors": [
+        "Valentino Dore"
+      ],
+      "upstream_url": "https://github.com/tin0d0/grav-smatrix-bootstrap-lean/releases/tag/v1.0"
+    }
+  },
+  {
     "work_id": "csi:work:what-black-hole-extremality-does-not-determine",
     "title": "What Black-Hole Extremality Does Not Determine",
     "subtitle": "An AASC Extension of Valentino Dore’s Lean Gravity Bootstrap",
