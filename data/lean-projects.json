@@ -441,33 +441,37 @@
       "area": "Lattice-model mathematical physics",
       "author": "Greg Partin (G. D. Partin)",
       "owner": "gpartin",
-      "scope": "A selected linearized C19 lattice branch, its normalized long-wave spectral limit, and the Klein–Gordon differential equation for finite continuum mode sums.",
-      "version": "v0.7.0-research · commit fed494f8e9b9ad6b0c1f1b6afd2fda08072339df.",
-      "verification": "CSI independently rebuilt the pinned project (2,226 jobs, using the pinned Mathlib cache), ran the unmodified release verifier, and audited 176 public theorem constants covering all 53 explicitly named public source theorems on 17 November 2026. Only standard Lean axioms occurred; a deliberately introduced custom axiom was correctly rejected. Project CI also passed at the exact release commit. This was not a wholly cold dependency rebuild.",
-      "boundary": "The action, background, polarization and rest-subtract/rescale/restore readout are declared model choices. The result is a normalized selected-branch limit, not convergence of arbitrary native lattice trajectories or a general native multimode solution with a common timestep. The continuum operator theorem covers finite mode sums, not completeness for general initial data. The massless continuum corollary is separate from the nonpropagating native zero-background case. No physical-particle identification or experimental validation is established. External work; inclusion does not imply CSI affiliation or endorsement.",
+      "scope": "For one linearized branch of the declared C19 lattice action, Lean verifies sitewise convergence in position and staggered velocity to smooth Klein–Gordon reference solutions over fixed finite horizons, as the time step, initial mismatch, and long-wave consistency defect vanish. This goes beyond plane waves. The positive-frequency Schrödinger readout remains a finite-mode result.",
+      "version": "v0.14.0-research · commit 78a9d00384fa2c3a601a15416bdefb82ebc98084 · Lean 4.36.0.",
+      "verification": "The exact tagged commit passed the project's Lean proof CI. LeanPool reviewed and merged the related general convergence development in PR 1264; the standalone release backports review improvements. CSI checked the tag, stated theorem and public checks for this update, but did not independently rebuild this release. CSI independently rebuilt and audited the earlier v0.7.0 release.",
+      "boundary": "This is a smooth-reference, long-wave theorem for a selected linearized scalar branch. It does not establish arbitrary-data or nonlinear convergence, fixed-physical-scale spatial interpolation, particle identification, or experimental validation. External work; inclusion does not imply CSI affiliation or endorsement.",
       "links": [
         {
           "label": "Repository",
           "url": "https://github.com/gpartin/LeanKleinGordonDerivation"
         },
         {
-          "label": "Tagged source",
-          "url": "https://github.com/gpartin/LeanKleinGordonDerivation/tree/v0.7.0-research"
+          "label": "Fourteen-stage release",
+          "url": "https://github.com/gpartin/LeanKleinGordonDerivation/releases/tag/v0.14.0-research"
         },
         {
-          "label": "Release",
-          "url": "https://github.com/gpartin/LeanKleinGordonDerivation/releases/tag/v0.7.0-research"
+          "label": "Stage 14 theorem",
+          "url": "https://github.com/gpartin/LeanKleinGordonDerivation/blob/78a9d00384fa2c3a601a15416bdefb82ebc98084/docs/STAGE_014.md"
         },
         {
           "label": "Claim boundary",
-          "url": "https://github.com/gpartin/LeanKleinGordonDerivation/blob/v0.7.0-research/docs/CLAIM_BOUNDARY.md"
+          "url": "https://github.com/gpartin/LeanKleinGordonDerivation/blob/78a9d00384fa2c3a601a15416bdefb82ebc98084/docs/CLAIM_BOUNDARY.md"
         },
         {
-          "label": "Lean proof CI",
-          "url": "https://github.com/gpartin/LeanKleinGordonDerivation/actions/runs/43921514143"
+          "label": "Lean proof CI for this release",
+          "url": "https://github.com/gpartin/LeanKleinGordonDerivation/actions/runs/48361650989"
         },
         {
-          "label": "Zenodo archive",
+          "label": "LeanPool review and merge",
+          "url": "https://github.com/LeanPool/lean-pool/pull/1264"
+        },
+        {
+          "label": "Earlier v0.7.0 Zenodo archive",
           "url": "https://doi.org/10.5281/zenodo.24287570"
         }
       ]
