@@ -541,7 +541,8 @@
         "exact_release_doi": "10.5281/zenodo.24974711",
         "publisher_url": "https://zenodo.org/records/24974711",
         "publisher_publication_date": "2026-12-08",
-        "edition_role": "publisher_copy"
+        "edition_role": "publisher_copy",
+        "sha256": "7792636bb2956364a59f132f07880ec54d0e08fd6a0cd3a6e6684a29d842c013"
       }
     ],
     "frontier_extension": {
@@ -961,7 +962,42 @@
         "title": "A Fixed-Domain Exhaustion Theorem"
       }
     ],
-    "updated_date": "2026-11-19"
+    "updated_date": "2026-11-19",
+    "publication_records": [
+      {
+        "title": "A Fixed-Domain Exhaustion Theorem Standing, Consequence, and Compositional Closure",
+        "concept_doi": "10.5281/zenodo.18682423",
+        "exact_release_doi": "10.5281/zenodo.24357455",
+        "publisher_url": "https://zenodo.org/records/24357455",
+        "publisher_publication_date": "2026-11-19",
+        "metadata_url": "https://zenodo.org/api/records/24357455",
+        "applies_to_edition_sha256": "422ab7a65167ee298a67cd863205e50ca99722e5809fcd25402c6db6cd2652d5",
+        "sha256": "422ab7a65167ee298a67cd863205e50ca99722e5809fcd25402c6db6cd2652d5",
+        "edition_role": "publisher_copy"
+      },
+      {
+        "title": "A Fixed-Domain Exhaustion Theorem  Standing, Consequence, and Compositional Closure under Typed Boundary Discipline",
+        "concept_doi": "10.5281/zenodo.18682423",
+        "exact_release_doi": "10.5281/zenodo.22875070",
+        "publisher_url": "https://zenodo.org/records/22875070",
+        "publisher_publication_date": "2026-09-21",
+        "metadata_url": "https://zenodo.org/api/records/22875070",
+        "applies_to_edition_sha256": "d06d39b381edddaafe899f20769b0ba551802b23d7b83121530ecab346feece0",
+        "sha256": "d06d39b381edddaafe899f20769b0ba551802b23d7b83121530ecab346feece0",
+        "edition_role": "publisher_copy"
+      },
+      {
+        "title": "A Fixed-Domain Exhaustion Theorem  Standing, Consequence, and Compositional Closure under Typed Boundary Discipline",
+        "concept_doi": "10.5281/zenodo.18682423",
+        "exact_release_doi": "10.5281/zenodo.22858702",
+        "publisher_url": "https://zenodo.org/records/22858702",
+        "publisher_publication_date": "2026-09-20",
+        "metadata_url": "https://zenodo.org/api/records/22858702",
+        "applies_to_edition_sha256": "368647f01b23fa345d3b68b22afd4edd8a70c67505b23f75420700db240c345f",
+        "sha256": "368647f01b23fa345d3b68b22afd4edd8a70c67505b23f75420700db240c345f",
+        "edition_role": "publisher_copy"
+      }
+    ]
   },
   {
     "title": "Non-Degenerate Construction and the Kernel of Admissibility: An Exhaustion Theorem for Standing, Reference, and Irreversibility",
@@ -1004,7 +1040,53 @@
         "title": "Non-Degenerate Construction and the Kernel of Admissibility"
       }
     ],
-    "updated_date": "2026-11-18"
+    "updated_date": "2026-11-18",
+    "publication_records": [
+      {
+        "title": "Non-Degenerate Construction and the Kernel of Admissibility",
+        "concept_doi": "10.5281/zenodo.19324199",
+        "exact_release_doi": "10.5281/zenodo.24330589",
+        "publisher_url": "https://zenodo.org/records/24330589",
+        "publisher_publication_date": "2026-11-18",
+        "metadata_url": "https://zenodo.org/api/records/24330589",
+        "applies_to_edition_sha256": "3765b7e7f066df161cb344a2b551b1c729fe72aac5771977e264853aedbd8412",
+        "sha256": "3765b7e7f066df161cb344a2b551b1c729fe72aac5771977e264853aedbd8412",
+        "edition_role": "publisher_copy"
+      },
+      {
+        "title": "Non-Degenerate Construction and the Kernel of Admissibility",
+        "concept_doi": "10.5281/zenodo.19324199",
+        "exact_release_doi": "10.5281/zenodo.22968658",
+        "publisher_url": "https://zenodo.org/records/22968658",
+        "publisher_publication_date": "2026-09-25",
+        "metadata_url": "https://zenodo.org/api/records/22968658",
+        "applies_to_edition_sha256": "4e1bafc4844d90ca7ba5268d1b6b5ee21bf92f082a2a61b4eea039faed0c037e",
+        "sha256": "4e1bafc4844d90ca7ba5268d1b6b5ee21bf92f082a2a61b4eea039faed0c037e",
+        "edition_role": "publisher_copy"
+      },
+      {
+        "title": "Non-Degenerate Construction and the Kernel of Admissibility",
+        "concept_doi": "10.5281/zenodo.19324199",
+        "exact_release_doi": "10.5281/zenodo.22958265",
+        "publisher_url": "https://zenodo.org/records/22958265",
+        "publisher_publication_date": "2026-09-25",
+        "metadata_url": "https://zenodo.org/api/records/22958265",
+        "applies_to_edition_sha256": "59c7cf1ab481ff195abcac2576e103da954d4014300b27718e6d86fcd6f697de",
+        "sha256": "59c7cf1ab481ff195abcac2576e103da954d4014300b27718e6d86fcd6f697de",
+        "edition_role": "publisher_copy"
+      },
+      {
+        "title": "Non-Degenerate Construction and the Kernel of Admissibility",
+        "concept_doi": "10.5281/zenodo.19324199",
+        "exact_release_doi": "10.5281/zenodo.22846280",
+        "publisher_url": "https://zenodo.org/records/22846280",
+        "publisher_publication_date": "2026-09-19",
+        "metadata_url": "https://zenodo.org/api/records/22846280",
+        "applies_to_edition_sha256": "f3e6dc354c4d507d18dfd2903a4cfb6ad4b51c49f79607ed20d85fee99d36c09",
+        "sha256": "f3e6dc354c4d507d18dfd2903a4cfb6ad4b51c49f79607ed20d85fee99d36c09",
+        "edition_role": "publisher_copy"
+      }
+    ]
   },
   {
     "title": "The Structure of Admissibility: Bivalent Qualification, Exhaustion, and the Unique Admissible Interior",
@@ -1047,7 +1129,42 @@
         "title": "The Structure of Admissibility"
       }
     ],
-    "updated_date": "2026-11-18"
+    "updated_date": "2026-11-18",
+    "publication_records": [
+      {
+        "title": "The Structure of Admissibility: Bivalent Qualification, Exhaustion, and the Unique Admissible Interior",
+        "concept_doi": "10.5281/zenodo.19198249",
+        "exact_release_doi": "10.5281/zenodo.24336126",
+        "publisher_url": "https://zenodo.org/records/24336126",
+        "publisher_publication_date": "2026-11-18",
+        "metadata_url": "https://zenodo.org/api/records/24336126",
+        "applies_to_edition_sha256": "694bf899b922db69b7fbad2e30edf4f4f93ecb3208bfb80ccd8b3fba3b493cfa",
+        "sha256": "694bf899b922db69b7fbad2e30edf4f4f93ecb3208bfb80ccd8b3fba3b493cfa",
+        "edition_role": "publisher_copy"
+      },
+      {
+        "title": "The Structure of Admissibility: Bivalent Qualification, Exhaustion, and the Unique Admissible Interior",
+        "concept_doi": "10.5281/zenodo.19198249",
+        "exact_release_doi": "10.5281/zenodo.22874934",
+        "publisher_url": "https://zenodo.org/records/22874934",
+        "publisher_publication_date": "2026-09-21",
+        "metadata_url": "https://zenodo.org/api/records/22874934",
+        "applies_to_edition_sha256": "065979305b2fc1593abb343e72a86d0ed9c967c089d1a9cbf91be650de25eff2",
+        "sha256": "065979305b2fc1593abb343e72a86d0ed9c967c089d1a9cbf91be650de25eff2",
+        "edition_role": "publisher_copy"
+      },
+      {
+        "title": "The Structure of Admissibility: Bivalent Qualification, Exhaustion, and the Unique Admissible Interior",
+        "concept_doi": "10.5281/zenodo.19198249",
+        "exact_release_doi": "10.5281/zenodo.22858657",
+        "publisher_url": "https://zenodo.org/records/22858657",
+        "publisher_publication_date": "2026-09-20",
+        "metadata_url": "https://zenodo.org/api/records/22858657",
+        "applies_to_edition_sha256": "639d2bc8e28a548822ebc521caad201981835083a5f447c6c3a6b7eb37ed37bd",
+        "sha256": "639d2bc8e28a548822ebc521caad201981835083a5f447c6c3a6b7eb37ed37bd",
+        "edition_role": "publisher_copy"
+      }
+    ]
   },
   {
     "title": "AMetric Normal-Form Homology (Black Hole ARC 3)",
@@ -1365,7 +1482,20 @@
         "edition_role": "historical_edition"
       }
     ],
-    "updated_date": "2026-10-08"
+    "updated_date": "2026-10-08",
+    "publication_records": [
+      {
+        "title": "Kernel-Native Upstream Continuation and Projection Intertwining under AASC",
+        "concept_doi": "10.5281/zenodo.21616213",
+        "exact_release_doi": "10.5281/zenodo.23226519",
+        "publisher_url": "https://zenodo.org/records/23226519",
+        "publisher_publication_date": "2026-10-08",
+        "metadata_url": "https://zenodo.org/api/records/23226519",
+        "applies_to_edition_sha256": "65480098e7b66c6af4a73d2d63f05592db7e2805a871c7562fa46d905edff0b9",
+        "sha256": "65480098e7b66c6af4a73d2d63f05592db7e2805a871c7562fa46d905edff0b9",
+        "edition_role": "publisher_copy"
+      }
+    ]
   },
   {
     "title": "Module D: certificate-fibre exhaustion and unique lawful role occupancy",
@@ -1438,7 +1568,20 @@
         "edition_role": "historical_edition"
       }
     ],
-    "updated_date": "2026-10-08"
+    "updated_date": "2026-10-08",
+    "publication_records": [
+      {
+        "title": "Metricity as Licensed Description: The L-metric Boundary and the Realized Physical Interior",
+        "concept_doi": "10.5281/zenodo.20338474",
+        "exact_release_doi": "10.5281/zenodo.23226427",
+        "publisher_url": "https://zenodo.org/records/23226427",
+        "publisher_publication_date": "2026-10-08",
+        "metadata_url": "https://zenodo.org/api/records/23226427",
+        "applies_to_edition_sha256": "4d14912adef3e276bbbe3d52bbf5b5fd57941ca2ff19735385fd41fdc4d3f781",
+        "sha256": "4d14912adef3e276bbbe3d52bbf5b5fd57941ca2ff19735385fd41fdc4d3f781",
+        "edition_role": "publisher_copy"
+      }
+    ]
   },
   {
     "title": "Null Propagation as the Causal-Limit Invariant: Why the Speed of Light Is a Metric Representative",
@@ -1667,7 +1810,42 @@
         "title": "Unus Solus Possibilis Est (Uniqueness)"
       }
     ],
-    "updated_date": "2026-11-19"
+    "updated_date": "2026-11-19",
+    "publication_records": [
+      {
+        "title": "Unus Solus Possibilis Est: Uniqueness of the Admissible Interior",
+        "concept_doi": "10.5281/zenodo.18518484",
+        "exact_release_doi": "10.5281/zenodo.24357748",
+        "publisher_url": "https://zenodo.org/records/24357748",
+        "publisher_publication_date": "2026-11-19",
+        "metadata_url": "https://zenodo.org/api/records/24357748",
+        "applies_to_edition_sha256": "a30eac27beaf985f9d310999632c1c9381a4e0ad5e345ab75cb60efa4f366392",
+        "sha256": "a30eac27beaf985f9d310999632c1c9381a4e0ad5e345ab75cb60efa4f366392",
+        "edition_role": "publisher_copy"
+      },
+      {
+        "title": "Unus Solus Possibilis Est: Uniqueness of the Admissible Interior",
+        "concept_doi": "10.5281/zenodo.18518484",
+        "exact_release_doi": "10.5281/zenodo.22875044",
+        "publisher_url": "https://zenodo.org/records/22875044",
+        "publisher_publication_date": "2026-09-21",
+        "metadata_url": "https://zenodo.org/api/records/22875044",
+        "applies_to_edition_sha256": "c66b90dc63718f50ea4b50b7a21ff128dbc195bef42dbeb1d78f73417d7c654d",
+        "sha256": "c66b90dc63718f50ea4b50b7a21ff128dbc195bef42dbeb1d78f73417d7c654d",
+        "edition_role": "publisher_copy"
+      },
+      {
+        "title": "Unus Solus Possibilis Est: Uniqueness of the Admissible Interior",
+        "concept_doi": "10.5281/zenodo.18518484",
+        "exact_release_doi": "10.5281/zenodo.22858765",
+        "publisher_url": "https://zenodo.org/records/22858765",
+        "publisher_publication_date": "2026-09-20",
+        "metadata_url": "https://zenodo.org/api/records/22858765",
+        "applies_to_edition_sha256": "af4e88254dd2af34fe52bc2640fce827d79ef8907459b5eadcf92f5278602114",
+        "sha256": "af4e88254dd2af34fe52bc2640fce827d79ef8907459b5eadcf92f5278602114",
+        "edition_role": "publisher_copy"
+      }
+    ]
   },
   {
     "title": "Claim Standing and Legitimacy",
@@ -1829,7 +2007,20 @@
         "edition_role": "historical_edition"
       }
     ],
-    "updated_date": "2026-10-08"
+    "updated_date": "2026-10-08",
+    "publication_records": [
+      {
+        "title": "Admissible Record Construction in Physically Non-Selective Quantum Regimes",
+        "concept_doi": "10.5281/zenodo.18514647",
+        "exact_release_doi": "10.5281/zenodo.23226453",
+        "publisher_url": "https://zenodo.org/records/23226453",
+        "publisher_publication_date": "2026-10-08",
+        "metadata_url": "https://zenodo.org/api/records/23226453",
+        "applies_to_edition_sha256": "4bac86a66390c1dbe72a373850cc5815a9b9ef577f07aab5fcae7ff18f5a5725",
+        "sha256": "4bac86a66390c1dbe72a373850cc5815a9b9ef577f07aab5fcae7ff18f5a5725",
+        "edition_role": "publisher_copy"
+      }
+    ]
   },
   {
     "title": "Einstein Dynamics as the Unique Minimal First-Response Metric Projection of AASC Gravity",
@@ -1896,14 +2087,16 @@
         "exact_release_doi": "10.5281/zenodo.24869439",
         "publisher_url": "https://zenodo.org/records/24869439",
         "publisher_publication_date": "2026-12-05",
-        "edition_role": "publisher_copy"
+        "edition_role": "publisher_copy",
+        "sha256": "a6098657c01e61507fb34202619c0735e2db4dc5d3b1a084c81a134c54f742c6"
       },
       {
         "concept_doi": "10.5281/zenodo.19401432",
         "exact_release_doi": "10.5281/zenodo.24868183",
         "publisher_url": "https://zenodo.org/records/24868183",
         "publisher_publication_date": "2026-12-05",
-        "edition_role": "earlier_publisher_copy"
+        "edition_role": "earlier_publisher_copy",
+        "sha256": "f5906c3845853bac1a8ffaa068af76e4afd788320ab6b3001afa1fc67830a51c"
       },
       {
         "concept_doi": "10.5281/zenodo.19401432",
@@ -2114,6 +2307,19 @@
     ],
     "research_groups": [
       "Millennium / Mathematics"
+    ],
+    "publication_records": [
+      {
+        "title": "Closure by Exhaustion for Same-Scope Operators under Admissibility",
+        "concept_doi": "10.5281/zenodo.19183407",
+        "exact_release_doi": "10.5281/zenodo.22875348",
+        "publisher_url": "https://zenodo.org/records/22875348",
+        "publisher_publication_date": "2026-09-21",
+        "metadata_url": "https://zenodo.org/api/records/22875348",
+        "applies_to_edition_sha256": "cd4c09a3cb4eae70dc1082ffc0fcb66e1914fab6e5f49cecd164fd9ec2f42051",
+        "sha256": "cd4c09a3cb4eae70dc1082ffc0fcb66e1914fab6e5f49cecd164fd9ec2f42051",
+        "edition_role": "publisher_copy"
+      }
     ]
   },
   {
@@ -2239,7 +2445,42 @@
         "title": "Anchor, Tensor, and Skin: A Fixed-Domain Decomposition Theorem for Admissible Description (Normal Form Capstone)"
       }
     ],
-    "updated_date": "2026-11-19"
+    "updated_date": "2026-11-19",
+    "publication_records": [
+      {
+        "title": "Anchor, Tensor, and Skin: A Fixed-Domain Decomposition Theorem for Admissible Description (Normal Form Capstone)",
+        "concept_doi": "10.5281/zenodo.18678041",
+        "exact_release_doi": "10.5281/zenodo.24357281",
+        "publisher_url": "https://zenodo.org/records/24357281",
+        "publisher_publication_date": "2026-11-19",
+        "metadata_url": "https://zenodo.org/api/records/24357281",
+        "applies_to_edition_sha256": "832fb5482ed3eaaa8ac8f6aaf8d722c8504c3bfdb1f7c2d51e1d64dd4428e3a2",
+        "sha256": "832fb5482ed3eaaa8ac8f6aaf8d722c8504c3bfdb1f7c2d51e1d64dd4428e3a2",
+        "edition_role": "publisher_copy"
+      },
+      {
+        "title": "Anchor, Tensor, and Skin: A Fixed-Domain Decomposition Theorem for Admissible Description (Normal Form Capstone)",
+        "concept_doi": "10.5281/zenodo.18678041",
+        "exact_release_doi": "10.5281/zenodo.22875011",
+        "publisher_url": "https://zenodo.org/records/22875011",
+        "publisher_publication_date": "2026-09-21",
+        "metadata_url": "https://zenodo.org/api/records/22875011",
+        "applies_to_edition_sha256": "1624eacd530dcdaaedec184414c8a7eab8d5096805aee9ffa5452b6f51638c7b",
+        "sha256": "1624eacd530dcdaaedec184414c8a7eab8d5096805aee9ffa5452b6f51638c7b",
+        "edition_role": "publisher_copy"
+      },
+      {
+        "title": "Anchor, Tensor, and Skin: A Fixed-Domain Decomposition Theorem for Admissible Description (Normal Form Capstone)",
+        "concept_doi": "10.5281/zenodo.18678041",
+        "exact_release_doi": "10.5281/zenodo.22858722",
+        "publisher_url": "https://zenodo.org/records/22858722",
+        "publisher_publication_date": "2026-09-20",
+        "metadata_url": "https://zenodo.org/api/records/22858722",
+        "applies_to_edition_sha256": "b8ba389381b766c6be507239f888d4afa81c0bb86d9c47284637e039ee55f72d",
+        "sha256": "b8ba389381b766c6be507239f888d4afa81c0bb86d9c47284637e039ee55f72d",
+        "edition_role": "publisher_copy"
+      }
+    ]
   },
   {
     "title": "Boundary-Trace Fixation under Admissibility",
@@ -2282,7 +2523,20 @@
         "edition_role": "historical_edition"
       }
     ],
-    "updated_date": "2026-10-08"
+    "updated_date": "2026-10-08",
+    "publication_records": [
+      {
+        "title": "Boundary-Trace Fixation under Admissibility",
+        "concept_doi": "10.5281/zenodo.19988044",
+        "exact_release_doi": "10.5281/zenodo.23226384",
+        "publisher_url": "https://zenodo.org/records/23226384",
+        "publisher_publication_date": "2026-10-08",
+        "metadata_url": "https://zenodo.org/api/records/23226384",
+        "applies_to_edition_sha256": "0ce6129e25319db8461a27a8d620672160ed1729203407ba80f10c10f7fbcab5",
+        "sha256": "0ce6129e25319db8461a27a8d620672160ed1729203407ba80f10c10f7fbcab5",
+        "edition_role": "publisher_copy"
+      }
+    ]
   },
   {
     "title": "Constraint-Bundle Forcing under Fixed-Domain Evaluability",
@@ -2386,7 +2640,20 @@
     "subjects": [
       "Gravity and quantum dynamics"
     ],
-    "research_groups": []
+    "research_groups": [],
+    "publication_records": [
+      {
+        "title": "Gravity as Structural Necessity",
+        "concept_doi": "10.5281/zenodo.19945401",
+        "exact_release_doi": "10.5281/zenodo.23038472",
+        "publisher_url": "https://zenodo.org/records/23038472",
+        "publisher_publication_date": "2026-09-29",
+        "metadata_url": "https://zenodo.org/api/records/23038472",
+        "applies_to_edition_sha256": "0c4fd70bf6d93fd12d9254db8a4e5273f2556aaeaddb578fdbe06769eebf2ade",
+        "sha256": "0c4fd70bf6d93fd12d9254db8a4e5273f2556aaeaddb578fdbe06769eebf2ade",
+        "edition_role": "publisher_copy"
+      }
+    ]
   },
   {
     "title": "Free Will as Admissible Commitment: An AASC Account of Responsibility-Authorship Without Outcome Selection",
@@ -2491,7 +2758,20 @@
     "subjects": [
       "Other research"
     ],
-    "research_groups": []
+    "research_groups": [],
+    "publication_records": [
+      {
+        "title": "Flavor Transition, Mixing, and Generation Cardinality",
+        "concept_doi": "10.5281/zenodo.21214028",
+        "exact_release_doi": "10.5281/zenodo.22892993",
+        "publisher_url": "https://zenodo.org/records/22892993",
+        "publisher_publication_date": "2026-09-22",
+        "metadata_url": "https://zenodo.org/api/records/22892993",
+        "applies_to_edition_sha256": "a39fe7e8174bc80892d8225fc6e3d17cab5acc24f7b729e2223aa1c322b34414",
+        "sha256": "a39fe7e8174bc80892d8225fc6e3d17cab5acc24f7b729e2223aa1c322b34414",
+        "edition_role": "publisher_copy"
+      }
+    ]
   },
   {
     "title": "Gauge Carriers: Photon, Gluon, and Weak-Boson Standing",
@@ -2754,6 +3034,19 @@
     ],
     "research_groups": [
       "Standard Model ARC"
+    ],
+    "publication_records": [
+      {
+        "title": "Generation Cardinality as a Forced Role-Occupancy Endpoint",
+        "concept_doi": "10.5281/zenodo.21215285",
+        "exact_release_doi": "10.5281/zenodo.22877229",
+        "publisher_url": "https://zenodo.org/records/22877229",
+        "publisher_publication_date": "2026-09-21",
+        "metadata_url": "https://zenodo.org/api/records/22877229",
+        "applies_to_edition_sha256": "dec4b1c23439d1de42a10dc7f0b664ef8eeeb3387c1e9fa5c11a6b1857a4540c",
+        "sha256": "dec4b1c23439d1de42a10dc7f0b664ef8eeeb3387c1e9fa5c11a6b1857a4540c",
+        "edition_role": "publisher_copy"
+      }
     ]
   },
   {
@@ -2810,6 +3103,19 @@
     ],
     "research_groups": [
       "Standard Model ARC"
+    ],
+    "publication_records": [
+      {
+        "title": "The Standard Model Carrier Exhaustion Closure",
+        "concept_doi": "10.5281/zenodo.21214336",
+        "exact_release_doi": "10.5281/zenodo.22893043",
+        "publisher_url": "https://zenodo.org/records/22893043",
+        "publisher_publication_date": "2026-09-22",
+        "metadata_url": "https://zenodo.org/api/records/22893043",
+        "applies_to_edition_sha256": "03dbf5f4e69d6f1ca676dbd0b68ef6b5c3fe559d65fff7924bcb765ebc9c67db",
+        "sha256": "03dbf5f4e69d6f1ca676dbd0b68ef6b5c3fe559d65fff7924bcb765ebc9c67db",
+        "edition_role": "publisher_copy"
+      }
     ]
   },
   {
@@ -3348,7 +3654,31 @@
         "title": "The AMetric Boundary as a Unique Regime-Invariant Constraint on Admissibility-Bearing Construction"
       }
     ],
-    "updated_date": "2026-11-18"
+    "updated_date": "2026-11-18",
+    "publication_records": [
+      {
+        "title": "The AMetric Boundary as a Unique Regime-Invariant Constraint on Admissibility-Bearing Construction",
+        "concept_doi": "10.5281/zenodo.18603144",
+        "exact_release_doi": "10.5281/zenodo.24331743",
+        "publisher_url": "https://zenodo.org/records/24331743",
+        "publisher_publication_date": "2026-11-18",
+        "metadata_url": "https://zenodo.org/api/records/24331743",
+        "applies_to_edition_sha256": "21f51f60d38b36e4169e07ebf86e8a2372be2af7eee5b9f7279eba14342ce54d",
+        "sha256": "21f51f60d38b36e4169e07ebf86e8a2372be2af7eee5b9f7279eba14342ce54d",
+        "edition_role": "publisher_copy"
+      },
+      {
+        "title": "The AMetric Boundary as a Unique Regime-Invariant Constraint on Admissibility-Bearing Construction",
+        "concept_doi": "10.5281/zenodo.18603144",
+        "exact_release_doi": "10.5281/zenodo.22848051",
+        "publisher_url": "https://zenodo.org/records/22848051",
+        "publisher_publication_date": "2026-09-19",
+        "metadata_url": "https://zenodo.org/api/records/22848051",
+        "applies_to_edition_sha256": "fd0da8feb70e61de9474cc459ca8de6af2619206d439e62425e88334161a535e",
+        "sha256": "fd0da8feb70e61de9474cc459ca8de6af2619206d439e62425e88334161a535e",
+        "edition_role": "publisher_copy"
+      }
+    ]
   },
   {
     "title": "Quantum Measurement under AASC: Physical Sources, Finite Detectors, Persistent Records and Actual Events",
@@ -3378,6 +3708,19 @@
     ],
     "research_groups": [
       "Quantum Measurement and Entanglement"
+    ],
+    "publication_records": [
+      {
+        "title": "Quantum Measurement under AASC",
+        "concept_doi": "10.5281/zenodo.22693784",
+        "exact_release_doi": "10.5281/zenodo.22693785",
+        "publisher_url": "https://zenodo.org/records/22693785",
+        "publisher_publication_date": "2026-09-10",
+        "metadata_url": "https://zenodo.org/api/records/22693785",
+        "applies_to_edition_sha256": "2ac6b35e9db0134f912435bb35082ac9d25751f952c817424308017e52aa4096",
+        "sha256": "2ac6b35e9db0134f912435bb35082ac9d25751f952c817424308017e52aa4096",
+        "edition_role": "publisher_copy"
+      }
     ]
   },
   {
@@ -3406,6 +3749,19 @@
     ],
     "research_groups": [
       "Symmetry Arc"
+    ],
+    "publication_records": [
+      {
+        "title": "Standing Carrier Identity Closure",
+        "concept_doi": "10.5281/zenodo.22337280",
+        "exact_release_doi": "10.5281/zenodo.22337281",
+        "publisher_url": "https://zenodo.org/records/22337281",
+        "publisher_publication_date": "2026-09-05",
+        "metadata_url": "https://zenodo.org/api/records/22337281",
+        "applies_to_edition_sha256": "1d6d988abd5b89aee374e554091932a26ae7cbfe535a42efe8cf805c10168121",
+        "sha256": "1d6d988abd5b89aee374e554091932a26ae7cbfe535a42efe8cf805c10168121",
+        "edition_role": "publisher_copy"
+      }
     ]
   },
   {
@@ -3433,6 +3789,19 @@
     ],
     "research_groups": [
       "Symmetry Arc"
+    ],
+    "publication_records": [
+      {
+        "title": "The Symmetry Status",
+        "concept_doi": "10.5281/zenodo.22337569",
+        "exact_release_doi": "10.5281/zenodo.22337570",
+        "publisher_url": "https://zenodo.org/records/22337570",
+        "publisher_publication_date": "2026-09-05",
+        "metadata_url": "https://zenodo.org/api/records/22337570",
+        "applies_to_edition_sha256": "705baa42b3f7001e47e5007e80139f6945ae374b306125a6a8288140375f5b86",
+        "sha256": "705baa42b3f7001e47e5007e80139f6945ae374b306125a6a8288140375f5b86",
+        "edition_role": "publisher_copy"
+      }
     ]
   },
   {
@@ -3461,6 +3830,19 @@
     ],
     "research_groups": [
       "Symmetry Arc"
+    ],
+    "publication_records": [
+      {
+        "title": "Gauge Architecture and Gauge Skin in the Standard Model",
+        "concept_doi": "10.5281/zenodo.22338095",
+        "exact_release_doi": "10.5281/zenodo.22338096",
+        "publisher_url": "https://zenodo.org/records/22338096",
+        "publisher_publication_date": "2026-09-05",
+        "metadata_url": "https://zenodo.org/api/records/22338096",
+        "applies_to_edition_sha256": "2bdef8be8dcc24b49bb0152e5c06bfab0ff3ee0b2aa472e0c48cecc3caa0a3b0",
+        "sha256": "2bdef8be8dcc24b49bb0152e5c06bfab0ff3ee0b2aa472e0c48cecc3caa0a3b0",
+        "edition_role": "publisher_copy"
+      }
     ]
   },
   {
@@ -3489,6 +3871,19 @@
     ],
     "research_groups": [
       "Symmetry Arc"
+    ],
+    "publication_records": [
+      {
+        "title": "Spacetime Symmetry as Domain Anchor",
+        "concept_doi": "10.5281/zenodo.22347967",
+        "exact_release_doi": "10.5281/zenodo.22347968",
+        "publisher_url": "https://zenodo.org/records/22347968",
+        "publisher_publication_date": "2026-09-05",
+        "metadata_url": "https://zenodo.org/api/records/22347968",
+        "applies_to_edition_sha256": "86d4db21eeb3aae10282f540ede354e95b5b410a5e46e00ac8c91c7f60e78e8e",
+        "sha256": "86d4db21eeb3aae10282f540ede354e95b5b410a5e46e00ac8c91c7f60e78e8e",
+        "edition_role": "publisher_copy"
+      }
     ]
   },
   {
@@ -3516,6 +3911,19 @@
     ],
     "research_groups": [
       "Symmetry Arc"
+    ],
+    "publication_records": [
+      {
+        "title": "Anomalies as Structural Obstructions",
+        "concept_doi": "10.5281/zenodo.22348528",
+        "exact_release_doi": "10.5281/zenodo.22348529",
+        "publisher_url": "https://zenodo.org/records/22348529",
+        "publisher_publication_date": "2026-09-05",
+        "metadata_url": "https://zenodo.org/api/records/22348529",
+        "applies_to_edition_sha256": "c85e1342b5a6390b7647c81658bf96fe9669da0ae420116a52c7f57958b7824c",
+        "sha256": "c85e1342b5a6390b7647c81658bf96fe9669da0ae420116a52c7f57958b7824c",
+        "edition_role": "publisher_copy"
+      }
     ]
   },
   {
@@ -3544,6 +3952,19 @@
     ],
     "research_groups": [
       "Symmetry Arc"
+    ],
+    "publication_records": [
+      {
+        "title": "The Discrete Symmetry Ledger of the Standard Model",
+        "concept_doi": "10.5281/zenodo.22348704",
+        "exact_release_doi": "10.5281/zenodo.22348705",
+        "publisher_url": "https://zenodo.org/records/22348705",
+        "publisher_publication_date": "2026-09-05",
+        "metadata_url": "https://zenodo.org/api/records/22348705",
+        "applies_to_edition_sha256": "6dbecf45ab7b4d3cfae2d049b2641992809d2664d3ece1263911c064790a7b6c",
+        "sha256": "6dbecf45ab7b4d3cfae2d049b2641992809d2664d3ece1263911c064790a7b6c",
+        "edition_role": "publisher_copy"
+      }
     ]
   },
   {
@@ -3571,6 +3992,19 @@
     ],
     "research_groups": [
       "Symmetry Arc"
+    ],
+    "publication_records": [
+      {
+        "title": "Flavor Symmetry, Basis Skin, Spurion Structure, and Invariant Normal Form",
+        "concept_doi": "10.5281/zenodo.22587689",
+        "exact_release_doi": "10.5281/zenodo.22587690",
+        "publisher_url": "https://zenodo.org/records/22587690",
+        "publisher_publication_date": "2026-09-07",
+        "metadata_url": "https://zenodo.org/api/records/22587690",
+        "applies_to_edition_sha256": "830636cf1af7b211e812f0632787a594bdcf604f997693a31ed00eb4ae6c2eba",
+        "sha256": "830636cf1af7b211e812f0632787a594bdcf604f997693a31ed00eb4ae6c2eba",
+        "edition_role": "publisher_copy"
+      }
     ]
   },
   {
@@ -3598,6 +4032,19 @@
     ],
     "research_groups": [
       "Symmetry Arc"
+    ],
+    "publication_records": [
+      {
+        "title": "Chiral, Custodial, and Infrared Symmetries",
+        "concept_doi": "10.5281/zenodo.22589866",
+        "exact_release_doi": "10.5281/zenodo.22589867",
+        "publisher_url": "https://zenodo.org/records/22589867",
+        "publisher_publication_date": "2026-09-07",
+        "metadata_url": "https://zenodo.org/api/records/22589867",
+        "applies_to_edition_sha256": "185eaa93cd08f7033c2360de2fc1bbae87e8be1f308e741468da7bd57c4ef0ef",
+        "sha256": "185eaa93cd08f7033c2360de2fc1bbae87e8be1f308e741468da7bd57c4ef0ef",
+        "edition_role": "publisher_copy"
+      }
     ]
   },
   {
@@ -3626,6 +4073,19 @@
     ],
     "research_groups": [
       "Symmetry Arc"
+    ],
+    "publication_records": [
+      {
+        "title": "Accidental Symmetry by Operator Dimension: Baryon, Lepton, and Their Remnants",
+        "concept_doi": "10.5281/zenodo.22591931",
+        "exact_release_doi": "10.5281/zenodo.22591932",
+        "publisher_url": "https://zenodo.org/records/22591932",
+        "publisher_publication_date": "2026-09-07",
+        "metadata_url": "https://zenodo.org/api/records/22591932",
+        "applies_to_edition_sha256": "294aeb85e648c0c7a0b66a0e8cda04393497b3d3f52768adbb2a72081a91fb89",
+        "sha256": "294aeb85e648c0c7a0b66a0e8cda04393497b3d3f52768adbb2a72081a91fb89",
+        "edition_role": "publisher_copy"
+      }
     ]
   },
   {
@@ -3655,6 +4115,19 @@
     ],
     "research_groups": [
       "Symmetry Arc"
+    ],
+    "publication_records": [
+      {
+        "title": "Electroweak Vacuum Fixation and Residual-Spectrum Rigidity",
+        "concept_doi": "10.5281/zenodo.22593311",
+        "exact_release_doi": "10.5281/zenodo.22593312",
+        "publisher_url": "https://zenodo.org/records/22593312",
+        "publisher_publication_date": "2026-09-07",
+        "metadata_url": "https://zenodo.org/api/records/22593312",
+        "applies_to_edition_sha256": "aa395b4e9748a7e48fbd54080e0d31707812dd0a092ce8eae82496f087b5bff5",
+        "sha256": "aa395b4e9748a7e48fbd54080e0d31707812dd0a092ce8eae82496f087b5bff5",
+        "edition_role": "publisher_copy"
+      }
     ]
   },
   {
@@ -3683,6 +4156,19 @@
     ],
     "research_groups": [
       "Symmetry Arc"
+    ],
+    "publication_records": [
+      {
+        "title": "Global Form and Generalized Symmetry of the Standard Model",
+        "concept_doi": "10.5281/zenodo.22595005",
+        "exact_release_doi": "10.5281/zenodo.22595006",
+        "publisher_url": "https://zenodo.org/records/22595006",
+        "publisher_publication_date": "2026-09-07",
+        "metadata_url": "https://zenodo.org/api/records/22595006",
+        "applies_to_edition_sha256": "0a9e252ce132ba69ed54b03c282d0c1c30992b6fae27a36697cf918e46bde4a2",
+        "sha256": "0a9e252ce132ba69ed54b03c282d0c1c30992b6fae27a36697cf918e46bde4a2",
+        "edition_role": "publisher_copy"
+      }
     ]
   },
   {
@@ -3710,6 +4196,19 @@
     ],
     "research_groups": [
       "Symmetry Arc"
+    ],
+    "publication_records": [
+      {
+        "title": "Scale, Renormalization Group, and Emergent Symmetry",
+        "concept_doi": "10.5281/zenodo.22597123",
+        "exact_release_doi": "10.5281/zenodo.22597124",
+        "publisher_url": "https://zenodo.org/records/22597124",
+        "publisher_publication_date": "2026-09-07",
+        "metadata_url": "https://zenodo.org/api/records/22597124",
+        "applies_to_edition_sha256": "f01fce9029761f7666271d1bbe9e8c0d091f90b1a1da9b21dadda234808a9dc3",
+        "sha256": "f01fce9029761f7666271d1bbe9e8c0d091f90b1a1da9b21dadda234808a9dc3",
+        "edition_role": "publisher_copy"
+      }
     ]
   },
   {
@@ -3739,6 +4238,19 @@
     ],
     "research_groups": [
       "Symmetry Arc"
+    ],
+    "publication_records": [
+      {
+        "title": "The Standard Model Symmetry Atlas and Exhaustion Closure",
+        "concept_doi": "10.5281/zenodo.22636150",
+        "exact_release_doi": "10.5281/zenodo.22636151",
+        "publisher_url": "https://zenodo.org/records/22636151",
+        "publisher_publication_date": "2026-09-07",
+        "metadata_url": "https://zenodo.org/api/records/22636151",
+        "applies_to_edition_sha256": "ce61fd7d35486ff006934da2682d8fa65990b101c4e79abc0a896db55a8fdf66",
+        "sha256": "ce61fd7d35486ff006934da2682d8fa65990b101c4e79abc0a896db55a8fdf66",
+        "edition_role": "publisher_copy"
+      }
     ]
   },
   {
@@ -3792,7 +4304,31 @@
     "subjects": [
       "Standard Model"
     ],
-    "research_groups": []
+    "research_groups": [],
+    "publication_records": [
+      {
+        "title": "Premetric Exact-Three Root Structure and the Generation-Governed Standard-Model Matter Bundle",
+        "concept_doi": "10.5281/zenodo.22661742",
+        "exact_release_doi": "10.5281/zenodo.22892532",
+        "publisher_url": "https://zenodo.org/records/22892532",
+        "publisher_publication_date": "2026-09-22",
+        "metadata_url": "https://zenodo.org/api/records/22892532",
+        "applies_to_edition_sha256": "0cd7851327e2a91703428a67cb315775ccfc2f850a64d5152015fa19b8f6064e",
+        "sha256": "0cd7851327e2a91703428a67cb315775ccfc2f850a64d5152015fa19b8f6064e",
+        "edition_role": "publisher_copy"
+      },
+      {
+        "title": "Premetric Exact-Three Root Structure and the Generation-Governed Standard-Model Matter Bundle",
+        "concept_doi": "10.5281/zenodo.22661742",
+        "exact_release_doi": "10.5281/zenodo.22661743",
+        "publisher_url": "https://zenodo.org/records/22661743",
+        "publisher_publication_date": "2026-09-08",
+        "metadata_url": "https://zenodo.org/api/records/22661743",
+        "applies_to_edition_sha256": "71ed38a71402e7ce79d1cd216ec1e0d473d9ba422de0b917846cf8d21822b1cc",
+        "sha256": "71ed38a71402e7ce79d1cd216ec1e0d473d9ba422de0b917846cf8d21822b1cc",
+        "edition_role": "publisher_copy"
+      }
+    ]
   },
   {
     "title": "Terminal Nonpromotion and Target-Relative Factorization in Charged and Colored Matter",
@@ -3820,7 +4356,31 @@
     "subjects": [
       "Standard Model"
     ],
-    "research_groups": []
+    "research_groups": [],
+    "publication_records": [
+      {
+        "title": "Terminal Nonpromotion and Target-Relative Factorization in Charged and Colored Matter",
+        "concept_doi": "10.5281/zenodo.22661888",
+        "exact_release_doi": "10.5281/zenodo.22892608",
+        "publisher_url": "https://zenodo.org/records/22892608",
+        "publisher_publication_date": "2026-09-22",
+        "metadata_url": "https://zenodo.org/api/records/22892608",
+        "applies_to_edition_sha256": "bbb51ad6be304512479353f6c033d20b1f034afc1b6167e4fd27fb6ec1c26229",
+        "sha256": "bbb51ad6be304512479353f6c033d20b1f034afc1b6167e4fd27fb6ec1c26229",
+        "edition_role": "publisher_copy"
+      },
+      {
+        "title": "Terminal Nonpromotion and Target-Relative Factorization in Charged and Colored Matter",
+        "concept_doi": "10.5281/zenodo.22661888",
+        "exact_release_doi": "10.5281/zenodo.22661889",
+        "publisher_url": "https://zenodo.org/records/22661889",
+        "publisher_publication_date": "2026-09-08",
+        "metadata_url": "https://zenodo.org/api/records/22661889",
+        "applies_to_edition_sha256": "b51125c297e495076d518d7917c52b0f0404a5420948d6bc037eaa55f20b9bc7",
+        "sha256": "b51125c297e495076d518d7917c52b0f0404a5420948d6bc037eaa55f20b9bc7",
+        "edition_role": "publisher_copy"
+      }
+    ]
   },
   {
     "title": "Structural Universality and Exact Terminal Bifurcation",
@@ -3848,7 +4408,31 @@
     "subjects": [
       "Standard Model"
     ],
-    "research_groups": []
+    "research_groups": [],
+    "publication_records": [
+      {
+        "title": "Structural Universality and Exact Terminal Bifurcation",
+        "concept_doi": "10.5281/zenodo.22662083",
+        "exact_release_doi": "10.5281/zenodo.22892669",
+        "publisher_url": "https://zenodo.org/records/22892669",
+        "publisher_publication_date": "2026-09-22",
+        "metadata_url": "https://zenodo.org/api/records/22892669",
+        "applies_to_edition_sha256": "ea99d4c0899eb31438266b58ceaa2aac941199eac2d49da109e9b843b3e31c81",
+        "sha256": "ea99d4c0899eb31438266b58ceaa2aac941199eac2d49da109e9b843b3e31c81",
+        "edition_role": "publisher_copy"
+      },
+      {
+        "title": "Structural Universality and Exact Terminal Bifurcation",
+        "concept_doi": "10.5281/zenodo.22662083",
+        "exact_release_doi": "10.5281/zenodo.22662084",
+        "publisher_url": "https://zenodo.org/records/22662084",
+        "publisher_publication_date": "2026-09-08",
+        "metadata_url": "https://zenodo.org/api/records/22662084",
+        "applies_to_edition_sha256": "7bbbf335be2084a230dfbb2219ca58ae983cd93b0c9ce7a94cf2ffef98940b12",
+        "sha256": "7bbbf335be2084a230dfbb2219ca58ae983cd93b0c9ce7a94cf2ffef98940b12",
+        "edition_role": "publisher_copy"
+      }
+    ]
   },
   {
     "title": "Premetric Bosonic Response Structure in the Standard Model",
@@ -3875,7 +4459,31 @@
     "subjects": [
       "Standard Model"
     ],
-    "research_groups": []
+    "research_groups": [],
+    "publication_records": [
+      {
+        "title": "Premetric Bosonic Response Structure in the Standard Model",
+        "concept_doi": "10.5281/zenodo.22662358",
+        "exact_release_doi": "10.5281/zenodo.22892116",
+        "publisher_url": "https://zenodo.org/records/22892116",
+        "publisher_publication_date": "2026-09-22",
+        "metadata_url": "https://zenodo.org/api/records/22892116",
+        "applies_to_edition_sha256": "e0b6e9121a06c9cbd743e00e962c22e10b2e6231fba43b03b8e1c02e6bff45f5",
+        "sha256": "e0b6e9121a06c9cbd743e00e962c22e10b2e6231fba43b03b8e1c02e6bff45f5",
+        "edition_role": "publisher_copy"
+      },
+      {
+        "title": "Premetric Bosonic Response Structure in the Standard Model",
+        "concept_doi": "10.5281/zenodo.22662358",
+        "exact_release_doi": "10.5281/zenodo.22662359",
+        "publisher_url": "https://zenodo.org/records/22662359",
+        "publisher_publication_date": "2026-09-08",
+        "metadata_url": "https://zenodo.org/api/records/22662359",
+        "applies_to_edition_sha256": "f6d8ca32260c6023d91763c4489bb9f424221159ded5aaee532e4eb75285d456",
+        "sha256": "f6d8ca32260c6023d91763c4489bb9f424221159ded5aaee532e4eb75285d456",
+        "edition_role": "publisher_copy"
+      }
+    ]
   },
   {
     "title": "Electroweak and Higgs Realization from a Premetric Response Atlas",
@@ -3903,7 +4511,31 @@
       "Standard Model",
       "Formalization and reference releases"
     ],
-    "research_groups": []
+    "research_groups": [],
+    "publication_records": [
+      {
+        "title": "Electroweak and Higgs Realization from a Premetric Response Atlas",
+        "concept_doi": "10.5281/zenodo.22662994",
+        "exact_release_doi": "10.5281/zenodo.22892234",
+        "publisher_url": "https://zenodo.org/records/22892234",
+        "publisher_publication_date": "2026-09-22",
+        "metadata_url": "https://zenodo.org/api/records/22892234",
+        "applies_to_edition_sha256": "259c384ac2636233f3c9461b83d2b56a18e2e62fae7c0f13d763c36e35d853ca",
+        "sha256": "259c384ac2636233f3c9461b83d2b56a18e2e62fae7c0f13d763c36e35d853ca",
+        "edition_role": "publisher_copy"
+      },
+      {
+        "title": "Electroweak and Higgs Realization from a Premetric Response Atlas",
+        "concept_doi": "10.5281/zenodo.22662994",
+        "exact_release_doi": "10.5281/zenodo.22662995",
+        "publisher_url": "https://zenodo.org/records/22662995",
+        "publisher_publication_date": "2026-09-08",
+        "metadata_url": "https://zenodo.org/api/records/22662995",
+        "applies_to_edition_sha256": "7c21882fefbf36abe795b2a8d8cf4ed925c54da7574e93bc826b0a82db1a68fd",
+        "sha256": "7c21882fefbf36abe795b2a8d8cf4ed925c54da7574e93bc826b0a82db1a68fd",
+        "edition_role": "publisher_copy"
+      }
+    ]
   },
   {
     "title": "Color Realization from a Premetric Response Atlas",
@@ -3932,7 +4564,31 @@
       "Standard Model",
       "Formalization and reference releases"
     ],
-    "research_groups": []
+    "research_groups": [],
+    "publication_records": [
+      {
+        "title": "Color Realization from a Premetric Response Atlas",
+        "concept_doi": "10.5281/zenodo.22662905",
+        "exact_release_doi": "10.5281/zenodo.22892161",
+        "publisher_url": "https://zenodo.org/records/22892161",
+        "publisher_publication_date": "2026-09-22",
+        "metadata_url": "https://zenodo.org/api/records/22892161",
+        "applies_to_edition_sha256": "23cf993f74e2e1d32b2dd6cd27b07a2f27fd6075493e320b1ee63f5e7ee154b0",
+        "sha256": "23cf993f74e2e1d32b2dd6cd27b07a2f27fd6075493e320b1ee63f5e7ee154b0",
+        "edition_role": "publisher_copy"
+      },
+      {
+        "title": "Color Realization from a Premetric Response Atlas",
+        "concept_doi": "10.5281/zenodo.22662905",
+        "exact_release_doi": "10.5281/zenodo.22662906",
+        "publisher_url": "https://zenodo.org/records/22662906",
+        "publisher_publication_date": "2026-09-08",
+        "metadata_url": "https://zenodo.org/api/records/22662906",
+        "applies_to_edition_sha256": "0e7de1382abc36797cb3d3d4a678be9efc3dbb086e1e9c99d26b6f596af76a3a",
+        "sha256": "0e7de1382abc36797cb3d3d4a678be9efc3dbb086e1e9c99d26b6f596af76a3a",
+        "edition_role": "publisher_copy"
+      }
+    ]
   },
   {
     "title": "The Bosonic Carrier–Response–Projection Atlas",
@@ -3960,7 +4616,31 @@
       "Standard Model",
       "Formalization and reference releases"
     ],
-    "research_groups": []
+    "research_groups": [],
+    "publication_records": [
+      {
+        "title": "The Bosonic Carrier–Response–Projection Atlas",
+        "concept_doi": "10.5281/zenodo.22663085",
+        "exact_release_doi": "10.5281/zenodo.22892264",
+        "publisher_url": "https://zenodo.org/records/22892264",
+        "publisher_publication_date": "2026-09-22",
+        "metadata_url": "https://zenodo.org/api/records/22892264",
+        "applies_to_edition_sha256": "e49ab6c45a80db6dfc376a9fac806b705ee0751aaa7c7cf937e82f932c22dc64",
+        "sha256": "e49ab6c45a80db6dfc376a9fac806b705ee0751aaa7c7cf937e82f932c22dc64",
+        "edition_role": "publisher_copy"
+      },
+      {
+        "title": "The Bosonic Carrier–Response–Projection Atlas",
+        "concept_doi": "10.5281/zenodo.22663085",
+        "exact_release_doi": "10.5281/zenodo.22663086",
+        "publisher_url": "https://zenodo.org/records/22663086",
+        "publisher_publication_date": "2026-09-08",
+        "metadata_url": "https://zenodo.org/api/records/22663086",
+        "applies_to_edition_sha256": "701e5ef78a503d1706da64857456a27db6a5f7d6b7fd1c377ad14c8295f59255",
+        "sha256": "701e5ef78a503d1706da64857456a27db6a5f7d6b7fd1c377ad14c8295f59255",
+        "edition_role": "publisher_copy"
+      }
+    ]
   },
   {
     "title": "The Standard Model as a Constraint-Derived Carrier–Response Structure",
@@ -3987,7 +4667,31 @@
     "subjects": [
       "Standard Model"
     ],
-    "research_groups": []
+    "research_groups": [],
+    "publication_records": [
+      {
+        "title": "The Standard Model as a Constraint-Derived Carrier–Response Structure",
+        "concept_doi": "10.5281/zenodo.22663327",
+        "exact_release_doi": "10.5281/zenodo.22892464",
+        "publisher_url": "https://zenodo.org/records/22892464",
+        "publisher_publication_date": "2026-09-22",
+        "metadata_url": "https://zenodo.org/api/records/22892464",
+        "applies_to_edition_sha256": "5566d53032ff7971b3d401c1e27944caa063c013ef49fd6da2978aca50070935",
+        "sha256": "5566d53032ff7971b3d401c1e27944caa063c013ef49fd6da2978aca50070935",
+        "edition_role": "publisher_copy"
+      },
+      {
+        "title": "The Standard Model as a Constraint-Derived Carrier–Response Structure",
+        "concept_doi": "10.5281/zenodo.22663327",
+        "exact_release_doi": "10.5281/zenodo.22663328",
+        "publisher_url": "https://zenodo.org/records/22663328",
+        "publisher_publication_date": "2026-09-08",
+        "metadata_url": "https://zenodo.org/api/records/22663328",
+        "applies_to_edition_sha256": "39608c7aecd62e48d31b2c70d8be2dea78e9d40e87fccb69c27f70a567594952",
+        "sha256": "39608c7aecd62e48d31b2c70d8be2dea78e9d40e87fccb69c27f70a567594952",
+        "edition_role": "publisher_copy"
+      }
+    ]
   },
   {
     "title": "Classical Standard Model and Gravity from a Common Constraint-Governed Source",
@@ -4016,7 +4720,31 @@
       "Standard Model",
       "Gravity and quantum dynamics"
     ],
-    "research_groups": []
+    "research_groups": [],
+    "publication_records": [
+      {
+        "title": "Classical Standard Model and Gravity from a Common Constraint-Governed Source",
+        "concept_doi": "10.5281/zenodo.22663416",
+        "exact_release_doi": "10.5281/zenodo.22892317",
+        "publisher_url": "https://zenodo.org/records/22892317",
+        "publisher_publication_date": "2026-09-22",
+        "metadata_url": "https://zenodo.org/api/records/22892317",
+        "applies_to_edition_sha256": "12d16d236b7c882033880e38150f1aea883251720cd0b34b812e97b4933953fc",
+        "sha256": "12d16d236b7c882033880e38150f1aea883251720cd0b34b812e97b4933953fc",
+        "edition_role": "publisher_copy"
+      },
+      {
+        "title": "Classical Standard Model and Gravity from a Common Constraint-Governed Source",
+        "concept_doi": "10.5281/zenodo.22663416",
+        "exact_release_doi": "10.5281/zenodo.22663417",
+        "publisher_url": "https://zenodo.org/records/22663417",
+        "publisher_publication_date": "2026-09-08",
+        "metadata_url": "https://zenodo.org/api/records/22663417",
+        "applies_to_edition_sha256": "3e2da988e2d044585cd9eabb283fe8f678c7439bda36be743c96491f2ff68729",
+        "sha256": "3e2da988e2d044585cd9eabb283fe8f678c7439bda36be743c96491f2ff68729",
+        "edition_role": "publisher_copy"
+      }
+    ]
   },
   {
     "title": "Common Physical Sources for a Constraint-Derived Standard Model",
@@ -4044,7 +4772,31 @@
     "subjects": [
       "Standard Model"
     ],
-    "research_groups": []
+    "research_groups": [],
+    "publication_records": [
+      {
+        "title": "Common Physical Sources for a Constraint-Derived Standard Model",
+        "concept_doi": "10.5281/zenodo.22663481",
+        "exact_release_doi": "10.5281/zenodo.22892359",
+        "publisher_url": "https://zenodo.org/records/22892359",
+        "publisher_publication_date": "2026-09-22",
+        "metadata_url": "https://zenodo.org/api/records/22892359",
+        "applies_to_edition_sha256": "f13b11f5446844b69008f8a7c21a8caa6a542b9ed8ef014f92709b6f6960414f",
+        "sha256": "f13b11f5446844b69008f8a7c21a8caa6a542b9ed8ef014f92709b6f6960414f",
+        "edition_role": "publisher_copy"
+      },
+      {
+        "title": "Common Physical Sources for a Constraint-Derived Standard Model",
+        "concept_doi": "10.5281/zenodo.22663481",
+        "exact_release_doi": "10.5281/zenodo.22663482",
+        "publisher_url": "https://zenodo.org/records/22663482",
+        "publisher_publication_date": "2026-09-08",
+        "metadata_url": "https://zenodo.org/api/records/22663482",
+        "applies_to_edition_sha256": "80d5a8a15ac59a3be5fc9cc8f8dd746ea02d4b8a9b40cc4add7187a1ea6f14d9",
+        "sha256": "80d5a8a15ac59a3be5fc9cc8f8dd746ea02d4b8a9b40cc4add7187a1ea6f14d9",
+        "edition_role": "publisher_copy"
+      }
+    ]
   },
   {
     "title": "The Persistence Bearer and the Reconstruction of Standard-Model Roles",
@@ -4072,7 +4824,31 @@
     "subjects": [
       "Standard Model"
     ],
-    "research_groups": []
+    "research_groups": [],
+    "publication_records": [
+      {
+        "title": "The Persistence Bearer and the Reconstruction of Standard-Model Roles",
+        "concept_doi": "10.5281/zenodo.22663541",
+        "exact_release_doi": "10.5281/zenodo.22892410",
+        "publisher_url": "https://zenodo.org/records/22892410",
+        "publisher_publication_date": "2026-09-22",
+        "metadata_url": "https://zenodo.org/api/records/22892410",
+        "applies_to_edition_sha256": "3c8ad97acb4376bc146c5ce260e93482d4827f60d782a4fdb8916ece124a0433",
+        "sha256": "3c8ad97acb4376bc146c5ce260e93482d4827f60d782a4fdb8916ece124a0433",
+        "edition_role": "publisher_copy"
+      },
+      {
+        "title": "The Persistence Bearer and the Reconstruction of Standard-Model Roles",
+        "concept_doi": "10.5281/zenodo.22663541",
+        "exact_release_doi": "10.5281/zenodo.22663542",
+        "publisher_url": "https://zenodo.org/records/22663542",
+        "publisher_publication_date": "2026-09-08",
+        "metadata_url": "https://zenodo.org/api/records/22663542",
+        "applies_to_edition_sha256": "cb06b4aa309b5cb2ca9409bf37f4c1ee8579077b7c14ae1904b2b8269e1185b0",
+        "sha256": "cb06b4aa309b5cb2ca9409bf37f4c1ee8579077b7c14ae1904b2b8269e1185b0",
+        "edition_role": "publisher_copy"
+      }
+    ]
   },
   {
     "id": "pcr-1",
@@ -4132,6 +4908,19 @@
     ],
     "research_groups": [
       "Neutrino Carrier Arc"
+    ],
+    "publication_records": [
+      {
+        "title": "Complete Physical Interface of the Neutrino Propagation Role Complex",
+        "concept_doi": "10.5281/zenodo.22723447",
+        "exact_release_doi": "10.5281/zenodo.22723448",
+        "publisher_url": "https://zenodo.org/records/22723448",
+        "publisher_publication_date": "2026-09-12",
+        "metadata_url": "https://zenodo.org/api/records/22723448",
+        "applies_to_edition_sha256": "53cc35ed9153e8fb7e06b8e35d8f93aa36a23604c54de4d4ceaeb50156ab9809",
+        "sha256": "53cc35ed9153e8fb7e06b8e35d8f93aa36a23604c54de4d4ceaeb50156ab9809",
+        "edition_role": "publisher_copy"
+      }
     ]
   },
   {
@@ -4162,6 +4951,19 @@
     ],
     "research_groups": [
       "Neutrino Carrier Arc"
+    ],
+    "publication_records": [
+      {
+        "title": "Source-First Exhaustion of the Physical Carrier Universe",
+        "concept_doi": "10.5281/zenodo.22724064",
+        "exact_release_doi": "10.5281/zenodo.22724065",
+        "publisher_url": "https://zenodo.org/records/22724065",
+        "publisher_publication_date": "2026-09-12",
+        "metadata_url": "https://zenodo.org/api/records/22724065",
+        "applies_to_edition_sha256": "6512b75fef6d8fc400f68db7eda53b420b059c92038f4f002b8ee88a1afa291b",
+        "sha256": "6512b75fef6d8fc400f68db7eda53b420b059c92038f4f002b8ee88a1afa291b",
+        "edition_role": "publisher_copy"
+      }
     ]
   },
   {
@@ -4192,6 +4994,19 @@
     ],
     "research_groups": [
       "Neutrino Carrier Arc"
+    ],
+    "publication_records": [
+      {
+        "title": "Simultaneous Physical Constraint Collapse of the Neutrino Carrier Universe",
+        "concept_doi": "10.5281/zenodo.22724201",
+        "exact_release_doi": "10.5281/zenodo.22724202",
+        "publisher_url": "https://zenodo.org/records/22724202",
+        "publisher_publication_date": "2026-09-12",
+        "metadata_url": "https://zenodo.org/api/records/22724202",
+        "applies_to_edition_sha256": "da29178b41dbe7671c9a16998d84e7f8cad6937881ee8792e13fec271f780ef7",
+        "sha256": "da29178b41dbe7671c9a16998d84e7f8cad6937881ee8792e13fec271f780ef7",
+        "edition_role": "publisher_copy"
+      }
     ]
   },
   {
@@ -4222,6 +5037,30 @@
     ],
     "research_groups": [
       "Neutrino Carrier Arc"
+    ],
+    "publication_records": [
+      {
+        "title": "Compatible Role-Occupancy Closure for the Neutrino Propagation Role Complex",
+        "concept_doi": "10.5281/zenodo.22724292",
+        "exact_release_doi": "10.5281/zenodo.22892799",
+        "publisher_url": "https://zenodo.org/records/22892799",
+        "publisher_publication_date": "2026-09-22",
+        "metadata_url": "https://zenodo.org/api/records/22892799",
+        "applies_to_edition_sha256": "0af9c1455e689ec4cc03c6f465e5363b5b639c40b0dc28c2b7a4a14ba1dcf6c0",
+        "sha256": "0af9c1455e689ec4cc03c6f465e5363b5b639c40b0dc28c2b7a4a14ba1dcf6c0",
+        "edition_role": "publisher_copy"
+      },
+      {
+        "title": "Compatible Role-Occupancy Closure for the Neutrino Propagation Role Complex",
+        "concept_doi": "10.5281/zenodo.22724292",
+        "exact_release_doi": "10.5281/zenodo.22724293",
+        "publisher_url": "https://zenodo.org/records/22724293",
+        "publisher_publication_date": "2026-09-12",
+        "metadata_url": "https://zenodo.org/api/records/22724293",
+        "applies_to_edition_sha256": "c2d89c8735371b04aaa33fe459a732046e645329b2ac7b53d64d7444d826e1ff",
+        "sha256": "c2d89c8735371b04aaa33fe459a732046e645329b2ac7b53d64d7444d826e1ff",
+        "edition_role": "publisher_copy"
+      }
     ]
   },
   {
@@ -4252,6 +5091,19 @@
     ],
     "research_groups": [
       "Neutrino Carrier Arc"
+    ],
+    "publication_records": [
+      {
+        "title": "Standing-Carrier Upper Closure for the Neutrino Propagation Role Complex",
+        "concept_doi": "10.5281/zenodo.22735240",
+        "exact_release_doi": "10.5281/zenodo.22735241",
+        "publisher_url": "https://zenodo.org/records/22735241",
+        "publisher_publication_date": "2026-09-13",
+        "metadata_url": "https://zenodo.org/api/records/22735241",
+        "applies_to_edition_sha256": "8112fe7e74eb307a120279b38f2e255267abe021c1567f510383d03ce7d4d668",
+        "sha256": "8112fe7e74eb307a120279b38f2e255267abe021c1567f510383d03ce7d4d668",
+        "edition_role": "publisher_copy"
+      }
     ]
   },
   {
@@ -4282,6 +5134,19 @@
     ],
     "research_groups": [
       "Neutrino Carrier Arc"
+    ],
+    "publication_records": [
+      {
+        "title": "Exact Standing-Carrier Stratification of the Neutrino Oscillation Realization Space",
+        "concept_doi": "10.5281/zenodo.22735684",
+        "exact_release_doi": "10.5281/zenodo.22735685",
+        "publisher_url": "https://zenodo.org/records/22735685",
+        "publisher_publication_date": "2026-09-13",
+        "metadata_url": "https://zenodo.org/api/records/22735685",
+        "applies_to_edition_sha256": "652e24648f2ab71623d05c281f5d7030372ca37f62184d720688b6db8a1d1c8b",
+        "sha256": "652e24648f2ab71623d05c281f5d7030372ca37f62184d720688b6db8a1d1c8b",
+        "edition_role": "publisher_copy"
+      }
     ]
   },
   {
@@ -4337,6 +5202,19 @@
     ],
     "research_groups": [
       "Neutrino Carrier Arc"
+    ],
+    "publication_records": [
+      {
+        "title": "Direct Kinematic-Mass Target Extension of the Neutrino Standing-Carrier Space",
+        "concept_doi": "10.5281/zenodo.22735890",
+        "exact_release_doi": "10.5281/zenodo.22735891",
+        "publisher_url": "https://zenodo.org/records/22735891",
+        "publisher_publication_date": "2026-09-13",
+        "metadata_url": "https://zenodo.org/api/records/22735891",
+        "applies_to_edition_sha256": "43760e7305a1d4533537e409caea45db2cbc4ef3e43acb099014514150aa118a",
+        "sha256": "43760e7305a1d4533537e409caea45db2cbc4ef3e43acb099014514150aa118a",
+        "edition_role": "publisher_copy"
+      }
     ]
   },
   {
@@ -4368,6 +5246,19 @@
     ],
     "research_groups": [
       "Neutrino Carrier Arc"
+    ],
+    "publication_records": [
+      {
+        "title": "Lepton-Number-Violating Target Extension of the Neutrino Standing-Carrier Space",
+        "concept_doi": "10.5281/zenodo.22736018",
+        "exact_release_doi": "10.5281/zenodo.22736019",
+        "publisher_url": "https://zenodo.org/records/22736019",
+        "publisher_publication_date": "2026-09-13",
+        "metadata_url": "https://zenodo.org/api/records/22736019",
+        "applies_to_edition_sha256": "d49b39f166b9d492475e152cb9167ddb8ce5813de18e2ecc0bb6445274e6924f",
+        "sha256": "d49b39f166b9d492475e152cb9167ddb8ce5813de18e2ecc0bb6445274e6924f",
+        "edition_role": "publisher_copy"
+      }
     ]
   },
   {
@@ -4398,6 +5289,19 @@
     ],
     "research_groups": [
       "Neutrino Carrier Arc"
+    ],
+    "publication_records": [
+      {
+        "title": "Heavy-State Active Closure and CLFV Extension of the Neutrino Standing-Carrier Space",
+        "concept_doi": "10.5281/zenodo.22745336",
+        "exact_release_doi": "10.5281/zenodo.22745337",
+        "publisher_url": "https://zenodo.org/records/22745337",
+        "publisher_publication_date": "2026-09-14",
+        "metadata_url": "https://zenodo.org/api/records/22745337",
+        "applies_to_edition_sha256": "6a85a629cb3e46a1b565e65f9226fd6c89c05b879d5b54ea7f153453b35452b6",
+        "sha256": "6a85a629cb3e46a1b565e65f9226fd6c89c05b879d5b54ea7f153453b35452b6",
+        "edition_role": "publisher_copy"
+      }
     ]
   },
   {
@@ -4428,6 +5332,19 @@
     ],
     "research_groups": [
       "Neutrino Carrier Arc"
+    ],
+    "publication_records": [
+      {
+        "title": "Successor Target for Quantitative Active Closure in the Neutrino Standing-Carrier Space",
+        "concept_doi": "10.5281/zenodo.22745467",
+        "exact_release_doi": "10.5281/zenodo.22745468",
+        "publisher_url": "https://zenodo.org/records/22745468",
+        "publisher_publication_date": "2026-09-14",
+        "metadata_url": "https://zenodo.org/api/records/22745468",
+        "applies_to_edition_sha256": "56b3eee8cd270422bd8bbebbad5ea412bb7257c6d2d6a75a13feedbc8725450b",
+        "sha256": "56b3eee8cd270422bd8bbebbad5ea412bb7257c6d2d6a75a13feedbc8725450b",
+        "edition_role": "publisher_copy"
+      }
     ]
   },
   {
@@ -4459,6 +5376,19 @@
     ],
     "research_groups": [
       "Neutrino Carrier Arc"
+    ],
+    "publication_records": [
+      {
+        "title": "Cosmological Population and Transport Extension of the Neutrino Standing-Carrier Space",
+        "concept_doi": "10.5281/zenodo.22745640",
+        "exact_release_doi": "10.5281/zenodo.22745641",
+        "publisher_url": "https://zenodo.org/records/22745641",
+        "publisher_publication_date": "2026-09-14",
+        "metadata_url": "https://zenodo.org/api/records/22745641",
+        "applies_to_edition_sha256": "1bba785227715a1c2cdc8d8adb150887af6a8b821db876459aa164947b175968",
+        "sha256": "1bba785227715a1c2cdc8d8adb150887af6a8b821db876459aa164947b175968",
+        "edition_role": "publisher_copy"
+      }
     ]
   },
   {
@@ -4490,6 +5420,19 @@
     ],
     "research_groups": [
       "Neutrino Carrier Arc"
+    ],
+    "publication_records": [
+      {
+        "title": "Symmetry and Charge Extensions of the Neutrino Standing-Carrier Space",
+        "concept_doi": "10.5281/zenodo.22745841",
+        "exact_release_doi": "10.5281/zenodo.22745842",
+        "publisher_url": "https://zenodo.org/records/22745842",
+        "publisher_publication_date": "2026-09-14",
+        "metadata_url": "https://zenodo.org/api/records/22745842",
+        "applies_to_edition_sha256": "11a05f39eb24c5bc364e8217b8640beb72dac125001c02ddf7c01f7dfc91c3c0",
+        "sha256": "11a05f39eb24c5bc364e8217b8640beb72dac125001c02ddf7c01f7dfc91c3c0",
+        "edition_role": "publisher_copy"
+      }
     ]
   },
   {
@@ -4520,6 +5463,19 @@
     ],
     "research_groups": [
       "Neutrino Carrier Arc"
+    ],
+    "publication_records": [
+      {
+        "title": "Joint Standing-Carrier Closure for the Neutrino Sector",
+        "concept_doi": "10.5281/zenodo.22745994",
+        "exact_release_doi": "10.5281/zenodo.22745995",
+        "publisher_url": "https://zenodo.org/records/22745995",
+        "publisher_publication_date": "2026-09-14",
+        "metadata_url": "https://zenodo.org/api/records/22745995",
+        "applies_to_edition_sha256": "8916ab48384bd74dfe7bf61c9ec740be70a73249106dc19df23a2d77555d61e1",
+        "sha256": "8916ab48384bd74dfe7bf61c9ec740be70a73249106dc19df23a2d77555d61e1",
+        "edition_role": "publisher_copy"
+      }
     ]
   },
   {
@@ -4550,6 +5506,19 @@
     ],
     "research_groups": [
       "Neutrino Carrier Arc"
+    ],
+    "publication_records": [
+      {
+        "title": "Physical Nature and Minimal Identity of the Neutrino Carrier",
+        "concept_doi": "10.5281/zenodo.22747643",
+        "exact_release_doi": "10.5281/zenodo.22747644",
+        "publisher_url": "https://zenodo.org/records/22747644",
+        "publisher_publication_date": "2026-09-14",
+        "metadata_url": "https://zenodo.org/api/records/22747644",
+        "applies_to_edition_sha256": "6085ee57c65b18b454c7f57e3646f3fcd5255cefb77f496ba5a10bd707304b65",
+        "sha256": "6085ee57c65b18b454c7f57e3646f3fcd5255cefb77f496ba5a10bd707304b65",
+        "edition_role": "publisher_copy"
+      }
     ]
   },
   {
@@ -4581,6 +5550,19 @@
     ],
     "research_groups": [
       "Neutrino Carrier Arc"
+    ],
+    "publication_records": [
+      {
+        "title": "Observable Projection and Experimental Prediction Lock for the Neutrino Carrier",
+        "concept_doi": "10.5281/zenodo.22747744",
+        "exact_release_doi": "10.5281/zenodo.22747745",
+        "publisher_url": "https://zenodo.org/records/22747745",
+        "publisher_publication_date": "2026-09-14",
+        "metadata_url": "https://zenodo.org/api/records/22747745",
+        "applies_to_edition_sha256": "87e25bfd1756b07a119d2a83e91f4e6ea9f687ee58e0ee7c9a89a59ec424887a",
+        "sha256": "87e25bfd1756b07a119d2a83e91f4e6ea9f687ee58e0ee7c9a89a59ec424887a",
+        "edition_role": "publisher_copy"
+      }
     ]
   },
   {
@@ -4611,6 +5593,19 @@
     ],
     "research_groups": [
       "Neutrino Carrier Arc"
+    ],
+    "publication_records": [
+      {
+        "title": "Structural Stability and Degeneracy Lifting of the Neutrino Heavy Sector",
+        "concept_doi": "10.5281/zenodo.22747820",
+        "exact_release_doi": "10.5281/zenodo.22747821",
+        "publisher_url": "https://zenodo.org/records/22747821",
+        "publisher_publication_date": "2026-09-14",
+        "metadata_url": "https://zenodo.org/api/records/22747821",
+        "applies_to_edition_sha256": "3eb5f66e442117a3398c92b9f1cf5f509d0df4c9c769613db9008f7482fa77ff",
+        "sha256": "3eb5f66e442117a3398c92b9f1cf5f509d0df4c9c769613db9008f7482fa77ff",
+        "edition_role": "publisher_copy"
+      }
     ]
   },
   {
@@ -4641,6 +5636,19 @@
     ],
     "research_groups": [
       "Neutrino Carrier Arc"
+    ],
+    "publication_records": [
+      {
+        "title": "A Neutrino Carrier Prediction: Robustness and a Framework for Experimental Testing",
+        "concept_doi": "10.5281/zenodo.22747926",
+        "exact_release_doi": "10.5281/zenodo.22747927",
+        "publisher_url": "https://zenodo.org/records/22747927",
+        "publisher_publication_date": "2026-09-14",
+        "metadata_url": "https://zenodo.org/api/records/22747927",
+        "applies_to_edition_sha256": "1a01c10eebe1047c710977349ac473f403d6f561985d8094a3b103ddd2159de3",
+        "sha256": "1a01c10eebe1047c710977349ac473f403d6f561985d8094a3b103ddd2159de3",
+        "edition_role": "publisher_copy"
+      }
     ]
   },
   {
@@ -4668,7 +5676,20 @@
       "Foundations",
       "Gravity and quantum dynamics"
     ],
-    "research_groups": []
+    "research_groups": [],
+    "publication_records": [
+      {
+        "title": "Special Relativity from AASC  The Necessary Kernel of Physical Objecthood and Its Lorentzian Realization",
+        "concept_doi": "10.5281/zenodo.22934088",
+        "exact_release_doi": "10.5281/zenodo.22934089",
+        "publisher_url": "https://zenodo.org/records/22934089",
+        "publisher_publication_date": "2026-09-24",
+        "metadata_url": "https://zenodo.org/api/records/22934089",
+        "applies_to_edition_sha256": "e9938d12cdb32a1da2c738a65cfc661aa15b71541c8b831d31ff3472c43d4721",
+        "sha256": "e9938d12cdb32a1da2c738a65cfc661aa15b71541c8b831d31ff3472c43d4721",
+        "edition_role": "publisher_copy"
+      }
+    ]
   },
   {
     "title": "No Primitive Lower Higgs Vacuum",
@@ -5457,7 +6478,20 @@
         "edition_role": "historical_edition"
       }
     ],
-    "updated_date": "2026-10-08"
+    "updated_date": "2026-10-08",
+    "publication_records": [
+      {
+        "title": "Boundary-Trace Fixation of Continuation Loci under AASC",
+        "concept_doi": "10.5281/zenodo.20089823",
+        "exact_release_doi": "10.5281/zenodo.23239294",
+        "publisher_url": "https://zenodo.org/records/23239294",
+        "publisher_publication_date": "2026-10-08",
+        "metadata_url": "https://zenodo.org/api/records/23239294",
+        "applies_to_edition_sha256": "7ea472133cabfbc11c3a1437f0e4ef84934bd40c7e02b458504cf1af8d5235da",
+        "sha256": "7ea472133cabfbc11c3a1437f0e4ef84934bd40c7e02b458504cf1af8d5235da",
+        "edition_role": "publisher_copy"
+      }
+    ]
   },
   {
     "title": "Continuation-Locus Induction under Admissibility-Bearing Governance",
@@ -5532,7 +6566,20 @@
         "edition_role": "historical_edition"
       }
     ],
-    "updated_date": "2026-10-08"
+    "updated_date": "2026-10-08",
+    "publication_records": [
+      {
+        "title": "The Structural Inadmissibility of the Null Regime",
+        "concept_doi": "10.5281/zenodo.20074284",
+        "exact_release_doi": "10.5281/zenodo.23238139",
+        "publisher_url": "https://zenodo.org/records/23238139",
+        "publisher_publication_date": "2026-10-08",
+        "metadata_url": "https://zenodo.org/api/records/23238139",
+        "applies_to_edition_sha256": "c49227cafad32e68afd64bd1d8410c150fa841c922b6bb46a54a88a5dcdf692a",
+        "sha256": "c49227cafad32e68afd64bd1d8410c150fa841c922b6bb46a54a88a5dcdf692a",
+        "edition_role": "publisher_copy"
+      }
+    ]
   },
   {
     "title": "Renormalization Invariance and Standing Preservation in the Non-Predictivity of Zero-Point Vacuum Energy",
@@ -6011,19 +7058,20 @@
     "url": "https://constraintsystemsinstitute.org/papers/role-occupancy-closure-under-admissibility-20371780/",
     "slug": "role-occupancy-closure-under-admissibility-20371780",
     "date": "2026-05-25",
-    "scholar_date": "2026/05/25",
+    "scholar_date": "2026/10/12",
     "context": "Role occupancy and realization",
     "report_number": "CSI-ZENODO-20371780",
-    "description": "For a fixed finite target and lawful certificate quotient, the manuscript requires exactly one compatible role-covering assignment orbit for realization. Its sufficiency result assumes role-realization completeness. This is not a bare cardinality test, a universal singleton-residue theorem or a generator of realizations.",
+    "description": "For a specified target and certificate quotient, the manuscript distinguishes genuine role-covering assignments from a mere cardinality match. Its sufficiency result is conditional on role-realization completeness.",
     "keywords": "AASC, Foundations, Role occupancy and realization",
-    "zenodo_record": "https://zenodo.org/records/20371781",
+    "zenodo_record": "https://zenodo.org/records/23307422",
     "preferred_edition": {
-      "pdf_url": "https://constraintsystemsinstitute.org/manuscripts/zenodo-20371780/sha256-eee032d8e80b3af107ddcc1cf5938c96d592faac7224f8c172774ba688990ab5/manuscript.pdf",
-      "doi": "10.5281/zenodo.20371781",
-      "publisher_publication_date": "2026-05-25",
-      "manuscript_date": null,
-      "sha256": "eee032d8e80b3af107ddcc1cf5938c96d592faac7224f8c172774ba688990ab5",
-      "pages": 26
+      "pdf_url": "https://zenodo.org/records/23307422/files/Role_Occupancy_Closure_under_Admissibility%20%282%29.pdf?download=1",
+      "doi": "10.5281/zenodo.23307422",
+      "publisher_publication_date": "2026-10-12",
+      "publication_status": "published_on_zenodo",
+      "publisher_url": "https://zenodo.org/records/23307422",
+      "sha256": "8624f00d2edd3d161c73a79275685762d482dd34f977e3ad7f448fdb418d9520",
+      "pages": 33
     },
     "repository_layout": "current-paper-with-collapsed-history",
     "subjects": [
@@ -6031,6 +7079,32 @@
     ],
     "research_groups": [
       "Role occupancy and realization"
+    ],
+    "earlier_editions": [
+      {
+        "pdf_url": "https://constraintsystemsinstitute.org/manuscripts/zenodo-20371780/sha256-eee032d8e80b3af107ddcc1cf5938c96d592faac7224f8c172774ba688990ab5/manuscript.pdf",
+        "doi": "10.5281/zenodo.20371781",
+        "publisher_publication_date": "2026-05-25",
+        "manuscript_date": null,
+        "sha256": "eee032d8e80b3af107ddcc1cf5938c96d592faac7224f8c172774ba688990ab5",
+        "pages": 26,
+        "edition_label": "Previous site reading edition"
+      }
+    ],
+    "reading_edition_label": "Current published edition",
+    "updated_date": "2026-10-12",
+    "publication_records": [
+      {
+        "title": "Role-Occupancy Closure under Admissibility",
+        "concept_doi": "10.5281/zenodo.20371780",
+        "exact_release_doi": "10.5281/zenodo.23307422",
+        "publisher_url": "https://zenodo.org/records/23307422",
+        "publisher_publication_date": "2026-10-12",
+        "metadata_url": "https://zenodo.org/api/records/23307422",
+        "applies_to_edition_sha256": "8624f00d2edd3d161c73a79275685762d482dd34f977e3ad7f448fdb418d9520",
+        "sha256": "8624f00d2edd3d161c73a79275685762d482dd34f977e3ad7f448fdb418d9520",
+        "edition_role": "publisher_copy"
+      }
     ]
   },
   {
@@ -6956,7 +8030,8 @@
         "exact_release_doi": "10.5281/zenodo.23238104",
         "publisher_url": "https://zenodo.org/records/23238104",
         "publisher_publication_date": "2026-10-08",
-        "title": "Admissible Construction and the Non-Instantiability of Gödel Architectures"
+        "title": "Admissible Construction and the Non-Instantiability of Gödel Architectures",
+        "sha256": "1a6605a5c0b74551e83046c2a15f733c9082f994b688be1761771445e5ceee0e"
       },
       {
         "concept_doi": "10.5281/zenodo.19470169",
@@ -7013,7 +8088,8 @@
         "exact_release_doi": "10.5281/zenodo.23238018",
         "publisher_url": "https://zenodo.org/records/23238018",
         "publisher_publication_date": "2026-10-08",
-        "title": "The Structure of Coherent Construction: A Bivalent Trajectory Theory"
+        "title": "The Structure of Coherent Construction: A Bivalent Trajectory Theory",
+        "sha256": "b8d9e0ac32cba2ada3e8936c2841fc0da5ede1d5161da307e4cd4cc0432fade8"
       },
       {
         "concept_doi": "10.5281/zenodo.19338549",
@@ -7175,7 +8251,53 @@
       "pdf_bytes": 541234,
       "pdf_pages": 99,
       "relationship": "Separately identified GitHub publication package; PDF container differs from the exact Zenodo paper PDF."
-    }
+    },
+    "publication_records": [
+      {
+        "title": "Premetric Structural Unification The Constraint-Governed Emergence of Geometry, Scalar Dynamics and Operational Relativity",
+        "concept_doi": "10.5281/zenodo.23466295",
+        "exact_release_doi": "10.5281/zenodo.24367466",
+        "publisher_url": "https://zenodo.org/records/24367466",
+        "publisher_publication_date": "2026-11-19",
+        "metadata_url": "https://zenodo.org/api/records/24367466",
+        "applies_to_edition_sha256": "b216200f4ad4f62c160f8035ee3e411bfa225fdc45211ac02e98cf47a7a88873",
+        "sha256": "b216200f4ad4f62c160f8035ee3e411bfa225fdc45211ac02e98cf47a7a88873",
+        "edition_role": "publisher_copy"
+      },
+      {
+        "title": "Premetric Structural Unification The Constraint-Governed Emergence of Geometry, Scalar Dynamics and Operational Relativity",
+        "concept_doi": "10.5281/zenodo.23466295",
+        "exact_release_doi": "10.5281/zenodo.23856304",
+        "publisher_url": "https://zenodo.org/records/23856304",
+        "publisher_publication_date": "2026-11-01",
+        "metadata_url": "https://zenodo.org/api/records/23856304",
+        "applies_to_edition_sha256": "ae7b9a40ef6f1933699723f99deef4c796da7d81914f68f50a298251060a0b7f",
+        "sha256": "ae7b9a40ef6f1933699723f99deef4c796da7d81914f68f50a298251060a0b7f",
+        "edition_role": "publisher_copy"
+      },
+      {
+        "title": "Premetric Structural Unification From the AASC Kernel to Einstein-Form and Free-Scalar Dynamics",
+        "concept_doi": "10.5281/zenodo.23466295",
+        "exact_release_doi": "10.5281/zenodo.23467836",
+        "publisher_url": "https://zenodo.org/records/23467836",
+        "publisher_publication_date": "2026-10-19",
+        "metadata_url": "https://zenodo.org/api/records/23467836",
+        "applies_to_edition_sha256": "e01fb416d77bf1ad00ca4a8f4cc20cb3cde380d335445cd2da5436dae1b0903a",
+        "sha256": "e01fb416d77bf1ad00ca4a8f4cc20cb3cde380d335445cd2da5436dae1b0903a",
+        "edition_role": "publisher_copy"
+      },
+      {
+        "title": "Premetric Structural Unification From the AASC Kernel to Einstein-Form and Free-Scalar Dynamics",
+        "concept_doi": "10.5281/zenodo.23466295",
+        "exact_release_doi": "10.5281/zenodo.23466296",
+        "publisher_url": "https://zenodo.org/records/23466296",
+        "publisher_publication_date": "2026-10-19",
+        "metadata_url": "https://zenodo.org/api/records/23466296",
+        "applies_to_edition_sha256": "7d248c3b3727366483fd84e56029ea9511f96d7a0d383a1b744f32b4c3d8518e",
+        "sha256": "7d248c3b3727366483fd84e56029ea9511f96d7a0d383a1b744f32b4c3d8518e",
+        "edition_role": "publisher_copy"
+      }
+    ]
   },
   {
     "title": "Beyond Purity Loss Source-Accounted Quantum Dynamics and False-Well Retention",
@@ -7203,8 +8325,32 @@
       "Measurement and entanglement",
       "AASC Extensions of Frontier Research"
     ],
-    "research_groups": ["christie-et-al-false-vacuum"],
-    "frontier_extension": {"upstream_authors":["Robson Christie","Jaewoo Joo","Greg Kaplanek","Vincent Vennin","David Wands"],"upstream_url":"https://doi.org/10.1088/1475-7516/2026/09/125"}
+    "research_groups": [
+      "christie-et-al-false-vacuum"
+    ],
+    "frontier_extension": {
+      "upstream_authors": [
+        "Robson Christie",
+        "Jaewoo Joo",
+        "Greg Kaplanek",
+        "Vincent Vennin",
+        "David Wands"
+      ],
+      "upstream_url": "https://doi.org/10.1088/1475-7516/2026/09/125"
+    },
+    "publication_records": [
+      {
+        "title": "Beyond Purity Loss: Source-Accounted Quantum Dynamics and False-Well Retention",
+        "concept_doi": "10.5281/zenodo.24269891",
+        "exact_release_doi": "10.5281/zenodo.24269892",
+        "publisher_url": "https://zenodo.org/records/24269892",
+        "publisher_publication_date": "2026-11-16",
+        "metadata_url": "https://zenodo.org/api/records/24269892",
+        "applies_to_edition_sha256": "b38533776486d4fce0a0f7b8c6242704b5dd73c8278baf9ff7499a087b70aa92",
+        "sha256": "b38533776486d4fce0a0f7b8c6242704b5dd73c8278baf9ff7499a087b70aa92",
+        "edition_role": "publisher_copy"
+      }
+    ]
   },
   {
     "work_id": "csi:work:aasc-constraint-field-theory",
@@ -7252,6 +8398,28 @@
         "publisher_publication_date": "2026-12-07",
         "metadata_url": "https://zenodo.org/api/records/24916883",
         "sha256": "6afd8321ca8dcdb16f95a109034262070c2cafdba816ab5a169b9fcee10ce07f",
+        "edition_role": "publisher_copy"
+      },
+      {
+        "title": "AASC Constraint Field Theory",
+        "concept_doi": "10.5281/zenodo.24394167",
+        "exact_release_doi": "10.5281/zenodo.24395842",
+        "publisher_url": "https://zenodo.org/records/24395842",
+        "publisher_publication_date": "2026-11-20",
+        "metadata_url": "https://zenodo.org/api/records/24395842",
+        "applies_to_edition_sha256": "a7cc0b923e7a0671bdfd1bdcb454a9e05b4ea1c0434870bd0c56585caed65950",
+        "sha256": "a7cc0b923e7a0671bdfd1bdcb454a9e05b4ea1c0434870bd0c56585caed65950",
+        "edition_role": "publisher_copy"
+      },
+      {
+        "title": "AASC Constraint Field Theory",
+        "concept_doi": "10.5281/zenodo.24394167",
+        "exact_release_doi": "10.5281/zenodo.24394168",
+        "publisher_url": "https://zenodo.org/records/24394168",
+        "publisher_publication_date": "2026-11-20",
+        "metadata_url": "https://zenodo.org/api/records/24394168",
+        "applies_to_edition_sha256": "f76176b6fff4ba3dd7449d8c499a2a8b9aaacf93534b2f1992ae0e7afb4e19eb",
+        "sha256": "f76176b6fff4ba3dd7449d8c499a2a8b9aaacf93534b2f1992ae0e7afb4e19eb",
         "edition_role": "publisher_copy"
       }
     ]
@@ -7409,6 +8577,17 @@
         "metadata_url": "https://zenodo.org/api/records/24916900",
         "sha256": "fb4f64299a9d9afe4e450c2340e8888e8451ef3239d506a6d536ac4b4a9bc7ee",
         "edition_role": "publisher_copy"
+      },
+      {
+        "title": "From Constraint Fields to Quantum Field Algebras",
+        "concept_doi": "10.5281/zenodo.24642253",
+        "exact_release_doi": "10.5281/zenodo.24642254",
+        "publisher_url": "https://zenodo.org/records/24642254",
+        "publisher_publication_date": "2026-11-29",
+        "metadata_url": "https://zenodo.org/api/records/24642254",
+        "applies_to_edition_sha256": "797d24030d0ae32d32530cabc0b2b7a223068255a195edae87b15029c7ad6554",
+        "sha256": "797d24030d0ae32d32530cabc0b2b7a223068255a195edae87b15029c7ad6554",
+        "edition_role": "publisher_copy"
       }
     ]
   },
@@ -7455,6 +8634,28 @@
         "publisher_publication_date": "2026-12-07",
         "metadata_url": "https://zenodo.org/api/records/24916941",
         "sha256": "ea53cd1345ef5fb42aebca16149ee3b21da3f2b9494f3816a8ea286cb7ed36a8",
+        "edition_role": "publisher_copy"
+      },
+      {
+        "title": "From Constraint Fields to Einstein Geometry",
+        "concept_doi": "10.5281/zenodo.24684037",
+        "exact_release_doi": "10.5281/zenodo.24704867",
+        "publisher_url": "https://zenodo.org/records/24704867",
+        "publisher_publication_date": "2026-12-01",
+        "metadata_url": "https://zenodo.org/api/records/24704867",
+        "applies_to_edition_sha256": "910158497afa16f7ef20e818be10fa8045f09c5097dffdfc9d56a04e523112e8",
+        "sha256": "910158497afa16f7ef20e818be10fa8045f09c5097dffdfc9d56a04e523112e8",
+        "edition_role": "publisher_copy"
+      },
+      {
+        "title": "From Constraint Fields to Einstein Geometry",
+        "concept_doi": "10.5281/zenodo.24684037",
+        "exact_release_doi": "10.5281/zenodo.24684038",
+        "publisher_url": "https://zenodo.org/records/24684038",
+        "publisher_publication_date": "2026-11-30",
+        "metadata_url": "https://zenodo.org/api/records/24684038",
+        "applies_to_edition_sha256": "be88b89410ee3a44fdf651ae9261bf10791da73159475c0dcf944475ce81d679",
+        "sha256": "be88b89410ee3a44fdf651ae9261bf10791da73159475c0dcf944475ce81d679",
         "edition_role": "publisher_copy"
       }
     ],
@@ -7549,8 +8750,7 @@
         "subtitle": "Constitutive and Dynamical Unity in AASC"
       }
     ]
-  }
-,
+  },
   {
     "work_id": "csi:work:the-cost-of-checkpoints-in-exact-tensor-copying",
     "title": "The Cost of Checkpoints in Exact Tensor Copying",
@@ -7585,7 +8785,8 @@
         "exact_release_doi": "10.5281/zenodo.24822132",
         "publisher_url": "https://zenodo.org/records/24822132",
         "publisher_publication_date": "2026-12-04",
-        "edition_role": "publisher_copy"
+        "edition_role": "publisher_copy",
+        "sha256": "69feaf68ca58c32a4b52586286985f31e055e6d5e7a0a4f12c0260e5931b8963"
       }
     ],
     "frontier_extension": {
@@ -7628,7 +8829,8 @@
         "exact_release_doi": "10.5281/zenodo.24822302",
         "publisher_url": "https://zenodo.org/records/24822302",
         "publisher_publication_date": "2026-12-04",
-        "edition_role": "publisher_copy"
+        "edition_role": "publisher_copy",
+        "sha256": "ef08fe1c38d2eaa4a86475c29816ee07144c5fc046585082ce74ff57234c23c8"
       }
     ],
     "frontier_extension": {
@@ -7670,7 +8872,8 @@
         "exact_release_doi": "10.5281/zenodo.24822422",
         "publisher_url": "https://zenodo.org/records/24822422",
         "publisher_publication_date": "2026-12-04",
-        "edition_role": "publisher_copy"
+        "edition_role": "publisher_copy",
+        "sha256": "addb030ee8cf80ef0666c8be2f3b89fa01cabbdff2e93d0920313ff681cc8e6b"
       }
     ],
     "frontier_extension": {
@@ -7712,7 +8915,8 @@
         "exact_release_doi": "10.5281/zenodo.24822653",
         "publisher_url": "https://zenodo.org/records/24822653",
         "publisher_publication_date": "2026-12-04",
-        "edition_role": "publisher_copy"
+        "edition_role": "publisher_copy",
+        "sha256": "cb96bc1efa414f062b1865e1a2488605501a014ca24dc69a925847748fed5695"
       }
     ],
     "frontier_extension": {
@@ -7754,7 +8958,8 @@
         "exact_release_doi": "10.5281/zenodo.24822863",
         "publisher_url": "https://zenodo.org/records/24822863",
         "publisher_publication_date": "2026-12-04",
-        "edition_role": "publisher_copy"
+        "edition_role": "publisher_copy",
+        "sha256": "33a300ec535124a3fe3e11d912d991832054507bf0544fa03d28ecf78e32bbb3"
       }
     ],
     "frontier_extension": {
@@ -7796,7 +9001,8 @@
         "publisher_url": "https://zenodo.org/records/24853715",
         "publisher_publication_date": "2026-12-05",
         "edition_role": "publisher_copy",
-        "concept_doi": "10.5281/zenodo.24853714"
+        "concept_doi": "10.5281/zenodo.24853714",
+        "sha256": "423a8072fa2f63387bf68fd6b048f402da8d79c92c6b19122216379c3154593e"
       }
     ],
     "frontier_extension": {
@@ -7878,7 +9084,8 @@
         "exact_release_doi": "10.5281/zenodo.24865706",
         "publisher_url": "https://zenodo.org/records/24865706",
         "publisher_publication_date": "2026-12-05",
-        "edition_role": "publisher_copy"
+        "edition_role": "publisher_copy",
+        "sha256": "3d4be99dd24560c2078c2d785e25cb59f7a4324d567fd5327adb1410bc9bd738"
       }
     ]
   },
@@ -7926,6 +9133,157 @@
         "publisher_publication_date": "2026-12-07",
         "metadata_url": "https://zenodo.org/api/records/24916922",
         "sha256": "5806e5c49dde40926b03cde1ae395262939b2f03b3006350f26971e1cc1135ff",
+        "edition_role": "publisher_copy"
+      },
+      {
+        "title": "From Constraint Fields to Einstein Coupling and Vacuum Curvature",
+        "concept_doi": "10.5281/zenodo.24902705",
+        "exact_release_doi": "10.5281/zenodo.24902706",
+        "publisher_url": "https://zenodo.org/records/24902706",
+        "publisher_publication_date": "2026-12-06",
+        "metadata_url": "https://zenodo.org/api/records/24902706",
+        "applies_to_edition_sha256": "c59eb3ddb7c9adc42f1ba2eed214ec538912658c97f59ca2456aea40c0e8c72d",
+        "sha256": "c59eb3ddb7c9adc42f1ba2eed214ec538912658c97f59ca2456aea40c0e8c72d",
+        "edition_role": "publisher_copy"
+      }
+    ]
+  },
+  {
+    "work_id": "csi:work:static-fermionic-tides-of-kerr-newman",
+    "title": "Static Fermionic Tides of Kerr–Newman: Normalization, Extremal Limits, and Inverse Stability",
+    "doi": "10.5281/zenodo.25046124",
+    "doi_url": "https://doi.org/10.5281/zenodo.25046124",
+    "zenodo_record": "https://zenodo.org/records/25080925",
+    "url": "https://constraintsystemsinstitute.org/papers/static-fermionic-tides-of-kerr-newman/",
+    "slug": "static-fermionic-tides-of-kerr-newman",
+    "date": "2026-12-11",
+    "updated_date": "2026-12-11",
+    "scholar_date": "2026/12/11",
+    "context": "Gravity and quantum dynamics",
+    "description": "The paper gives a normalization for static massless Weyl fields on a Kerr–Newman exterior, follows the extremal limit, and derives conditions and stability bounds for recovering the geometry from marked spinor readings.",
+    "keywords": "Kerr-Newman, Weyl equation, massless spinor fields, fermionic tidal response, black-hole perturbation theory, extremal horizons, charged rotating black holes, inverse problems, inverse stability, source-response normalization, analytic continuation, horizon regularity, surface gravity, near-extremal geometry, spinor invariants",
+    "subjects": [
+      "Black holes",
+      "Gravity and quantum dynamics"
+    ],
+    "research_groups": [],
+    "preferred_edition": {
+      "pdf_url": "https://zenodo.org/records/25080925/files/Static_Fermionic_Tides_of_Kerr_Newman_Edition_3.pdf?download=1",
+      "doi": "10.5281/zenodo.25080925",
+      "publisher_publication_date": "2026-12-11",
+      "publication_status": "published_on_zenodo",
+      "publisher_url": "https://zenodo.org/records/25080925",
+      "sha256": "c7294830d49a1653c71c9f919b153e5e57f74aaf903b8ac6fb9d46288c9d7b00",
+      "pages": 22
+    },
+    "reading_edition_label": "Current published edition",
+    "publication_records": [
+      {
+        "title": "Static Fermionic Tides of Kerr–Newman: Normalization, Extremal Limits, and Inverse Stability",
+        "concept_doi": "10.5281/zenodo.25046124",
+        "exact_release_doi": "10.5281/zenodo.25080925",
+        "publisher_url": "https://zenodo.org/records/25080925",
+        "publisher_publication_date": "2026-12-11",
+        "metadata_url": "https://zenodo.org/api/records/25080925",
+        "applies_to_edition_sha256": "c7294830d49a1653c71c9f919b153e5e57f74aaf903b8ac6fb9d46288c9d7b00",
+        "sha256": "c7294830d49a1653c71c9f919b153e5e57f74aaf903b8ac6fb9d46288c9d7b00",
+        "edition_role": "publisher_copy"
+      },
+      {
+        "title": "Static Fermionic Tides of Kerr–Newman: Normalization, Extremal Limits, and Inverse Stability",
+        "concept_doi": "10.5281/zenodo.25046124",
+        "exact_release_doi": "10.5281/zenodo.25046125",
+        "publisher_url": "https://zenodo.org/records/25046125",
+        "publisher_publication_date": "2026-12-10",
+        "metadata_url": "https://zenodo.org/api/records/25046125",
+        "applies_to_edition_sha256": "ee7d07e6970e4234424d5de528c8a2f1d75ba9f3cadd113ab530608d83f05c8e",
+        "sha256": "ee7d07e6970e4234424d5de528c8a2f1d75ba9f3cadd113ab530608d83f05c8e",
+        "edition_role": "publisher_copy"
+      }
+    ]
+  },
+  {
+    "work_id": "csi:work:admissibility-and-constraint-induced-rigidity-of-physical-quotient-structure",
+    "title": "Admissibility and Constraint-Induced Rigidity of Physical Quotient Structure (Structural Unification)",
+    "doi": "10.5281/zenodo.18630901",
+    "doi_url": "https://doi.org/10.5281/zenodo.18630901",
+    "zenodo_record": "https://zenodo.org/records/23307493",
+    "url": "https://constraintsystemsinstitute.org/papers/admissibility-and-constraint-induced-rigidity-of-physical-quotient-structure/",
+    "slug": "admissibility-and-constraint-induced-rigidity-of-physical-quotient-structure",
+    "date": "2026-10-12",
+    "updated_date": "2026-10-12",
+    "scholar_date": "2026/10/12",
+    "context": "Foundations",
+    "description": "The manuscript examines when admissibility and closure constrain a physical quotient. It treats constrained Hamiltonian structure and specifies further hypotheses for a conditional quantum reconstruction.",
+    "keywords": "equivalence relations, structural rigidity, closure constraints, parameter elimination, constraint-based geometry, mathematical foundations, gauge redundancy elimination, foundational physics, constrained Hamiltonian systems, phase space reduction, canonical gravity",
+    "subjects": [
+      "Foundations",
+      "Gravity and quantum dynamics"
+    ],
+    "research_groups": [],
+    "preferred_edition": {
+      "pdf_url": "https://zenodo.org/records/23307493/files/Admissibility%20and%20Constraint-Induced%20Rigidity.pdf?download=1",
+      "doi": "10.5281/zenodo.23307493",
+      "publisher_publication_date": "2026-10-12",
+      "publication_status": "published_on_zenodo",
+      "publisher_url": "https://zenodo.org/records/23307493",
+      "sha256": "2cb376b9a07891a00e81417d55b5d389883315c570a89eb2f0133efa3161a17a",
+      "pages": 80
+    },
+    "reading_edition_label": "Current published edition",
+    "publication_records": [
+      {
+        "title": "Admissibility and Constraint-Induced Rigidity of Physical Quotient Structure (Structural Unification)",
+        "concept_doi": "10.5281/zenodo.18630901",
+        "exact_release_doi": "10.5281/zenodo.23307493",
+        "publisher_url": "https://zenodo.org/records/23307493",
+        "publisher_publication_date": "2026-10-12",
+        "metadata_url": "https://zenodo.org/api/records/23307493",
+        "applies_to_edition_sha256": "2cb376b9a07891a00e81417d55b5d389883315c570a89eb2f0133efa3161a17a",
+        "sha256": "2cb376b9a07891a00e81417d55b5d389883315c570a89eb2f0133efa3161a17a",
+        "edition_role": "publisher_copy"
+      }
+    ]
+  },
+  {
+    "work_id": "csi:work:understanding-aasc-through-classical-mathematics",
+    "title": "Understanding AASC Through Classical Mathematics",
+    "doi": "10.5281/zenodo.21913350",
+    "doi_url": "https://doi.org/10.5281/zenodo.21913350",
+    "zenodo_record": "https://zenodo.org/records/21913351",
+    "url": "https://constraintsystemsinstitute.org/papers/understanding-aasc-through-classical-mathematics/",
+    "slug": "understanding-aasc-through-classical-mathematics",
+    "date": "2026-08-13",
+    "updated_date": "2026-08-13",
+    "scholar_date": "2026/08/13",
+    "context": "Mathematics",
+    "description": "An accessible introduction to AASC through ten familiar mathematical results. The examples illustrate how fixing the domain and preserving the relevant distinctions can force an answer; they are not claims to rediscover the classical theorems.",
+    "keywords": "AASC, the pigeonhole principle, The handshaking lemma, the infinitude of primes, the irrationality of 2, the Fundamental Theorem of Arithmetic, the triangle angle-sum theorem, the Pythagorean theorem, Euler's polyhedral formula, the Intermediate Value Theorem, Euler's identity, constraint formalism, kernel necessity, fixed-domain rigidity, non-degenerate determinate construction, accessible mathematical exposition, cross-domain portability, proof architecture",
+    "subjects": [
+      "Mathematics",
+      "Foundations"
+    ],
+    "research_groups": [],
+    "preferred_edition": {
+      "pdf_url": "https://zenodo.org/records/21913351/files/Understanding_AASC_Through_Classical_Mathematics.pdf?download=1",
+      "doi": "10.5281/zenodo.21913351",
+      "publisher_publication_date": "2026-08-13",
+      "publication_status": "published_on_zenodo",
+      "publisher_url": "https://zenodo.org/records/21913351",
+      "sha256": "5acca0cb26997b69b825d600665c4d8fc20c05cf029ecf8fd3186955097f72df",
+      "pages": 66
+    },
+    "reading_edition_label": "Current published edition",
+    "publication_records": [
+      {
+        "title": "Understanding AASC Through Classical Mathematics",
+        "concept_doi": "10.5281/zenodo.21913350",
+        "exact_release_doi": "10.5281/zenodo.21913351",
+        "publisher_url": "https://zenodo.org/records/21913351",
+        "publisher_publication_date": "2026-08-13",
+        "metadata_url": "https://zenodo.org/api/records/21913351",
+        "applies_to_edition_sha256": "5acca0cb26997b69b825d600665c4d8fc20c05cf029ecf8fd3186955097f72df",
+        "sha256": "5acca0cb26997b69b825d600665c4d8fc20c05cf029ecf8fd3186955097f72df",
         "edition_role": "publisher_copy"
       }
     ]

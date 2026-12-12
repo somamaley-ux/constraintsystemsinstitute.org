@@ -123,8 +123,37 @@ ${aidList}
   const currentUpdates = registry.current_catalogue_updates || [];
   const updateNote = `## Current catalogue updates\n\nThe six curated foundational summaries below retain their exact source editions. In particular, the May Metricity summary is historical and does not summarize the October revision. Current catalogue updates are separate PDF editions; their publication and checksum records are in ${link('the edition registry', origin + '/data/repository-editions.json')}. Existing consumer evidence and frozen imports are not rebound.\n\n${currentUpdates.map(item => `- ${link(item.title, item.canonical_work_url)}: ${item.pages} pages; ${item.publication_status}; exact release ${item.exact_release_doi || 'not assigned to these bytes'}; SHA256 ${item.sha256}. ${link('PDF', item.pdf_url)}; ${link('attributed reading aid', item.reading_aid_url)}.`).join('\n')}`;
   const conciseUpdates = `## Current catalogue updates\n\nThe May Metricity reading aid remains historical. Updated exact editions, PDF links and publisher-check records are in ${link('the catalogue', origin + '/papers.json')} and ${link('edition registry', origin + '/data/repository-editions.json')}. Frozen imports are unchanged.\n\n${currentUpdates.map(item => `- ${link(item.title, item.canonical_work_url)}: ${item.publication_status}; ${item.exact_release_doi || 'no exact DOI assigned to these bytes'}.`).join('\n')}`;
-  const expanded = [full[0], full[1], updateNote, ...full.slice(2)].join('\n\n') + '\n';
-  const outputs = {'llms.txt': concise.trim() + '\n\n' + conciseUpdates + '\n', 'llms-full.txt': expanded, 'manuscripts/guide/index.md': expanded};
+  // The date-scoped public Zenodo inventory is independent of the six
+  // curated summaries. Never treat a publisher record as a reviewed summary.
+  const recentPath = 'data/public-zenodo-window.json';
+  const recent = fs.existsSync(path.join(root, recentPath)) ? readJson(recentPath) : null;
+  let recentBrief = '', recentFull = '';
+  if (recent) {
+    const releases = recent.releases;
+    const knownUrls = new Set(records.map(row => row.url.replace(/\/$/, '')));
+    const seen = new Set(), byWork = new Map();
+    for (const row of releases) {
+      if (!knownUrls.has(row.work_url.replace(/\/$/, '')) ||
+          row.publisher_publication_date < recent.publication_date_from ||
+          row.publisher_publication_date > recent.publication_date_through ||
+          !/^10\.5281\/zenodo\.\d+$/.test(row.exact_release_doi) ||
+          seen.has(row.exact_release_doi) ||
+          !/^[0-9a-f]{64}$/.test(row.sha256)) throw new Error('Invalid public Zenodo release inventory');
+      seen.add(row.exact_release_doi);
+      if (!byWork.has(row.work_url)) byWork.set(row.work_url, row);
+    }
+    const label = '## Recent public Zenodo releases';
+    const window = `${recent.publication_date_from} through ${recent.publication_date_through} (publication dates), inclusive`;
+    const context = `${releases.length} public paper releases across ${byWork.size} works, ${window}. The date window only limits this list; older papers remain in the full catalogue. ${link('Machine-readable release list', origin + '/' + recentPath)}.`;
+    const safeLabel = title => title.replace(/[\[\]\n]/g, ' ');
+    const lines = (items, exact) => [...items].map(r => `- ${link(safeLabel(exact ? r.title : r.work_title), r.work_url)} (${r.publisher_publication_date}): ${link(r.exact_release_doi, r.publisher_url)}${exact ? ` · ${link('PDF', r.pdf_url)} · ${r.pages} pages` : ''}.`).join('\n');
+    const related = (recent.related_releases || []).map(r => `- ${link(safeLabel(r.title), r.work_url)} (${r.kind}; ${r.publisher_publication_date}): ${link(r.exact_release_doi, r.publisher_url)}.`).join('\n');
+    const relatedNote = related ? `\n\n### Related public releases in their existing collections\n\n${related}` : '';
+    recentBrief = `${label}\n\n${context} The latest in-window release for each work is listed below. See the expanded guide or the machine-readable list for all exact editions.\n\n${lines(byWork.values(), false)}${relatedNote}`;
+    recentFull = `${label}\n\n${context} These are publisher records, not new summary or proof reviews.\n\n${lines(releases, true)}${relatedNote}`;
+  }
+  const expanded = [full[0], full[1], recentFull, updateNote, ...full.slice(2)].filter(Boolean).join('\n\n') + '\n';
+  const outputs = {'llms.txt': [concise.trim(), recentBrief, conciseUpdates].filter(Boolean).join('\n\n') + '\n', 'llms-full.txt': expanded, 'manuscripts/guide/index.md': expanded};
   let changed = 0;
   for (const [rel, text] of Object.entries(outputs)) {
     const target = path.join(root, rel);
