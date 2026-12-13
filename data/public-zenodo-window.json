@@ -2,9 +2,22 @@
   "schema_version": 1,
   "publisher": "Zenodo",
   "publication_date_from": "2026-08-12",
-  "publication_date_through": "2026-12-12",
-  "record_scope": "Public paper PDFs, all exact releases in the stated publication-date window, under Amos Jay Maley. Non-paper assets stay in their separate collections. No older catalogue entry was removed.",
+  "publication_date_through": "2026-12-13",
+  "record_scope": "Public paper PDFs by Amos Jay Maley through 12 December 2026, with the Bell paper and its Lean companion added on 13 December. Software and other related releases are listed separately.",
   "releases": [
+    {
+      "title": "What Explains “Spooky Action at a Distance”?",
+      "work_title": "What Explains “Spooky Action at a Distance”?",
+      "work_url": "https://constraintsystemsinstitute.org/papers/quantum-entanglement-as-boundary-level-compatibility-10-5281-zenodo-19401432/",
+      "work_doi": "10.5281/zenodo.19401432",
+      "exact_release_doi": "10.5281/zenodo.25149999",
+      "publisher_url": "https://zenodo.org/records/25149999",
+      "publisher_publication_date": "2026-12-13",
+      "pdf_url": "https://constraintsystemsinstitute.org/manuscripts/zenodo-19401432/sha256-28505333ce7cd64295bb23ddc127bbd86dfc5df9b0a9d0e4210ecd507eb5a2a9/manuscript.pdf",
+      "pages": 136,
+      "sha256": "28505333ce7cd64295bb23ddc127bbd86dfc5df9b0a9d0e4210ecd507eb5a2a9",
+      "preferred": true
+    },
     {
       "title": "Static Fermionic Tides of Kerr–Newman: Normalization, Extremal Limits, and Inverse Stability",
       "work_title": "Static Fermionic Tides of Kerr–Newman: Normalization, Extremal Limits, and Inverse Stability",
@@ -289,7 +302,7 @@
       "pdf_url": "https://zenodo.org/records/24869439/files/Bell-Nonlocal%20Quantum%20Entanglement%20as%20Boundary-Level%20Compatibility.pdf?download=1",
       "pages": 128,
       "sha256": "a6098657c01e61507fb34202619c0735e2db4dc5d3b1a084c81a134c54f742c6",
-      "preferred": true
+      "preferred": false
     },
     {
       "title": "Bell-Nonlocal Quantum Entanglement as Boundary-Level Compatibility",
@@ -1736,6 +1749,14 @@
     }
   ],
   "related_releases": [
+    {
+      "title": "From optical interference to CHSH = 5/2 in Lean 4 · v0.9.0",
+      "kind": "software",
+      "work_url": "https://constraintsystemsinstitute.org/lean/#spooky-action-at-a-distance",
+      "publisher_url": "https://zenodo.org/records/25150762",
+      "publisher_publication_date": "2026-12-13",
+      "exact_release_doi": "10.5281/zenodo.25150762"
+    },
     {
       "title": "Lean4 Premetric Structural Unification — Physical Realization of GR, QM, and SR",
       "kind": "software",

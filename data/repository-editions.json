@@ -3916,9 +3916,27 @@
     },
     {
       "work_doi": "10.5281/zenodo.19401432",
+      "exact_release_doi": "10.5281/zenodo.25149999",
+      "title": "What Explains “Spooky Action at a Distance”? Bell-Nonlocal Quantum Entanglement as Boundary-Level Compatibility",
+      "publisher_publication_date": "2026-12-13",
+      "publisher_version": null,
+      "sha256": "28505333ce7cd64295bb23ddc127bbd86dfc5df9b0a9d0e4210ecd507eb5a2a9",
+      "bytes": 1296323,
+      "pages": 136,
+      "pdf_url": "https://constraintsystemsinstitute.org/manuscripts/zenodo-19401432/sha256-28505333ce7cd64295bb23ddc127bbd86dfc5df9b0a9d0e4210ecd507eb5a2a9/manuscript.pdf",
+      "canonical_work_url": "https://constraintsystemsinstitute.org/papers/quantum-entanglement-as-boundary-level-compatibility-10-5281-zenodo-19401432/",
+      "publisher_url": "https://zenodo.org/records/25149999",
+      "publisher_pdf_url": "https://zenodo.org/records/25149999/files/What%20Explains%20%E2%80%9CSpooky%20Action%20at%20a%20Distance%E2%80%9D.pdf?download=1",
+      "verification": "Exact Zenodo file verified by MD5, SHA-256, byte count and page count.",
+      "edition_role": "preferred_reading_edition",
+      "publication_status": "published_on_zenodo",
+      "website_updated_date": "2026-12-13"
+    },
+    {
+      "work_doi": "10.5281/zenodo.19401432",
       "exact_release_doi": "10.5281/zenodo.24869439",
       "title": "Bell-Nonlocal Quantum Entanglement as Boundary-Level Compatibility: Joint Standing and Metric Independence on a Certified Bell Interface",
-      "edition_role": "preferred_reading_edition",
+      "edition_role": "archived_publisher_edition",
       "publication_status": "published_on_zenodo",
       "publisher_publication_date": "2026-12-05",
       "website_updated_date": "2026-12-06",
@@ -5765,7 +5783,7 @@
       "conversion": "Repository reading summary; no full-text HTML conversion."
     }
   ],
-  "updated_utc": "2026-12-11T06:45:27.835Z",
+  "updated_utc": "2026-12-13T10:29:28Z",
   "preferred_reading_editions": {
     "10.5281/zenodo.20039309": "3aa37d699c266fd5a4cdc2a806c67ec162ae5066b4a9d38e5c3e2275bbbb9ea6",
     "10.5281/zenodo.20129504": "e225d6fb90b476980f246fbbd12b1406397da1c712c63d3989a282009e619de5",
@@ -5992,6 +6010,7 @@
     "csi:work:exact-hilbert-fits-of-weighted-four-cycle-metrics": "1f9a827ac31e6131f4cf05e73a6e69dcded09c24664c9764fa2ca3703e3fb72e",
     "csi:work:from-joint-compatibility-to-causal-licensing": "9e77d0eb6fbf37edf0fb44fa9ef32be8fe8dd79137f696595273b4eff1f23f02",
     "csi:work:identifying-a-higher-derivative-correction-to-einstein-maxwell-forces": "e466ae174b86eeb284924f8a42571b649a5a92e4d1c3776fcbccd2d84f100d3f",
-    "csi:work:a-shape-dependent-sign-reversal-in-the-connected-four-black-hole-force": "12d307ede6147a6dc0411cc0eceb51eb9c7c8db22682ae92aa57576119545508"
+    "csi:work:a-shape-dependent-sign-reversal-in-the-connected-four-black-hole-force": "12d307ede6147a6dc0411cc0eceb51eb9c7c8db22682ae92aa57576119545508",
+    "10.5281/zenodo.19401432": "28505333ce7cd64295bb23ddc127bbd86dfc5df9b0a9d0e4210ecd507eb5a2a9"
   }
 }

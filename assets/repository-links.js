@@ -3,6 +3,7 @@
  if(document.body?.dataset.paperLayout==='repository')return;
  Promise.all(['/data/repository-paper-aliases.json','/data/repository-cited-assets.json'].map(url=>fetch(url).then(r=>{if(!r.ok)throw Error();return r.json()}))).then(([aliases,assets])=>{
   const route=anchor=>{
+   if(anchor.hasAttribute('data-exact-doi'))return;
    const match=(anchor.getAttribute('href')||'').match(/^https?:\/\/(?:doi\.org\/10\.5281\/zenodo\.|zenodo\.org\/(?:records?\/|doi\/10\.5281\/zenodo\.))(\d+)\/?(?:[?#].*)?$/);
    if(!match){
     let url;try{url=new URL(anchor.getAttribute('href'),location.href)}catch{return}const asset=assets[url.pathname];if(!asset||url.origin!==location.origin)return;

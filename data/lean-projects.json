@@ -86,6 +86,44 @@
       ]
     },
     {
+      "id": "spooky-action-at-a-distance",
+      "title": "What Explains “Spooky Action at a Distance”?",
+      "framework": "aasc",
+      "area": "Quantum entanglement",
+      "author": "Amos Jay Maley",
+      "owner": "somamaley-ux",
+      "scope": "From two coherent spin–photon preparations and a calibrated optical test, Lean derives the singlet, its herald probability of 1/4 and a Bell score of 5/2. The 16 probabilities have uniform local marginals and exclude a common finite mixture of deterministic local answers with nonnegative integer weights and positive total mass.",
+      "version": "v0.9.0 · 13 December 2026 · Lean 4.28.0 · DOI 10.5281/zenodo.25150762",
+      "verification": "The clean build and audit cover 179 declarations, including 42 new theorems. The Zenodo source snapshot matches the GitHub tag. The GitHub project ZIP includes the audit output.",
+      "boundary": "The optical proof uses finite complex amplitudes at a common scale and fixed measurement axes. Section 5 and Appendix L.2 give the quantum transcript proof. Lean checks a finite classical counterpart and does not certify the laboratory setup.",
+      "links": [
+        {
+          "label": "Read the paper",
+          "url": "/papers/quantum-entanglement-as-boundary-level-compatibility-10-5281-zenodo-19401432/"
+        },
+        {
+          "label": "Paper DOI",
+          "url": "https://doi.org/10.5281/zenodo.25149999"
+        },
+        {
+          "label": "GitHub v0.9.0",
+          "url": "https://github.com/somamaley-ux/spooky-action-at-a-distance-lean/releases/tag/v0.9.0"
+        },
+        {
+          "label": "Lean DOI",
+          "url": "https://doi.org/10.5281/zenodo.25150762"
+        },
+        {
+          "label": "Project and audit (ZIP)",
+          "url": "https://github.com/somamaley-ux/spooky-action-at-a-distance-lean/releases/download/v0.9.0/Bell-Lean-v0.9.0.zip"
+        },
+        {
+          "label": "Source and proof guide",
+          "url": "https://github.com/somamaley-ux/spooky-action-at-a-distance-lean/blob/v0.9.0/docs/preparation.md"
+        }
+      ]
+    },
+    {
       "id": "sunflower",
       "title": "Sunflower Endpoint Audit",
       "framework": "aasc",

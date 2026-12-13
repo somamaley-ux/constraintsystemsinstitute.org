@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd">
-  <responseDate>2026-12-12T08:25:31Z</responseDate>
+  <responseDate>2026-12-13T10:29:28Z</responseDate>
   <request verb="ListRecords" metadataPrefix="oai_dc">https://constraintsystemsinstitute.org/oai.xml</request>
   <ListRecords>
       <record>
@@ -663,8 +663,8 @@
         </metadata>
       </record>
       <record>
-        <header><identifier>oai:constraintsystemsinstitute.org:quantum-entanglement-as-boundary-level-compatibility-10-5281-zenodo-19401432</identifier><datestamp>2026-12-06</datestamp></header>
-        <metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:dc="http://purl.org/dc/elements/1.1/"><dc:title>Bell-Nonlocal Quantum Entanglement as Boundary-Level Compatibility</dc:title><dc:creator>Amos Jay Maley</dc:creator><dc:date>2026-12-05</dc:date><dc:identifier>https://constraintsystemsinstitute.org/papers/quantum-entanglement-as-boundary-level-compatibility-10-5281-zenodo-19401432/</dc:identifier><dc:identifier>https://doi.org/10.5281/zenodo.24869439</dc:identifier><dc:relation>https://doi.org/10.5281/zenodo.19401432</dc:relation><dc:description>Establishes when the admission of a certified Bell witness is independent of metric data. It separates the Bell probability law from the tests that identify the same trial, preserve its records and support later readout. It does not derive the correlations or propose a signaling mechanism.</dc:description></oai_dc:dc></metadata>
+        <header><identifier>oai:constraintsystemsinstitute.org:quantum-entanglement-as-boundary-level-compatibility-10-5281-zenodo-19401432</identifier><datestamp>2026-12-13</datestamp></header>
+        <metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:dc="http://purl.org/dc/elements/1.1/"><dc:title>What Explains “Spooky Action at a Distance”? Bell-Nonlocal Quantum Entanglement as Boundary-Level Compatibility</dc:title><dc:creator>Amos Jay Maley</dc:creator><dc:date>2026-12-13</dc:date><dc:identifier>https://constraintsystemsinstitute.org/papers/quantum-entanglement-as-boundary-level-compatibility-10-5281-zenodo-19401432/</dc:identifier><dc:identifier>https://doi.org/10.5281/zenodo.25149999</dc:identifier><dc:identifier>https://constraintsystemsinstitute.org/manuscripts/zenodo-19401432/sha256-28505333ce7cd64295bb23ddc127bbd86dfc5df9b0a9d0e4210ecd507eb5a2a9/manuscript.pdf</dc:identifier><dc:relation>https://doi.org/10.5281/zenodo.25150762</dc:relation><dc:relation>https://doi.org/10.5281/zenodo.19401432</dc:relation><dc:description>In an ideal model of the Delft experiment, photons interfere at a beam splitter. A particular pair of detections heralds the spin singlet. The paper derives the joint probabilities and explains why Alice’s choice cannot send a message through Bob’s complete, isolated record.</dc:description></oai_dc:dc></metadata>
       </record>
       <record>
         <header><identifier>oai:constraintsystemsinstitute.org:schr-dinger-dynamics-as-the-unique-minimal-first-response-hamiltonian-projection-of-aa</identifier><datestamp>2026-07-08</datestamp></header>

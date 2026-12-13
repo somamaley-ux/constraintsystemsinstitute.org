@@ -3,11 +3,14 @@
     "id": "entanglement",
     "code": "Joint standing",
     "doi": "10.5281/zenodo.19401432",
-    "plain": "Shows when a certified joint Bell admission can be evaluated without metric coordinates. This requires preserving the same trial, receiver domain and allowed comparisons; it does not derive the correlations or remove the laboratory conditions for detecting them.",
-    "scope": "Fixed finite Bell-nonlocal, no-signaling witnesses with declared reuse and comparison structure; quantum specialization for finite-dimensional bipartite tensor-product realizations with local POVMs. The denominator-32 finite arithmetic certificate has its own bounded scope.",
-    "title": "Bell-Nonlocal Quantum Entanglement as Boundary-Level Compatibility",
+    "plain": "In an ideal model of the Delft experiment, photons interfere at a beam splitter. A particular pair of detections heralds the spin singlet. The paper derives the joint probabilities and explains why Alice’s choice cannot send a message through Bob’s complete, isolated record.",
+    "scope": "The optical calculation assumes calibrated local sources, a specified herald and local spin measurements. Lean verifies the finite model and four fixed setting pairs. The quantum transcript proof in Section 5 and Appendix L.2 assumes a fixed preparation, an isolated receiver and no filtering on a remote or shared record.",
+    "title": "What Explains “Spooky Action at a Distance”?",
     "slug": "quantum-entanglement-as-boundary-level-compatibility-10-5281-zenodo-19401432",
-    "url": "https://constraintsystemsinstitute.org/papers/quantum-entanglement-as-boundary-level-compatibility-10-5281-zenodo-19401432/"
+    "url": "https://constraintsystemsinstitute.org/papers/quantum-entanglement-as-boundary-level-compatibility-10-5281-zenodo-19401432/",
+    "exact_doi": "10.5281/zenodo.25149999",
+    "pdf": "https://constraintsystemsinstitute.org/manuscripts/zenodo-19401432/sha256-28505333ce7cd64295bb23ddc127bbd86dfc5df9b0a9d0e4210ecd507eb5a2a9/manuscript.pdf",
+    "lean": "https://github.com/somamaley-ux/spooky-action-at-a-distance-lean/releases/tag/v0.9.0"
   },
   {
     "id": "records",

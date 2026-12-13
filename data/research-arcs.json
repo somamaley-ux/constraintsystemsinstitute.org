@@ -229,7 +229,7 @@
         "concept_doi": "10.5281/zenodo.18514647"
       },
       {
-        "title": "Quantum Entanglement as Boundary-Level Compatibility",
+        "title": "What Explains “Spooky Action at a Distance”?",
         "concept_doi": "10.5281/zenodo.19401432"
       }
     ]
@@ -305,8 +305,8 @@
   },
   {
     "theme": "Quantum Measurement and Entanglement",
-    "layman_summary": "Two local measurements as faces of one joint standing class, followed into physical acquisition and persistent records.",
-    "technical_summary": "AMetric co-standing and boundary co-fixation of a fixed Bell witness; local restrictions without a communication channel or Bell-local completion; physical instruments, finite amplification, record retention and actual-history inputs.",
+    "layman_summary": "How light prepares a pair of spins, why two distant measurements obey one constraint, and how each detector leaves a lasting record.",
+    "technical_summary": "Optical preparation of the spin singlet in the ideal Delft model, Bell-local exclusion and invariance of the isolated receiver transcript. The measurement papers follow local amplification and record retention with their stated actual-history inputs.",
     "papers": [
       {
         "title": "Quantum Measurement under AASC: Physical Sources, Finite Detectors, Persistent Records and Actual Events",
@@ -317,7 +317,7 @@
         "concept_doi": "10.5281/zenodo.18514647"
       },
       {
-        "title": "Quantum Entanglement as Boundary-Level Compatibility",
+        "title": "What Explains “Spooky Action at a Distance”?",
         "concept_doi": "10.5281/zenodo.19401432"
       }
     ]

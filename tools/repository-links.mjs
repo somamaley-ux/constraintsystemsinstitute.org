@@ -7,6 +7,7 @@ export function routeRepositoryLinks(root,html,relativePage='index.html'){
  const assetFile=path.join(root,'data','repository-cited-assets.json');
  const assets=fs.existsSync(assetFile)?JSON.parse(fs.readFileSync(assetFile,'utf8').replace(/^\uFEFF/,'')):{};
  return html.replace(/<a\b[^>]*>/gi,tag=>{
+  if(/\sdata-exact-doi\b/i.test(tag))return tag;
   const attr=tag.match(/\bhref=(["'])(.*?)\1/i);if(!attr)return tag;
   const location=new URL(attr[2],`https://constraintsystemsinstitute.org/${relativePage}`),asset=assets[location.pathname];
   if(asset&&location.hostname==='constraintsystemsinstitute.org'){

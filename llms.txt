@@ -34,8 +34,9 @@ Logical dependency, local reconstruction, projection and certificate assembly ha
 
 ## Recent public Zenodo releases
 
-133 public paper releases across 95 works, 2026-08-12 through 2026-12-12 (publication dates), inclusive. The date window only limits this list; older papers remain in the full catalogue. [Machine-readable release list](https://constraintsystemsinstitute.org/data/public-zenodo-window.json). The latest in-window release for each work is listed below. See the expanded guide or the machine-readable list for all exact editions.
+134 public paper releases across 95 works, 2026-08-12 through 2026-12-13 (publication dates), inclusive. The date window only limits this list; older papers remain in the full catalogue. [Machine-readable release list](https://constraintsystemsinstitute.org/data/public-zenodo-window.json). The latest in-window release for each work is listed below. See the expanded guide or the machine-readable list for all exact editions.
 
+- [What Explains “Spooky Action at a Distance”?](https://constraintsystemsinstitute.org/papers/quantum-entanglement-as-boundary-level-compatibility-10-5281-zenodo-19401432/) (2026-12-13): [10.5281/zenodo.25149999](https://zenodo.org/records/25149999).
 - [Static Fermionic Tides of Kerr–Newman: Normalization, Extremal Limits, and Inverse Stability](https://constraintsystemsinstitute.org/papers/static-fermionic-tides-of-kerr-newman/) (2026-12-11): [10.5281/zenodo.25080925](https://zenodo.org/records/25080925).
 - [Absolute polarization calibration in a relative network](https://constraintsystemsinstitute.org/papers/absolute-polarization-calibration-in-a-relative-network/) (2026-12-11): [10.5281/zenodo.25079994](https://zenodo.org/records/25079994).
 - [One-use noncontextuality and a two-use obstruction for the quantum SWITCH](https://constraintsystemsinstitute.org/papers/one-use-noncontextuality-and-two-use-obstruction-for-quantum-switch/) (2026-12-11): [10.5281/zenodo.25079797](https://zenodo.org/records/25079797).
@@ -54,7 +55,6 @@ Logical dependency, local reconstruction, projection and certificate assembly ha
 - [From Constraint Fields to Einstein Coupling and Vacuum Curvature](https://constraintsystemsinstitute.org/papers/from-constraint-fields-to-einstein-coupling-and-vacuum-curvature/) (2026-12-07): [10.5281/zenodo.24916922](https://zenodo.org/records/24916922).
 - [From Constraint Fields to Quantum Field Algebras](https://constraintsystemsinstitute.org/papers/from-constraint-fields-to-quantum-field-algebras/) (2026-12-07): [10.5281/zenodo.24916900](https://zenodo.org/records/24916900).
 - [AASC Constraint Field Theory](https://constraintsystemsinstitute.org/papers/aasc-constraint-field-theory/) (2026-12-07): [10.5281/zenodo.24916883](https://zenodo.org/records/24916883).
-- [Bell-Nonlocal Quantum Entanglement as Boundary-Level Compatibility](https://constraintsystemsinstitute.org/papers/quantum-entanglement-as-boundary-level-compatibility-10-5281-zenodo-19401432/) (2026-12-05): [10.5281/zenodo.24869439](https://zenodo.org/records/24869439).
 - [Life, Intelligence, and Technology in the Milky Way](https://constraintsystemsinstitute.org/papers/life-intelligence-and-technology-in-the-milky-way/) (2026-12-05): [10.5281/zenodo.24865706](https://zenodo.org/records/24865706).
 - [What Spin Alignment Determines](https://constraintsystemsinstitute.org/papers/what-spin-alignment-determines/) (2026-12-05): [10.5281/zenodo.24853715](https://zenodo.org/records/24853715).
 - [Invariant Subspaces and the Persistence of Retained Tests](https://constraintsystemsinstitute.org/papers/invariant-subspaces-and-the-persistence-of-retained-tests/) (2026-12-04): [10.5281/zenodo.24822863](https://zenodo.org/records/24822863).
@@ -134,6 +134,7 @@ Logical dependency, local reconstruction, projection and certificate assembly ha
 
 ### Related public releases in their existing collections
 
+- [From optical interference to CHSH = 5/2 in Lean 4 · v0.9.0](https://constraintsystemsinstitute.org/lean/#spooky-action-at-a-distance) (software; 2026-12-13): [10.5281/zenodo.25150762](https://zenodo.org/records/25150762).
 - [Lean4 Premetric Structural Unification — Physical Realization of GR, QM, and SR](https://constraintsystemsinstitute.org/lean/) (software; 2026-11-19): [10.5281/zenodo.24365887](https://zenodo.org/records/24365887).
 - [somamaley-ux/aasc-structural-unification-interior: v1.0.0: Premetric Structural Unification](https://constraintsystemsinstitute.org/lean/) (software; 2026-11-01): [10.5281/zenodo.23856262](https://zenodo.org/records/23856262).
 - [Standard Model Persistence-Response-Realization Atlas: An AASC Structural-Constraint Vision of the Standard Model](https://constraintsystemsinstitute.org/papers/standard-model-persistence-response-realization-atlas-an-aasc-structural-con-22672121/) (image; 2026-09-09): [10.5281/zenodo.22672122](https://zenodo.org/records/22672122).

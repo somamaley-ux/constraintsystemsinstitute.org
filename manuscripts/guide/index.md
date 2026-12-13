@@ -4,8 +4,9 @@
 
 ## Recent public Zenodo releases
 
-133 public paper releases across 95 works, 2026-08-12 through 2026-12-12 (publication dates), inclusive. The date window only limits this list; older papers remain in the full catalogue. [Machine-readable release list](https://constraintsystemsinstitute.org/data/public-zenodo-window.json). These are publisher records, not new summary or proof reviews.
+134 public paper releases across 95 works, 2026-08-12 through 2026-12-13 (publication dates), inclusive. The date window only limits this list; older papers remain in the full catalogue. [Machine-readable release list](https://constraintsystemsinstitute.org/data/public-zenodo-window.json). These are publisher records, not new summary or proof reviews.
 
+- [What Explains “Spooky Action at a Distance”?](https://constraintsystemsinstitute.org/papers/quantum-entanglement-as-boundary-level-compatibility-10-5281-zenodo-19401432/) (2026-12-13): [10.5281/zenodo.25149999](https://zenodo.org/records/25149999) · [PDF](https://constraintsystemsinstitute.org/manuscripts/zenodo-19401432/sha256-28505333ce7cd64295bb23ddc127bbd86dfc5df9b0a9d0e4210ecd507eb5a2a9/manuscript.pdf) · 136 pages.
 - [Static Fermionic Tides of Kerr–Newman: Normalization, Extremal Limits, and Inverse Stability](https://constraintsystemsinstitute.org/papers/static-fermionic-tides-of-kerr-newman/) (2026-12-11): [10.5281/zenodo.25080925](https://zenodo.org/records/25080925) · [PDF](https://zenodo.org/records/25080925/files/Static_Fermionic_Tides_of_Kerr_Newman_Edition_3.pdf?download=1) · 22 pages.
 - [Absolute polarization calibration in a relative network](https://constraintsystemsinstitute.org/papers/absolute-polarization-calibration-in-a-relative-network/) (2026-12-11): [10.5281/zenodo.25079994](https://zenodo.org/records/25079994) · [PDF](https://zenodo.org/records/25079994/files/Absolute%20polarization%20calibration.pdf?download=1) · 14 pages.
 - [One-use noncontextuality and a two-use obstruction for the quantum SWITCH](https://constraintsystemsinstitute.org/papers/one-use-noncontextuality-and-two-use-obstruction-for-quantum-switch/) (2026-12-11): [10.5281/zenodo.25079797](https://zenodo.org/records/25079797) · [PDF](https://zenodo.org/records/25079797/files/Quantum_SWITCH_One_Use_and_Reuse.pdf?download=1) · 12 pages.
@@ -142,6 +143,7 @@
 
 ### Related public releases in their existing collections
 
+- [From optical interference to CHSH = 5/2 in Lean 4 · v0.9.0](https://constraintsystemsinstitute.org/lean/#spooky-action-at-a-distance) (software; 2026-12-13): [10.5281/zenodo.25150762](https://zenodo.org/records/25150762).
 - [Lean4 Premetric Structural Unification — Physical Realization of GR, QM, and SR](https://constraintsystemsinstitute.org/lean/) (software; 2026-11-19): [10.5281/zenodo.24365887](https://zenodo.org/records/24365887).
 - [somamaley-ux/aasc-structural-unification-interior: v1.0.0: Premetric Structural Unification](https://constraintsystemsinstitute.org/lean/) (software; 2026-11-01): [10.5281/zenodo.23856262](https://zenodo.org/records/23856262).
 - [Standard Model Persistence-Response-Realization Atlas: An AASC Structural-Constraint Vision of the Standard Model](https://constraintsystemsinstitute.org/papers/standard-model-persistence-response-realization-atlas-an-aasc-structural-con-22672121/) (image; 2026-09-09): [10.5281/zenodo.22672122](https://zenodo.org/records/22672122).
