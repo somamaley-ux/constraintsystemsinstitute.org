@@ -547,6 +547,40 @@
           "url": "https://github.com/LeanPool/lean-pool/pull/1194"
         }
       ]
+    },
+    {
+      "id": "lean-lorentz-invariance",
+      "title": "LeanLorentzInvariance · Stage 7",
+      "framework": "beyond-aasc",
+      "area": "Lattice-model mathematical physics",
+      "author": "Greg Partin (G. D. Partin)",
+      "owner": "gpartin",
+      "scope": "Lean bounds finite-lattice directional and frame-comparison errors for prepared free light and massive matter wave packets in a specified momentum band. The signed massive-wave refinement compares the leading phase-rate corrections across two reference frames before taking their absolute difference.",
+      "version": "Stage 7 pinned standalone source · commit 42c525ca70cd0b86e2459a1645851ba2e6a87897 · Lean 4.35.0-rc2.",
+      "verification": "CSI independently rebuilt the pinned project (3,970 Lake jobs, with the pinned Mathlib cache) and ran the unmodified Stage 7 Lean audit. All 35 named declarations used only standard Lean axioms, including both signed massive-wave phase results. The numerical replay measured a discrepancy of 0.0000441009, below the certified bound of 0.000072. The related LeanPool submission is still a draft.",
+      "boundary": "The free waves use the declared linearized C19 vacuum, bounded momenta and timesteps, and exactly related reference momenta and observation events. The certificate does not establish exact Lorentz invariance on the grid, general interacting covariance, or operational calibration at fixed physical scales. External work; inclusion does not imply CSI affiliation or endorsement.",
+      "links": [
+        {
+          "label": "Pinned Stage 7 source",
+          "url": "https://github.com/gpartin/LeanLorentzInvariance/tree/42c525ca70cd0b86e2459a1645851ba2e6a87897"
+        },
+        {
+          "label": "Free-wave bounds & assumptions",
+          "url": "https://github.com/gpartin/LeanLorentzInvariance/blob/42c525ca70cd0b86e2459a1645851ba2e6a87897/docs/Stage7FreeWaveBounds.md"
+        },
+        {
+          "label": "Signed massive-wave refinement",
+          "url": "https://github.com/gpartin/LeanLorentzInvariance/blob/42c525ca70cd0b86e2459a1645851ba2e6a87897/docs/MassiveWaveCertificate.md"
+        },
+        {
+          "label": "Stage 7 Lean audit",
+          "url": "https://github.com/gpartin/LeanLorentzInvariance/blob/42c525ca70cd0b86e2459a1645851ba2e6a87897/checks/Stage7.lean"
+        },
+        {
+          "label": "Related LeanPool draft review",
+          "url": "https://github.com/LeanPool/lean-pool/pull/1325"
+        }
+      ]
     }
   ]
 }

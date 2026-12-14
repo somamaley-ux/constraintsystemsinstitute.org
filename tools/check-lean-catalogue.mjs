@@ -4,11 +4,11 @@ import assert from 'node:assert/strict';
 const data = JSON.parse(fs.readFileSync(new URL('../data/lean-projects.json', import.meta.url)));
 const code = fs.readFileSync(new URL('../assets/lean-catalogue.js', import.meta.url),'utf8');
 const html = fs.readFileSync(new URL('../lean/index.html', import.meta.url),'utf8');
-assert.equal(data.projects.length,20);
+assert.equal(data.projects.length,21);
 assert.equal(data.projects.filter(p=>p.framework==='aasc').length,15);
-assert.equal(data.projects.filter(p=>p.framework==='beyond-aasc').length,5);
+assert.equal(data.projects.filter(p=>p.framework==='beyond-aasc').length,6);
 assert(!JSON.stringify(data).includes('LeanMillenniumPrizeProblems'));
-assert.equal((html.match(/data-lean-project/g)||[]).length,20);
+assert.equal((html.match(/data-lean-project/g)||[]).length,21);
 assert(html.includes('<noscript>'));
 function setup(url) {
  const listeners={};
@@ -22,21 +22,21 @@ function setup(url) {
  return {cards,filters,nodes,listeners,context,visible:()=>cards.filter(c=>!c.hidden).length,click:f=>filters.find(l=>l.dataset.leanFilter===f).handlers.click({preventDefault(){}})};
 }
 let t=setup('https://constraintsystemsinstitute.org/lean/');
-assert.equal(t.visible(),20);t.click('aasc');assert.equal(t.visible(),15);t.click('beyond-aasc');assert.equal(t.visible(),5);t.click('beyond-aasc');assert.equal(t.visible(),5);t.click('all');assert.equal(t.visible(),20);
+assert.equal(t.visible(),21);t.click('aasc');assert.equal(t.visible(),15);t.click('beyond-aasc');assert.equal(t.visible(),6);t.click('beyond-aasc');assert.equal(t.visible(),6);t.click('all');assert.equal(t.visible(),21);
 t.nodes['lean-search'].value='Dirac';t.nodes['lean-search'].handlers.input();assert.equal(t.visible(),3);assert(t.context.location.search.includes('q=Dirac'));
 t.nodes['lean-search'].value='no-such-project';t.nodes['lean-search'].handlers.input();assert.equal(t.visible(),0);assert.equal(t.nodes['lean-empty'].hidden,false);
-t.nodes['lean-clear'].handlers.click();assert.equal(t.visible(),20);assert(t.nodes['lean-search'].focused);
-t.nodes['lean-search'].value='kernel';t.nodes['lean-search'].handlers.input();t.nodes['lean-search'].handlers.keydown({key:'Escape'});assert.equal(t.visible(),20);
-t.context.location=new URL('https://constraintsystemsinstitute.org/lean/?framework=beyond-aasc');t.listeners.popstate();assert.equal(t.visible(),5);
+t.nodes['lean-clear'].handlers.click();assert.equal(t.visible(),21);assert(t.nodes['lean-search'].focused);
+t.nodes['lean-search'].value='kernel';t.nodes['lean-search'].handlers.input();t.nodes['lean-search'].handlers.keydown({key:'Escape'});assert.equal(t.visible(),21);
+t.context.location=new URL('https://constraintsystemsinstitute.org/lean/?framework=beyond-aasc');t.listeners.popstate();assert.equal(t.visible(),6);
 assert.equal(setup('https://constraintsystemsinstitute.org/lean/?framework=aasc').visible(),15);
-assert.equal(setup('https://constraintsystemsinstitute.org/lean/?framework=unknown').visible(),20);
-assert.equal(setup('https://constraintsystemsinstitute.org/lean/?q=Greg').visible(),5);
-assert.equal(setup('https://constraintsystemsinstitute.org/lean/?framework=aasc#lean-dirac-derivation').visible(),20);
-assert.equal(setup('https://constraintsystemsinstitute.org/lean/#%broken').visible(),20);
+assert.equal(setup('https://constraintsystemsinstitute.org/lean/?framework=unknown').visible(),21);
+assert.equal(setup('https://constraintsystemsinstitute.org/lean/?q=Greg').visible(),6);
+assert.equal(setup('https://constraintsystemsinstitute.org/lean/?framework=aasc#lean-dirac-derivation').visible(),21);
+assert.equal(setup('https://constraintsystemsinstitute.org/lean/#%broken').visible(),21);
 console.log('PASS: catalogue counts, exclusion, source rendering, filters, repeated clicks, searches, empty state, clear, Escape, history, direct links and malformed fragments.');
 
 assert.equal(setup('https://constraintsystemsinstitute.org/lean/?q=Redshift&framework=beyond-aasc').visible(),1);
-assert.equal(setup('https://constraintsystemsinstitute.org/lean/?framework=beyond-aasc#lean-redshift-derivation').visible(),20);
+assert.equal(setup('https://constraintsystemsinstitute.org/lean/?framework=beyond-aasc#lean-redshift-derivation').visible(),21);
 
 assert.equal(setup('https://constraintsystemsinstitute.org/lean/?q=Schrodinger&framework=beyond-aasc').visible(),1);
 
@@ -49,3 +49,8 @@ assert.equal(setup('https://constraintsystemsinstitute.org/lean/?q=spooky&framew
 const bell=data.projects.find(p=>p.id==='spooky-action-at-a-distance');
 assert(bell && bell.links.some(link=>link.url.endsWith('/spooky-action-at-a-distance-lean/releases/tag/v0.9.0')));
 assert(html.includes('id="spooky-action-at-a-distance"') && html.includes('10.5281/zenodo.25150762'));
+
+assert.equal(setup('https://constraintsystemsinstitute.org/lean/?q=LeanLorentzInvariance&framework=beyond-aasc').visible(),1);
+assert.equal(setup('https://constraintsystemsinstitute.org/lean/?q=LeanLorentzInvariance&framework=aasc').visible(),0);
+assert(html.indexOf('id="lean-lorentz-invariance"') < html.indexOf('id="lean-archive"'));
+assert(html.includes('42c525ca70cd0b86e2459a1645851ba2e6a87897') && html.includes('checks/Stage7.lean'));
