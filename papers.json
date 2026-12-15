@@ -355,7 +355,7 @@
     "url": "https://constraintsystemsinstitute.org/papers/from-joint-compatibility-to-causal-licensing/",
     "slug": "from-joint-compatibility-to-causal-licensing",
     "date": "2026-12-10",
-    "updated_date": "2026-12-11",
+    "updated_date": "2026-12-14",
     "scholar_date": "2026/12/10",
     "context": "Quantum foundations",
     "description": "Separate interference measurements can agree while leaving causal order unsettled. For specified quantum event records, the paper gives sharp bounds for common total order, common relative order, and mixtures, then tests which conclusions survive intervention and reuse.",
@@ -380,6 +380,15 @@
       {
         "title": "From Joint Compatibility to Causal Licensing",
         "concept_doi": "10.5281/zenodo.25032650",
+        "exact_release_doi": "10.5281/zenodo.25177409",
+        "publisher_url": "https://zenodo.org/records/25177409",
+        "publisher_publication_date": "2026-12-14",
+        "metadata_url": "https://api.datacite.org/dois/10.5281/zenodo.25177409",
+        "edition_role": "publisher_record_link"
+      },
+      {
+        "title": "From Joint Compatibility to Causal Licensing",
+        "concept_doi": "10.5281/zenodo.25032650",
         "exact_release_doi": "10.5281/zenodo.25035003",
         "publisher_url": "https://zenodo.org/records/25035003",
         "publisher_publication_date": "2026-12-10",
@@ -399,7 +408,16 @@
         "sha256": "99a86ac211aba43acf82e9c3d1031d596d91d27ed5bcb9381ca39adf61815a99",
         "edition_role": "publisher_copy"
       }
-    ]
+    ],
+    "latest_zenodo_release": {
+      "title": "From Joint Compatibility to Causal Licensing",
+      "concept_doi": "10.5281/zenodo.25032650",
+      "exact_release_doi": "10.5281/zenodo.25177409",
+      "publisher_url": "https://zenodo.org/records/25177409",
+      "publisher_publication_date": "2026-12-14",
+      "metadata_url": "https://api.datacite.org/dois/10.5281/zenodo.25177409",
+      "edition_role": "publisher_record_link"
+    }
   },
   {
     "work_id": "csi:work:identifying-a-higher-derivative-correction-to-einstein-maxwell-forces",
@@ -867,7 +885,28 @@
     "subjects": [
       "Other research"
     ],
-    "research_groups": []
+    "research_groups": [],
+    "updated_date": "2026-12-14",
+    "publication_records": [
+      {
+        "title": "The Realized Physical Interior",
+        "concept_doi": "10.5281/zenodo.20129729",
+        "exact_release_doi": "10.5281/zenodo.25189640",
+        "publisher_url": "https://zenodo.org/records/25189640",
+        "publisher_publication_date": "2026-12-14",
+        "metadata_url": "https://api.datacite.org/dois/10.5281/zenodo.25189640",
+        "edition_role": "publisher_record_link"
+      }
+    ],
+    "latest_zenodo_release": {
+      "title": "The Realized Physical Interior",
+      "concept_doi": "10.5281/zenodo.20129729",
+      "exact_release_doi": "10.5281/zenodo.25189640",
+      "publisher_url": "https://zenodo.org/records/25189640",
+      "publisher_publication_date": "2026-12-14",
+      "metadata_url": "https://api.datacite.org/dois/10.5281/zenodo.25189640",
+      "edition_role": "publisher_record_link"
+    }
   },
   {
     "title": "Time and Causality from Irreversible Continuation Ordering",
@@ -962,8 +1001,17 @@
         "title": "A Fixed-Domain Exhaustion Theorem"
       }
     ],
-    "updated_date": "2026-11-19",
+    "updated_date": "2026-12-13",
     "publication_records": [
+      {
+        "title": "A Fixed-Domain Exhaustion Theorem Standing, Consequence, and Compositional Closure",
+        "concept_doi": "10.5281/zenodo.18682423",
+        "exact_release_doi": "10.5281/zenodo.25142821",
+        "publisher_url": "https://zenodo.org/records/25142821",
+        "publisher_publication_date": "2026-12-13",
+        "metadata_url": "https://api.datacite.org/dois/10.5281/zenodo.25142821",
+        "edition_role": "publisher_record_link"
+      },
       {
         "title": "A Fixed-Domain Exhaustion Theorem Standing, Consequence, and Compositional Closure",
         "concept_doi": "10.5281/zenodo.18682423",
@@ -997,7 +1045,16 @@
         "sha256": "368647f01b23fa345d3b68b22afd4edd8a70c67505b23f75420700db240c345f",
         "edition_role": "publisher_copy"
       }
-    ]
+    ],
+    "latest_zenodo_release": {
+      "title": "A Fixed-Domain Exhaustion Theorem Standing, Consequence, and Compositional Closure",
+      "concept_doi": "10.5281/zenodo.18682423",
+      "exact_release_doi": "10.5281/zenodo.25142821",
+      "publisher_url": "https://zenodo.org/records/25142821",
+      "publisher_publication_date": "2026-12-13",
+      "metadata_url": "https://api.datacite.org/dois/10.5281/zenodo.25142821",
+      "edition_role": "publisher_record_link"
+    }
   },
   {
     "title": "Non-Degenerate Construction and the Kernel of Admissibility: An Exhaustion Theorem for Standing, Reference, and Irreversibility",
@@ -1040,8 +1097,17 @@
         "title": "Non-Degenerate Construction and the Kernel of Admissibility"
       }
     ],
-    "updated_date": "2026-11-18",
+    "updated_date": "2026-12-13",
     "publication_records": [
+      {
+        "title": "Non-Degenerate Construction and the Kernel of Admissibility",
+        "concept_doi": "10.5281/zenodo.19324199",
+        "exact_release_doi": "10.5281/zenodo.25143158",
+        "publisher_url": "https://zenodo.org/records/25143158",
+        "publisher_publication_date": "2026-12-13",
+        "metadata_url": "https://api.datacite.org/dois/10.5281/zenodo.25143158",
+        "edition_role": "publisher_record_link"
+      },
       {
         "title": "Non-Degenerate Construction and the Kernel of Admissibility",
         "concept_doi": "10.5281/zenodo.19324199",
@@ -1086,7 +1152,16 @@
         "sha256": "f3e6dc354c4d507d18dfd2903a4cfb6ad4b51c49f79607ed20d85fee99d36c09",
         "edition_role": "publisher_copy"
       }
-    ]
+    ],
+    "latest_zenodo_release": {
+      "title": "Non-Degenerate Construction and the Kernel of Admissibility",
+      "concept_doi": "10.5281/zenodo.19324199",
+      "exact_release_doi": "10.5281/zenodo.25143158",
+      "publisher_url": "https://zenodo.org/records/25143158",
+      "publisher_publication_date": "2026-12-13",
+      "metadata_url": "https://api.datacite.org/dois/10.5281/zenodo.25143158",
+      "edition_role": "publisher_record_link"
+    }
   },
   {
     "title": "The Structure of Admissibility: Bivalent Qualification, Exhaustion, and the Unique Admissible Interior",
@@ -1129,8 +1204,17 @@
         "title": "The Structure of Admissibility"
       }
     ],
-    "updated_date": "2026-11-18",
+    "updated_date": "2026-12-13",
     "publication_records": [
+      {
+        "title": "The Structure of Admissibility: Bivalent Qualification, Exhaustion, and the Unique Admissible Interior",
+        "concept_doi": "10.5281/zenodo.19198249",
+        "exact_release_doi": "10.5281/zenodo.25143115",
+        "publisher_url": "https://zenodo.org/records/25143115",
+        "publisher_publication_date": "2026-12-13",
+        "metadata_url": "https://api.datacite.org/dois/10.5281/zenodo.25143115",
+        "edition_role": "publisher_record_link"
+      },
       {
         "title": "The Structure of Admissibility: Bivalent Qualification, Exhaustion, and the Unique Admissible Interior",
         "concept_doi": "10.5281/zenodo.19198249",
@@ -1164,7 +1248,16 @@
         "sha256": "639d2bc8e28a548822ebc521caad201981835083a5f447c6c3a6b7eb37ed37bd",
         "edition_role": "publisher_copy"
       }
-    ]
+    ],
+    "latest_zenodo_release": {
+      "title": "The Structure of Admissibility: Bivalent Qualification, Exhaustion, and the Unique Admissible Interior",
+      "concept_doi": "10.5281/zenodo.19198249",
+      "exact_release_doi": "10.5281/zenodo.25143115",
+      "publisher_url": "https://zenodo.org/records/25143115",
+      "publisher_publication_date": "2026-12-13",
+      "metadata_url": "https://api.datacite.org/dois/10.5281/zenodo.25143115",
+      "edition_role": "publisher_record_link"
+    }
   },
   {
     "title": "AMetric Normal-Form Homology (Black Hole ARC 3)",
@@ -1568,8 +1661,17 @@
         "edition_role": "historical_edition"
       }
     ],
-    "updated_date": "2026-10-08",
+    "updated_date": "2026-12-14",
     "publication_records": [
+      {
+        "title": "Metricity as Licensed Description: The L-metric Boundary and the Realized Physical Interior",
+        "concept_doi": "10.5281/zenodo.20338474",
+        "exact_release_doi": "10.5281/zenodo.25177004",
+        "publisher_url": "https://zenodo.org/records/25177004",
+        "publisher_publication_date": "2026-12-14",
+        "metadata_url": "https://api.datacite.org/dois/10.5281/zenodo.25177004",
+        "edition_role": "publisher_record_link"
+      },
       {
         "title": "Metricity as Licensed Description: The L-metric Boundary and the Realized Physical Interior",
         "concept_doi": "10.5281/zenodo.20338474",
@@ -1581,7 +1683,16 @@
         "sha256": "4d14912adef3e276bbbe3d52bbf5b5fd57941ca2ff19735385fd41fdc4d3f781",
         "edition_role": "publisher_copy"
       }
-    ]
+    ],
+    "latest_zenodo_release": {
+      "title": "Metricity as Licensed Description: The L-metric Boundary and the Realized Physical Interior",
+      "concept_doi": "10.5281/zenodo.20338474",
+      "exact_release_doi": "10.5281/zenodo.25177004",
+      "publisher_url": "https://zenodo.org/records/25177004",
+      "publisher_publication_date": "2026-12-14",
+      "metadata_url": "https://api.datacite.org/dois/10.5281/zenodo.25177004",
+      "edition_role": "publisher_record_link"
+    }
   },
   {
     "title": "Null Propagation as the Causal-Limit Invariant: Why the Speed of Light Is a Metric Representative",
@@ -1810,8 +1921,17 @@
         "title": "Unus Solus Possibilis Est (Uniqueness)"
       }
     ],
-    "updated_date": "2026-11-19",
+    "updated_date": "2026-12-13",
     "publication_records": [
+      {
+        "title": "Unus Solus Possibilis Est: Uniqueness of the Admissible Interior",
+        "concept_doi": "10.5281/zenodo.18518484",
+        "exact_release_doi": "10.5281/zenodo.25143408",
+        "publisher_url": "https://zenodo.org/records/25143408",
+        "publisher_publication_date": "2026-12-13",
+        "metadata_url": "https://api.datacite.org/dois/10.5281/zenodo.25143408",
+        "edition_role": "publisher_record_link"
+      },
       {
         "title": "Unus Solus Possibilis Est: Uniqueness of the Admissible Interior",
         "concept_doi": "10.5281/zenodo.18518484",
@@ -1845,7 +1965,16 @@
         "sha256": "af4e88254dd2af34fe52bc2640fce827d79ef8907459b5eadcf92f5278602114",
         "edition_role": "publisher_copy"
       }
-    ]
+    ],
+    "latest_zenodo_release": {
+      "title": "Unus Solus Possibilis Est: Uniqueness of the Admissible Interior",
+      "concept_doi": "10.5281/zenodo.18518484",
+      "exact_release_doi": "10.5281/zenodo.25143408",
+      "publisher_url": "https://zenodo.org/records/25143408",
+      "publisher_publication_date": "2026-12-13",
+      "metadata_url": "https://api.datacite.org/dois/10.5281/zenodo.25143408",
+      "edition_role": "publisher_record_link"
+    }
   },
   {
     "title": "Claim Standing and Legitimacy",
@@ -2331,6 +2460,15 @@
       {
         "title": "Closure by Exhaustion for Same-Scope Operators under Admissibility",
         "concept_doi": "10.5281/zenodo.19183407",
+        "exact_release_doi": "10.5281/zenodo.25177274",
+        "publisher_url": "https://zenodo.org/records/25177274",
+        "publisher_publication_date": "2026-12-14",
+        "metadata_url": "https://api.datacite.org/dois/10.5281/zenodo.25177274",
+        "edition_role": "publisher_record_link"
+      },
+      {
+        "title": "Closure by Exhaustion for Same-Scope Operators under Admissibility",
+        "concept_doi": "10.5281/zenodo.19183407",
         "exact_release_doi": "10.5281/zenodo.22875348",
         "publisher_url": "https://zenodo.org/records/22875348",
         "publisher_publication_date": "2026-09-21",
@@ -2339,7 +2477,17 @@
         "sha256": "cd4c09a3cb4eae70dc1082ffc0fcb66e1914fab6e5f49cecd164fd9ec2f42051",
         "edition_role": "publisher_copy"
       }
-    ]
+    ],
+    "updated_date": "2026-12-14",
+    "latest_zenodo_release": {
+      "title": "Closure by Exhaustion for Same-Scope Operators under Admissibility",
+      "concept_doi": "10.5281/zenodo.19183407",
+      "exact_release_doi": "10.5281/zenodo.25177274",
+      "publisher_url": "https://zenodo.org/records/25177274",
+      "publisher_publication_date": "2026-12-14",
+      "metadata_url": "https://api.datacite.org/dois/10.5281/zenodo.25177274",
+      "edition_role": "publisher_record_link"
+    }
   },
   {
     "title": "Sunflower Endpoint Rigidity and Kernel-Forced AASC Transfer",
@@ -2464,8 +2612,17 @@
         "title": "Anchor, Tensor, and Skin: A Fixed-Domain Decomposition Theorem for Admissible Description (Normal Form Capstone)"
       }
     ],
-    "updated_date": "2026-11-19",
+    "updated_date": "2026-12-13",
     "publication_records": [
+      {
+        "title": "Anchor, Tensor, and Skin: A Fixed-Domain Decomposition Theorem for Admissible Description (Normal Form Capstone)",
+        "concept_doi": "10.5281/zenodo.18678041",
+        "exact_release_doi": "10.5281/zenodo.25143055",
+        "publisher_url": "https://zenodo.org/records/25143055",
+        "publisher_publication_date": "2026-12-13",
+        "metadata_url": "https://api.datacite.org/dois/10.5281/zenodo.25143055",
+        "edition_role": "publisher_record_link"
+      },
       {
         "title": "Anchor, Tensor, and Skin: A Fixed-Domain Decomposition Theorem for Admissible Description (Normal Form Capstone)",
         "concept_doi": "10.5281/zenodo.18678041",
@@ -2499,7 +2656,16 @@
         "sha256": "b8ba389381b766c6be507239f888d4afa81c0bb86d9c47284637e039ee55f72d",
         "edition_role": "publisher_copy"
       }
-    ]
+    ],
+    "latest_zenodo_release": {
+      "title": "Anchor, Tensor, and Skin: A Fixed-Domain Decomposition Theorem for Admissible Description (Normal Form Capstone)",
+      "concept_doi": "10.5281/zenodo.18678041",
+      "exact_release_doi": "10.5281/zenodo.25143055",
+      "publisher_url": "https://zenodo.org/records/25143055",
+      "publisher_publication_date": "2026-12-13",
+      "metadata_url": "https://api.datacite.org/dois/10.5281/zenodo.25143055",
+      "edition_role": "publisher_record_link"
+    }
   },
   {
     "title": "Boundary-Trace Fixation under Admissibility",
@@ -2664,6 +2830,15 @@
       {
         "title": "Gravity as Structural Necessity",
         "concept_doi": "10.5281/zenodo.19945401",
+        "exact_release_doi": "10.5281/zenodo.25177097",
+        "publisher_url": "https://zenodo.org/records/25177097",
+        "publisher_publication_date": "2026-12-14",
+        "metadata_url": "https://api.datacite.org/dois/10.5281/zenodo.25177097",
+        "edition_role": "publisher_record_link"
+      },
+      {
+        "title": "Gravity as Structural Necessity",
+        "concept_doi": "10.5281/zenodo.19945401",
         "exact_release_doi": "10.5281/zenodo.23038472",
         "publisher_url": "https://zenodo.org/records/23038472",
         "publisher_publication_date": "2026-09-29",
@@ -2672,7 +2847,17 @@
         "sha256": "0c4fd70bf6d93fd12d9254db8a4e5273f2556aaeaddb578fdbe06769eebf2ade",
         "edition_role": "publisher_copy"
       }
-    ]
+    ],
+    "updated_date": "2026-12-14",
+    "latest_zenodo_release": {
+      "title": "Gravity as Structural Necessity",
+      "concept_doi": "10.5281/zenodo.19945401",
+      "exact_release_doi": "10.5281/zenodo.25177097",
+      "publisher_url": "https://zenodo.org/records/25177097",
+      "publisher_publication_date": "2026-12-14",
+      "metadata_url": "https://api.datacite.org/dois/10.5281/zenodo.25177097",
+      "edition_role": "publisher_record_link"
+    }
   },
   {
     "title": "Free Will as Admissible Commitment: An AASC Account of Responsibility-Authorship Without Outcome Selection",
@@ -2699,7 +2884,28 @@
       "Foundations",
       "Mind, agency and governance"
     ],
-    "research_groups": []
+    "research_groups": [],
+    "updated_date": "2026-12-14",
+    "publication_records": [
+      {
+        "title": "Free Will as Admissible Commitment",
+        "concept_doi": "10.5281/zenodo.18514627",
+        "exact_release_doi": "10.5281/zenodo.25188383",
+        "publisher_url": "https://zenodo.org/records/25188383",
+        "publisher_publication_date": "2026-12-14",
+        "metadata_url": "https://api.datacite.org/dois/10.5281/zenodo.25188383",
+        "edition_role": "publisher_record_link"
+      }
+    ],
+    "latest_zenodo_release": {
+      "title": "Free Will as Admissible Commitment",
+      "concept_doi": "10.5281/zenodo.18514627",
+      "exact_release_doi": "10.5281/zenodo.25188383",
+      "publisher_url": "https://zenodo.org/records/25188383",
+      "publisher_publication_date": "2026-12-14",
+      "metadata_url": "https://api.datacite.org/dois/10.5281/zenodo.25188383",
+      "edition_role": "publisher_record_link"
+    }
   },
   {
     "title": "The AASC Description of Consciousness",
@@ -3673,8 +3879,17 @@
         "title": "The AMetric Boundary as a Unique Regime-Invariant Constraint on Admissibility-Bearing Construction"
       }
     ],
-    "updated_date": "2026-11-18",
+    "updated_date": "2026-12-13",
     "publication_records": [
+      {
+        "title": "The AMetric Boundary as a Unique Regime-Invariant Constraint on Admissibility-Bearing Construction",
+        "concept_doi": "10.5281/zenodo.18603144",
+        "exact_release_doi": "10.5281/zenodo.25143278",
+        "publisher_url": "https://zenodo.org/records/25143278",
+        "publisher_publication_date": "2026-12-13",
+        "metadata_url": "https://api.datacite.org/dois/10.5281/zenodo.25143278",
+        "edition_role": "publisher_record_link"
+      },
       {
         "title": "The AMetric Boundary as a Unique Regime-Invariant Constraint on Admissibility-Bearing Construction",
         "concept_doi": "10.5281/zenodo.18603144",
@@ -3697,7 +3912,16 @@
         "sha256": "fd0da8feb70e61de9474cc459ca8de6af2619206d439e62425e88334161a535e",
         "edition_role": "publisher_copy"
       }
-    ]
+    ],
+    "latest_zenodo_release": {
+      "title": "The AMetric Boundary as a Unique Regime-Invariant Constraint on Admissibility-Bearing Construction",
+      "concept_doi": "10.5281/zenodo.18603144",
+      "exact_release_doi": "10.5281/zenodo.25143278",
+      "publisher_url": "https://zenodo.org/records/25143278",
+      "publisher_publication_date": "2026-12-13",
+      "metadata_url": "https://api.datacite.org/dois/10.5281/zenodo.25143278",
+      "edition_role": "publisher_record_link"
+    }
   },
   {
     "title": "Quantum Measurement under AASC: Physical Sources, Finite Detectors, Persistent Records and Actual Events",
@@ -6775,7 +6999,7 @@
       "Post-closure classification"
     ],
     "subtitle": "On the Unreasonable Effectiveness of Mathematics in Physics",
-    "updated_date": "2026-12-08",
+    "updated_date": "2026-12-14",
     "earlier_editions": [
       {
         "pdf_url": "https://constraintsystemsinstitute.org/manuscripts/zenodo-18522113/sha256-60d5f53bcd3ce3cc949af4351ed06d922487e015252b82dfed34dc9c8f14b9cd/manuscript.pdf",
@@ -6789,6 +7013,15 @@
       }
     ],
     "publication_records": [
+      {
+        "title": "Eadem Natura Duo Spectra",
+        "concept_doi": "10.5281/zenodo.18522113",
+        "exact_release_doi": "10.5281/zenodo.25177511",
+        "publisher_url": "https://zenodo.org/records/25177511",
+        "publisher_publication_date": "2026-12-14",
+        "metadata_url": "https://api.datacite.org/dois/10.5281/zenodo.25177511",
+        "edition_role": "publisher_record_link"
+      },
       {
         "title": "Eadem Natura, Duo Spectra",
         "concept_doi": "10.5281/zenodo.18522113",
@@ -6810,7 +7043,16 @@
         "edition_role": "earlier_publisher_copy"
       }
     ],
-    "reading_edition_label": "Current published edition"
+    "reading_edition_label": "Current published edition",
+    "latest_zenodo_release": {
+      "title": "Eadem Natura Duo Spectra",
+      "concept_doi": "10.5281/zenodo.18522113",
+      "exact_release_doi": "10.5281/zenodo.25177511",
+      "publisher_url": "https://zenodo.org/records/25177511",
+      "publisher_publication_date": "2026-12-14",
+      "metadata_url": "https://api.datacite.org/dois/10.5281/zenodo.25177511",
+      "edition_role": "publisher_record_link"
+    }
   },
   {
     "title": "The Strong-CP Boundary Endpoint",
@@ -6992,6 +7234,15 @@
       {
         "title": "Self-Adjoint Extension Selection Under Quadratic Form Order In Quantum Mechanics",
         "concept_doi": "10.5281/zenodo.20678826",
+        "exact_release_doi": "10.5281/zenodo.25188319",
+        "publisher_url": "https://zenodo.org/records/25188319",
+        "publisher_publication_date": "2026-12-14",
+        "metadata_url": "https://api.datacite.org/dois/10.5281/zenodo.25188319",
+        "edition_role": "publisher_record_link"
+      },
+      {
+        "title": "Self-Adjoint Extension Selection Under Quadratic Form Order In Quantum Mechanics",
+        "concept_doi": "10.5281/zenodo.20678826",
         "exact_release_doi": "10.5281/zenodo.20678827",
         "publisher_url": "https://zenodo.org/records/20678827",
         "publisher_publication_date": "2026-06-13",
@@ -7010,7 +7261,17 @@
         "edition_role": "collapsed_alternate_author_accepted"
       }
     ],
-    "edition_relationship": "Author-accepted preferred presentation and retained alternate. Different exact PDF bytes and DOI chains; no independent proof equivalence certified."
+    "edition_relationship": "Author-accepted preferred presentation and retained alternate. Different exact PDF bytes and DOI chains; no independent proof equivalence certified.",
+    "updated_date": "2026-12-14",
+    "latest_zenodo_release": {
+      "title": "Self-Adjoint Extension Selection Under Quadratic Form Order In Quantum Mechanics",
+      "concept_doi": "10.5281/zenodo.20678826",
+      "exact_release_doi": "10.5281/zenodo.25188319",
+      "publisher_url": "https://zenodo.org/records/25188319",
+      "publisher_publication_date": "2026-12-14",
+      "metadata_url": "https://api.datacite.org/dois/10.5281/zenodo.25188319",
+      "edition_role": "publisher_record_link"
+    }
   },
   {
     "title": "A Structural Solution to the Birch and Swinnerton-Dyer Role-Compression Problem",
@@ -8165,7 +8426,7 @@
     "slug": "premetric-structural-unification-23466295",
     "date": "2026-11-19",
     "scholar_date": "2026/11/19",
-    "updated_date": "2026-11-19",
+    "updated_date": "2026-12-14",
     "context": "Premetric structural unification",
     "report_number": "CSI-ZENODO-23466295",
     "description": "Derives Einstein-form gravity, free Schrödinger dynamics and the calibrated Lorentz interval on physical preparations governed by common premetric constraints. The joined construction tests gravity and real scalar stress on the same compact variation of the same metric.",
@@ -8275,6 +8536,15 @@
       {
         "title": "Premetric Structural Unification The Constraint-Governed Emergence of Geometry, Scalar Dynamics and Operational Relativity",
         "concept_doi": "10.5281/zenodo.23466295",
+        "exact_release_doi": "10.5281/zenodo.25176913",
+        "publisher_url": "https://zenodo.org/records/25176913",
+        "publisher_publication_date": "2026-12-14",
+        "metadata_url": "https://api.datacite.org/dois/10.5281/zenodo.25176913",
+        "edition_role": "publisher_record_link"
+      },
+      {
+        "title": "Premetric Structural Unification The Constraint-Governed Emergence of Geometry, Scalar Dynamics and Operational Relativity",
+        "concept_doi": "10.5281/zenodo.23466295",
         "exact_release_doi": "10.5281/zenodo.24367466",
         "publisher_url": "https://zenodo.org/records/24367466",
         "publisher_publication_date": "2026-11-19",
@@ -8316,7 +8586,16 @@
         "sha256": "7d248c3b3727366483fd84e56029ea9511f96d7a0d383a1b744f32b4c3d8518e",
         "edition_role": "publisher_copy"
       }
-    ]
+    ],
+    "latest_zenodo_release": {
+      "title": "Premetric Structural Unification The Constraint-Governed Emergence of Geometry, Scalar Dynamics and Operational Relativity",
+      "concept_doi": "10.5281/zenodo.23466295",
+      "exact_release_doi": "10.5281/zenodo.25176913",
+      "publisher_url": "https://zenodo.org/records/25176913",
+      "publisher_publication_date": "2026-12-14",
+      "metadata_url": "https://api.datacite.org/dois/10.5281/zenodo.25176913",
+      "edition_role": "publisher_record_link"
+    }
   },
   {
     "title": "Beyond Purity Loss Source-Accounted Quantum Dynamics and False-Well Retention",
@@ -8380,7 +8659,7 @@
     "slug": "aasc-constraint-field-theory",
     "date": "2026-11-20",
     "date_precision": "manuscript_cover",
-    "updated_date": "2026-12-07",
+    "updated_date": "2026-12-13",
     "scholar_date": "2026/12/07",
     "context": "Recent Institute manuscripts",
     "description": "What must a physical domain retain for its tests and continuations to remain faithful? The paper constructs a minimal carrier for exact replay and tests it in fixed-spatial-cutoff Einstein–Schrödinger models.",
@@ -8408,6 +8687,15 @@
     "doi_url": "https://doi.org/10.5281/zenodo.24394167",
     "zenodo_record": "https://zenodo.org/records/24916883",
     "publication_records": [
+      {
+        "title": "AASC Constraint Field Theory",
+        "concept_doi": "10.5281/zenodo.24394167",
+        "exact_release_doi": "10.5281/zenodo.25143336",
+        "publisher_url": "https://zenodo.org/records/25143336",
+        "publisher_publication_date": "2026-12-13",
+        "metadata_url": "https://api.datacite.org/dois/10.5281/zenodo.25143336",
+        "edition_role": "publisher_record_link"
+      },
       {
         "title": "AASC Constraint Field Theory",
         "concept_doi": "10.5281/zenodo.24394167",
@@ -8441,7 +8729,16 @@
         "sha256": "f76176b6fff4ba3dd7449d8c499a2a8b9aaacf93534b2f1992ae0e7afb4e19eb",
         "edition_role": "publisher_copy"
       }
-    ]
+    ],
+    "latest_zenodo_release": {
+      "title": "AASC Constraint Field Theory",
+      "concept_doi": "10.5281/zenodo.24394167",
+      "exact_release_doi": "10.5281/zenodo.25143336",
+      "publisher_url": "https://zenodo.org/records/25143336",
+      "publisher_publication_date": "2026-12-13",
+      "metadata_url": "https://api.datacite.org/dois/10.5281/zenodo.25143336",
+      "edition_role": "publisher_record_link"
+    }
   },
   {
     "work_id": "csi:work:one-rotation-several-readings",
@@ -8559,7 +8856,7 @@
     "slug": "from-constraint-fields-to-quantum-field-algebras",
     "date": "2026-11-29",
     "date_precision": "institute_release",
-    "updated_date": "2026-12-07",
+    "updated_date": "2026-12-14",
     "scholar_date": "2026/12/07",
     "context": "Featured Institute manuscripts",
     "description": "What fixes the algebra of a quantum field? In AASC, the physical source comes first: its constraints specify which operations and calibrated comparisons must be preserved. Where those comparisons are sufficiently complete, the paper proves that they determine the operator algebra on the part of the system they probe.",
@@ -8589,6 +8886,15 @@
       {
         "title": "From Constraint Fields to Quantum Field Algebras",
         "concept_doi": "10.5281/zenodo.24642253",
+        "exact_release_doi": "10.5281/zenodo.25176806",
+        "publisher_url": "https://zenodo.org/records/25176806",
+        "publisher_publication_date": "2026-12-14",
+        "metadata_url": "https://api.datacite.org/dois/10.5281/zenodo.25176806",
+        "edition_role": "publisher_record_link"
+      },
+      {
+        "title": "From Constraint Fields to Quantum Field Algebras",
+        "concept_doi": "10.5281/zenodo.24642253",
         "exact_release_doi": "10.5281/zenodo.24916900",
         "applies_to_edition_sha256": "fb4f64299a9d9afe4e450c2340e8888e8451ef3239d506a6d536ac4b4a9bc7ee",
         "publisher_url": "https://zenodo.org/records/24916900",
@@ -8608,18 +8914,27 @@
         "sha256": "797d24030d0ae32d32530cabc0b2b7a223068255a195edae87b15029c7ad6554",
         "edition_role": "publisher_copy"
       }
-    ]
+    ],
+    "latest_zenodo_release": {
+      "title": "From Constraint Fields to Quantum Field Algebras",
+      "concept_doi": "10.5281/zenodo.24642253",
+      "exact_release_doi": "10.5281/zenodo.25176806",
+      "publisher_url": "https://zenodo.org/records/25176806",
+      "publisher_publication_date": "2026-12-14",
+      "metadata_url": "https://api.datacite.org/dois/10.5281/zenodo.25176806",
+      "edition_role": "publisher_record_link"
+    }
   },
   {
     "work_id": "csi:work:from-constraint-fields-to-einstein-geometry",
     "title": "From Constraint Fields to Einstein Geometry",
     "subtitle": "Necessity and Source Balance on an Occupied Interior",
-    "doi": null,
+    "doi": "10.5281/zenodo.24684037",
     "url": "https://constraintsystemsinstitute.org/papers/from-constraint-fields-to-einstein-geometry/",
     "slug": "from-constraint-fields-to-einstein-geometry",
     "date": "2026-11-30",
     "date_precision": "institute_release",
-    "updated_date": "2026-12-07",
+    "updated_date": "2026-12-14",
     "scholar_date": "2026/12/07",
     "context": "Featured Institute manuscripts",
     "description": "On a specified four-dimensional comparison domain, the constraint field governs what the metric description must preserve. Closure fixes the Einstein tensor plus a cosmological term; source balance is checked separately. The introduction explains how the same constraint field also governs retained quantum comparisons on a shared physical source.",
@@ -8644,6 +8959,15 @@
     ],
     "research_groups": [],
     "publication_records": [
+      {
+        "title": "From Constraint Fields to Einstein Geometry",
+        "concept_doi": "10.5281/zenodo.24684037",
+        "exact_release_doi": "10.5281/zenodo.25176678",
+        "publisher_url": "https://zenodo.org/records/25176678",
+        "publisher_publication_date": "2026-12-14",
+        "metadata_url": "https://api.datacite.org/dois/10.5281/zenodo.25176678",
+        "edition_role": "publisher_record_link"
+      },
       {
         "title": "From Constraint Fields to Einstein Geometry",
         "concept_doi": "10.5281/zenodo.24684037",
@@ -8678,18 +9002,28 @@
         "edition_role": "publisher_copy"
       }
     ],
-    "zenodo_record": "https://zenodo.org/records/24916941"
+    "zenodo_record": "https://zenodo.org/records/24916941",
+    "doi_url": "https://doi.org/10.5281/zenodo.24684037",
+    "latest_zenodo_release": {
+      "title": "From Constraint Fields to Einstein Geometry",
+      "concept_doi": "10.5281/zenodo.24684037",
+      "exact_release_doi": "10.5281/zenodo.25176678",
+      "publisher_url": "https://zenodo.org/records/25176678",
+      "publisher_publication_date": "2026-12-14",
+      "metadata_url": "https://api.datacite.org/dois/10.5281/zenodo.25176678",
+      "edition_role": "publisher_record_link"
+    }
   },
   {
     "work_id": "csi:work:einsteins-two-criteria-for-a-unified-field-theory",
     "title": "Einstein’s Two Criteria for a Unified Field Theory",
     "subtitle": "What an Occupied Gravity–Matter Source Can Identify",
-    "doi": null,
+    "doi": "10.5281/zenodo.24682501",
     "url": "https://constraintsystemsinstitute.org/papers/einsteins-two-criteria-for-a-unified-field-theory/",
     "slug": "einsteins-two-criteria-for-a-unified-field-theory",
     "date": "2026-11-30",
     "date_precision": "institute_release",
-    "updated_date": "2026-12-01",
+    "updated_date": "2026-12-13",
     "scholar_date": "2026/11/30",
     "context": "Featured Institute manuscripts",
     "description": "On one regulated gravity–matter source, the metric and quantum continuations cannot be recombined independently without retaining their shared scale history. A five-scale test distinguishes four native generator responses from at most two for the massive scalar control and one for conformal photons. The result does not exclude separately invariant action terms.",
@@ -8711,6 +9045,15 @@
     ],
     "research_groups": [],
     "publication_records": [
+      {
+        "title": "Einstein's Two Criteria for a Unified Field Theory",
+        "concept_doi": "10.5281/zenodo.24682501",
+        "exact_release_doi": "10.5281/zenodo.25145265",
+        "publisher_url": "https://zenodo.org/records/25145265",
+        "publisher_publication_date": "2026-12-13",
+        "metadata_url": "https://api.datacite.org/dois/10.5281/zenodo.25145265",
+        "edition_role": "publisher_record_link"
+      },
       {
         "title": "Einstein’s Two Criteria for a Unified Field Theory",
         "concept_doi": "10.5281/zenodo.24682501",
@@ -8768,7 +9111,17 @@
         "edition_role": "collapsed_alternate_author_accepted",
         "subtitle": "Constitutive and Dynamical Unity in AASC"
       }
-    ]
+    ],
+    "doi_url": "https://doi.org/10.5281/zenodo.24682501",
+    "latest_zenodo_release": {
+      "title": "Einstein's Two Criteria for a Unified Field Theory",
+      "concept_doi": "10.5281/zenodo.24682501",
+      "exact_release_doi": "10.5281/zenodo.25145265",
+      "publisher_url": "https://zenodo.org/records/25145265",
+      "publisher_publication_date": "2026-12-13",
+      "metadata_url": "https://api.datacite.org/dois/10.5281/zenodo.25145265",
+      "edition_role": "publisher_record_link"
+    }
   },
   {
     "work_id": "csi:work:the-cost-of-checkpoints-in-exact-tensor-copying",
@@ -9117,7 +9470,7 @@
     "url": "https://constraintsystemsinstitute.org/papers/from-constraint-fields-to-einstein-coupling-and-vacuum-curvature/",
     "slug": "from-constraint-fields-to-einstein-coupling-and-vacuum-curvature",
     "date": "2026-12-06",
-    "updated_date": "2026-12-07",
+    "updated_date": "2026-12-14",
     "scholar_date": "2026/12/07",
     "context": "Recent Institute manuscripts",
     "description": "On a source with independently established shared material work and minimal metric response, faithful descriptions must preserve the same coupling between complete material stress and Einstein curvature. Exact source examples separate this necessity from numerical calibration; cosmological tests estimate the coupling and effective vacuum curvature on a specified constant-vacuum branch.",
@@ -9146,6 +9499,15 @@
       {
         "title": "From Constraint Fields to Einstein Coupling and Vacuum Curvature",
         "concept_doi": "10.5281/zenodo.24902705",
+        "exact_release_doi": "10.5281/zenodo.25176588",
+        "publisher_url": "https://zenodo.org/records/25176588",
+        "publisher_publication_date": "2026-12-14",
+        "metadata_url": "https://api.datacite.org/dois/10.5281/zenodo.25176588",
+        "edition_role": "publisher_record_link"
+      },
+      {
+        "title": "From Constraint Fields to Einstein Coupling and Vacuum Curvature",
+        "concept_doi": "10.5281/zenodo.24902705",
         "exact_release_doi": "10.5281/zenodo.24916922",
         "applies_to_edition_sha256": "5806e5c49dde40926b03cde1ae395262939b2f03b3006350f26971e1cc1135ff",
         "publisher_url": "https://zenodo.org/records/24916922",
@@ -9165,7 +9527,16 @@
         "sha256": "c59eb3ddb7c9adc42f1ba2eed214ec538912658c97f59ca2456aea40c0e8c72d",
         "edition_role": "publisher_copy"
       }
-    ]
+    ],
+    "latest_zenodo_release": {
+      "title": "From Constraint Fields to Einstein Coupling and Vacuum Curvature",
+      "concept_doi": "10.5281/zenodo.24902705",
+      "exact_release_doi": "10.5281/zenodo.25176588",
+      "publisher_url": "https://zenodo.org/records/25176588",
+      "publisher_publication_date": "2026-12-14",
+      "metadata_url": "https://api.datacite.org/dois/10.5281/zenodo.25176588",
+      "edition_role": "publisher_record_link"
+    }
   },
   {
     "work_id": "csi:work:static-fermionic-tides-of-kerr-newman",
@@ -9306,5 +9677,373 @@
         "edition_role": "publisher_copy"
       }
     ]
+  },
+  {
+    "work_id": "csi:work:superlinear-lower-envelopes-of-cubic-polynomials",
+    "title": "Superlinear lower envelopes of cubic polynomials",
+    "doi": "10.5281/zenodo.25240627",
+    "doi_url": "https://doi.org/10.5281/zenodo.25240627",
+    "zenodo_record": "https://zenodo.org/records/25240628",
+    "url": "https://constraintsystemsinstitute.org/papers/superlinear-lower-envelopes-of-cubic-polynomials/",
+    "slug": "superlinear-lower-envelopes-of-cubic-polynomials",
+    "date": "2026-12-15",
+    "updated_date": "2026-12-15",
+    "scholar_date": "2026/12/15",
+    "context": "Mathematics",
+    "description": "Constructs full-domain cubic polynomials whose lower envelopes have inverse-Ackermann superlinear complexity, and transfers the lower bound to a pole-separated rational family. Exact attainment of the Davenport–Schinzel maximum is not claimed.",
+    "keywords": "Mathematics",
+    "subjects": [
+      "Mathematics"
+    ],
+    "research_groups": [],
+    "reading_edition_label": "Published on Zenodo",
+    "preferred_edition": {
+      "doi": "10.5281/zenodo.25240628",
+      "publisher_publication_date": "2026-12-15",
+      "publication_status": "published_on_zenodo",
+      "publisher_url": "https://zenodo.org/records/25240628"
+    },
+    "publication_records": [
+      {
+        "title": "Superlinear lower envelopes of cubic polynomials",
+        "concept_doi": "10.5281/zenodo.25240627",
+        "exact_release_doi": "10.5281/zenodo.25240628",
+        "publisher_url": "https://zenodo.org/records/25240628",
+        "publisher_publication_date": "2026-12-15",
+        "metadata_url": "https://api.datacite.org/dois/10.5281/zenodo.25240628",
+        "edition_role": "publisher_record_link"
+      }
+    ],
+    "latest_zenodo_release": {
+      "title": "Superlinear lower envelopes of cubic polynomials",
+      "concept_doi": "10.5281/zenodo.25240627",
+      "exact_release_doi": "10.5281/zenodo.25240628",
+      "publisher_url": "https://zenodo.org/records/25240628",
+      "publisher_publication_date": "2026-12-15",
+      "metadata_url": "https://api.datacite.org/dois/10.5281/zenodo.25240628",
+      "edition_role": "publisher_record_link"
+    }
+  },
+  {
+    "work_id": "csi:work:exact-memory-for-bit-and-joint-decoding-from-seven-marked-fibres",
+    "title": "Exact memory for bit and joint decoding from seven marked fibres",
+    "doi": "10.5281/zenodo.25223794",
+    "doi_url": "https://doi.org/10.5281/zenodo.25223794",
+    "zenodo_record": "https://zenodo.org/records/25223795",
+    "url": "https://constraintsystemsinstitute.org/papers/exact-memory-for-bit-and-joint-decoding-from-seven-marked-fibres/",
+    "slug": "exact-memory-for-bit-and-joint-decoding-from-seven-marked-fibres",
+    "date": "2026-12-15",
+    "updated_date": "2026-12-15",
+    "scholar_date": "2026/12/15",
+    "context": "Information theory",
+    "description": "Determines exact memory for bit decoding from marked fibres and treats richer joint decoding targets under the stated observation model.",
+    "keywords": "Information theory",
+    "subjects": [
+      "Information theory"
+    ],
+    "research_groups": [],
+    "reading_edition_label": "Published on Zenodo",
+    "preferred_edition": {
+      "doi": "10.5281/zenodo.25223795",
+      "publisher_publication_date": "2026-12-15",
+      "publication_status": "published_on_zenodo",
+      "publisher_url": "https://zenodo.org/records/25223795"
+    },
+    "publication_records": [
+      {
+        "title": "Exact memory for bit and joint decoding from seven marked fibres",
+        "concept_doi": "10.5281/zenodo.25223794",
+        "exact_release_doi": "10.5281/zenodo.25223795",
+        "publisher_url": "https://zenodo.org/records/25223795",
+        "publisher_publication_date": "2026-12-15",
+        "metadata_url": "https://api.datacite.org/dois/10.5281/zenodo.25223795",
+        "edition_role": "publisher_record_link"
+      }
+    ],
+    "latest_zenodo_release": {
+      "title": "Exact memory for bit and joint decoding from seven marked fibres",
+      "concept_doi": "10.5281/zenodo.25223794",
+      "exact_release_doi": "10.5281/zenodo.25223795",
+      "publisher_url": "https://zenodo.org/records/25223795",
+      "publisher_publication_date": "2026-12-15",
+      "metadata_url": "https://api.datacite.org/dois/10.5281/zenodo.25223795",
+      "edition_role": "publisher_record_link"
+    }
+  },
+  {
+    "work_id": "csi:work:optimal-radial-tests-on-weak-galactic-annuli-and-the-recovery-of-pressure",
+    "title": "Optimal radial tests on weak galactic annuli and the recovery of pressure",
+    "doi": "10.5281/zenodo.25223493",
+    "doi_url": "https://doi.org/10.5281/zenodo.25223493",
+    "zenodo_record": "https://zenodo.org/records/25223494",
+    "url": "https://constraintsystemsinstitute.org/papers/optimal-radial-tests-on-weak-galactic-annuli-and-the-recovery-of-pressure/",
+    "slug": "optimal-radial-tests-on-weak-galactic-annuli-and-the-recovery-of-pressure",
+    "date": "2026-12-15",
+    "updated_date": "2026-12-15",
+    "scholar_date": "2026/12/15",
+    "context": "Gravity and quantum dynamics",
+    "description": "Studies sharp radial pressure bounds and the design of calibrated strain readings in a fixed weak-annulus model.",
+    "keywords": "Gravity and quantum dynamics",
+    "subjects": [
+      "Gravity and quantum dynamics"
+    ],
+    "research_groups": [],
+    "reading_edition_label": "Published on Zenodo",
+    "preferred_edition": {
+      "doi": "10.5281/zenodo.25223494",
+      "publisher_publication_date": "2026-12-15",
+      "publication_status": "published_on_zenodo",
+      "publisher_url": "https://zenodo.org/records/25223494"
+    },
+    "publication_records": [
+      {
+        "title": "Optimal radial tests on weak galactic annuli and the recovery of pressure",
+        "concept_doi": "10.5281/zenodo.25223493",
+        "exact_release_doi": "10.5281/zenodo.25223494",
+        "publisher_url": "https://zenodo.org/records/25223494",
+        "publisher_publication_date": "2026-12-15",
+        "metadata_url": "https://api.datacite.org/dois/10.5281/zenodo.25223494",
+        "edition_role": "publisher_record_link"
+      }
+    ],
+    "latest_zenodo_release": {
+      "title": "Optimal radial tests on weak galactic annuli and the recovery of pressure",
+      "concept_doi": "10.5281/zenodo.25223493",
+      "exact_release_doi": "10.5281/zenodo.25223494",
+      "publisher_url": "https://zenodo.org/records/25223494",
+      "publisher_publication_date": "2026-12-15",
+      "metadata_url": "https://api.datacite.org/dois/10.5281/zenodo.25223494",
+      "edition_role": "publisher_record_link"
+    }
+  },
+  {
+    "work_id": "csi:work:robust-recovery-of-shared-calibration-parameters-in-the-lyman-alpha-forest",
+    "title": "Robust recovery of shared calibration parameters in the Lyman-alpha forest",
+    "doi": "10.5281/zenodo.25223072",
+    "doi_url": "https://doi.org/10.5281/zenodo.25223072",
+    "zenodo_record": "https://zenodo.org/records/25223073",
+    "url": "https://constraintsystemsinstitute.org/papers/robust-recovery-of-shared-calibration-parameters-in-the-lyman-alpha-forest/",
+    "slug": "robust-recovery-of-shared-calibration-parameters-in-the-lyman-alpha-forest",
+    "date": "2026-12-15",
+    "updated_date": "2026-12-15",
+    "scholar_date": "2026/12/15",
+    "context": "Time and cosmology",
+    "description": "Studies recovery of shared calibration corrections from Lyman-alpha forest readings, including specified families of uncertain native powers.",
+    "keywords": "Time and cosmology",
+    "subjects": [
+      "Time and cosmology"
+    ],
+    "research_groups": [],
+    "reading_edition_label": "Published on Zenodo",
+    "preferred_edition": {
+      "doi": "10.5281/zenodo.25223073",
+      "publisher_publication_date": "2026-12-15",
+      "publication_status": "published_on_zenodo",
+      "publisher_url": "https://zenodo.org/records/25223073"
+    },
+    "publication_records": [
+      {
+        "title": "Robust recovery of shared calibration parameters in the Lyman-alpha forest",
+        "concept_doi": "10.5281/zenodo.25223072",
+        "exact_release_doi": "10.5281/zenodo.25223073",
+        "publisher_url": "https://zenodo.org/records/25223073",
+        "publisher_publication_date": "2026-12-15",
+        "metadata_url": "https://api.datacite.org/dois/10.5281/zenodo.25223073",
+        "edition_role": "publisher_record_link"
+      }
+    ],
+    "latest_zenodo_release": {
+      "title": "Robust recovery of shared calibration parameters in the Lyman-alpha forest",
+      "concept_doi": "10.5281/zenodo.25223072",
+      "exact_release_doi": "10.5281/zenodo.25223073",
+      "publisher_url": "https://zenodo.org/records/25223073",
+      "publisher_publication_date": "2026-12-15",
+      "metadata_url": "https://api.datacite.org/dois/10.5281/zenodo.25223073",
+      "edition_role": "publisher_record_link"
+    }
+  },
+  {
+    "work_id": "csi:work:sharp-recovery-bounds-for-coherent-mixtures-on-the-schwarzschild-exterior",
+    "title": "Sharp recovery bounds for coherent mixtures on the Schwarzschild exterior",
+    "doi": "10.5281/zenodo.25222658",
+    "doi_url": "https://doi.org/10.5281/zenodo.25222658",
+    "zenodo_record": "https://zenodo.org/records/25222660",
+    "url": "https://constraintsystemsinstitute.org/papers/sharp-recovery-bounds-for-coherent-mixtures-on-the-schwarzschild-exterior/",
+    "slug": "sharp-recovery-bounds-for-coherent-mixtures-on-the-schwarzschild-exterior",
+    "date": "2026-12-15",
+    "updated_date": "2026-12-15",
+    "scholar_date": "2026/12/15",
+    "context": "Gravity and quantum dynamics",
+    "description": "Derives sharp late-time recovery bounds for coherent mixtures on the Schwarzschild exterior and analyzes how finite detector coupling and noise affect the readings.",
+    "keywords": "Gravity and quantum dynamics",
+    "subjects": [
+      "Gravity and quantum dynamics"
+    ],
+    "research_groups": [],
+    "reading_edition_label": "Published on Zenodo",
+    "preferred_edition": {
+      "doi": "10.5281/zenodo.25222660",
+      "publisher_publication_date": "2026-12-15",
+      "publication_status": "published_on_zenodo",
+      "publisher_url": "https://zenodo.org/records/25222660"
+    },
+    "publication_records": [
+      {
+        "title": "Sharp recovery bounds for coherent mixtures on the Schwarzschild exterior",
+        "concept_doi": "10.5281/zenodo.25222658",
+        "exact_release_doi": "10.5281/zenodo.25222660",
+        "publisher_url": "https://zenodo.org/records/25222660",
+        "publisher_publication_date": "2026-12-15",
+        "metadata_url": "https://api.datacite.org/dois/10.5281/zenodo.25222660",
+        "edition_role": "publisher_record_link"
+      }
+    ],
+    "latest_zenodo_release": {
+      "title": "Sharp recovery bounds for coherent mixtures on the Schwarzschild exterior",
+      "concept_doi": "10.5281/zenodo.25222658",
+      "exact_release_doi": "10.5281/zenodo.25222660",
+      "publisher_url": "https://zenodo.org/records/25222660",
+      "publisher_publication_date": "2026-12-15",
+      "metadata_url": "https://api.datacite.org/dois/10.5281/zenodo.25222660",
+      "edition_role": "publisher_record_link"
+    }
+  },
+  {
+    "work_id": "csi:work:reading-a-qubit-clock-with-an-unknown-preparation-phase",
+    "title": "Reading a qubit clock with an unknown preparation phase",
+    "doi": "10.5281/zenodo.25222373",
+    "doi_url": "https://doi.org/10.5281/zenodo.25222373",
+    "zenodo_record": "https://zenodo.org/records/25222374",
+    "url": "https://constraintsystemsinstitute.org/papers/reading-a-qubit-clock-with-an-unknown-preparation-phase/",
+    "slug": "reading-a-qubit-clock-with-an-unknown-preparation-phase",
+    "date": "2026-12-15",
+    "updated_date": "2026-12-15",
+    "scholar_date": "2026/12/15",
+    "context": "Quantum foundations",
+    "description": "Analyzes what qubit-clock readings can recover with an unknown preparation phase, including the limits of specified detector designs.",
+    "keywords": "Quantum foundations",
+    "subjects": [
+      "Quantum foundations"
+    ],
+    "research_groups": [],
+    "reading_edition_label": "Published on Zenodo",
+    "preferred_edition": {
+      "doi": "10.5281/zenodo.25222374",
+      "publisher_publication_date": "2026-12-15",
+      "publication_status": "published_on_zenodo",
+      "publisher_url": "https://zenodo.org/records/25222374"
+    },
+    "publication_records": [
+      {
+        "title": "Reading a qubit clock with an unknown preparation phase",
+        "concept_doi": "10.5281/zenodo.25222373",
+        "exact_release_doi": "10.5281/zenodo.25222374",
+        "publisher_url": "https://zenodo.org/records/25222374",
+        "publisher_publication_date": "2026-12-15",
+        "metadata_url": "https://api.datacite.org/dois/10.5281/zenodo.25222374",
+        "edition_role": "publisher_record_link"
+      }
+    ],
+    "latest_zenodo_release": {
+      "title": "Reading a qubit clock with an unknown preparation phase",
+      "concept_doi": "10.5281/zenodo.25222373",
+      "exact_release_doi": "10.5281/zenodo.25222374",
+      "publisher_url": "https://zenodo.org/records/25222374",
+      "publisher_publication_date": "2026-12-15",
+      "metadata_url": "https://api.datacite.org/dois/10.5281/zenodo.25222374",
+      "edition_role": "publisher_record_link"
+    }
+  },
+  {
+    "work_id": "csi:work:recovering-quadratic-reciprocity-graphs-and-the-cost-of-compatible-reports",
+    "title": "Recovering quadratic reciprocity graphs and the cost of compatible reports",
+    "doi": "10.5281/zenodo.25221956",
+    "doi_url": "https://doi.org/10.5281/zenodo.25221956",
+    "zenodo_record": "https://zenodo.org/records/25221957",
+    "url": "https://constraintsystemsinstitute.org/papers/recovering-quadratic-reciprocity-graphs-and-the-cost-of-compatible-reports/",
+    "slug": "recovering-quadratic-reciprocity-graphs-and-the-cost-of-compatible-reports",
+    "date": "2026-12-15",
+    "updated_date": "2026-12-15",
+    "scholar_date": "2026/12/15",
+    "context": "Mathematics",
+    "description": "Derives arithmetic and information-theoretic recovery costs for quadratic reciprocity graphs from compatible local reports.",
+    "keywords": "Mathematics",
+    "subjects": [
+      "Mathematics"
+    ],
+    "research_groups": [],
+    "reading_edition_label": "Published on Zenodo",
+    "preferred_edition": {
+      "doi": "10.5281/zenodo.25221957",
+      "publisher_publication_date": "2026-12-15",
+      "publication_status": "published_on_zenodo",
+      "publisher_url": "https://zenodo.org/records/25221957"
+    },
+    "publication_records": [
+      {
+        "title": "Recovering quadratic reciprocity graphs and the cost of compatible reports",
+        "concept_doi": "10.5281/zenodo.25221956",
+        "exact_release_doi": "10.5281/zenodo.25221957",
+        "publisher_url": "https://zenodo.org/records/25221957",
+        "publisher_publication_date": "2026-12-15",
+        "metadata_url": "https://api.datacite.org/dois/10.5281/zenodo.25221957",
+        "edition_role": "publisher_record_link"
+      }
+    ],
+    "latest_zenodo_release": {
+      "title": "Recovering quadratic reciprocity graphs and the cost of compatible reports",
+      "concept_doi": "10.5281/zenodo.25221956",
+      "exact_release_doi": "10.5281/zenodo.25221957",
+      "publisher_url": "https://zenodo.org/records/25221957",
+      "publisher_publication_date": "2026-12-15",
+      "metadata_url": "https://api.datacite.org/dois/10.5281/zenodo.25221957",
+      "edition_role": "publisher_record_link"
+    }
+  },
+  {
+    "work_id": "csi:work:arithmetic-reconstruction-from-partial-readings",
+    "title": "Arithmetic Reconstruction from Partial Readings",
+    "doi": "10.5281/zenodo.25146342",
+    "doi_url": "https://doi.org/10.5281/zenodo.25146342",
+    "zenodo_record": "https://zenodo.org/records/25146343",
+    "url": "https://constraintsystemsinstitute.org/papers/arithmetic-reconstruction-from-partial-readings/",
+    "slug": "arithmetic-reconstruction-from-partial-readings",
+    "date": "2026-12-13",
+    "updated_date": "2026-12-13",
+    "scholar_date": "2026/12/13",
+    "context": "Mathematics",
+    "description": "Gives exact recovery costs and obstructions for several arithmetic problems in which only specified partial readings are available.",
+    "keywords": "Mathematics",
+    "subjects": [
+      "Mathematics"
+    ],
+    "research_groups": [],
+    "reading_edition_label": "Published on Zenodo",
+    "preferred_edition": {
+      "doi": "10.5281/zenodo.25146343",
+      "publisher_publication_date": "2026-12-13",
+      "publication_status": "published_on_zenodo",
+      "publisher_url": "https://zenodo.org/records/25146343"
+    },
+    "publication_records": [
+      {
+        "title": "Arithmetic Reconstruction from Partial Readings",
+        "concept_doi": "10.5281/zenodo.25146342",
+        "exact_release_doi": "10.5281/zenodo.25146343",
+        "publisher_url": "https://zenodo.org/records/25146343",
+        "publisher_publication_date": "2026-12-13",
+        "metadata_url": "https://api.datacite.org/dois/10.5281/zenodo.25146343",
+        "edition_role": "publisher_record_link"
+      }
+    ],
+    "latest_zenodo_release": {
+      "title": "Arithmetic Reconstruction from Partial Readings",
+      "concept_doi": "10.5281/zenodo.25146342",
+      "exact_release_doi": "10.5281/zenodo.25146343",
+      "publisher_url": "https://zenodo.org/records/25146343",
+      "publisher_publication_date": "2026-12-13",
+      "metadata_url": "https://api.datacite.org/dois/10.5281/zenodo.25146343",
+      "edition_role": "publisher_record_link"
+    }
   }
 ]
