@@ -4,8 +4,15 @@
 
 ## Recent public Zenodo releases
 
-164 public paper releases across 107 works, 2026-08-12 through 2026-12-16 (publication dates), inclusive. The date window only limits this list; older papers remain in the full catalogue. [Machine-readable release list](https://constraintsystemsinstitute.org/data/public-zenodo-window.json). These are publisher records, not new summary or proof reviews.
+171 public paper releases across 112 works, 2026-08-12 through 2026-12-16 (publication dates), inclusive. The date window only limits this list; older papers remain in the full catalogue. [Machine-readable release list](https://constraintsystemsinstitute.org/data/public-zenodo-window.json). These are publisher records, not new summary or proof reviews.
 
+- [Genuine sequential contextuality at every depth](https://constraintsystemsinstitute.org/papers/genuine-sequential-contextuality-at-every-depth/) (2026-12-16): [10.5281/zenodo.25286185](https://zenodo.org/records/25286185) · publisher record.
+- [How many procedures certify robust contextuality?](https://constraintsystemsinstitute.org/papers/how-many-procedures-certify-robust-contextuality/) (2026-12-16): [10.5281/zenodo.25285682](https://zenodo.org/records/25285682) · publisher record.
+- [Deciding finite action identities in contextuality tests](https://constraintsystemsinstitute.org/papers/deciding-finite-action-identities-in-contextuality-tests/) (2026-12-16): [10.5281/zenodo.25273757](https://zenodo.org/records/25273757) · publisher record.
+- [Deciding finite action identities in contextuality tests](https://constraintsystemsinstitute.org/papers/deciding-finite-action-identities-in-contextuality-tests/) (2026-12-16): [10.5281/zenodo.25273210](https://zenodo.org/records/25273210) · publisher record.
+- [Which circuit identities can an experiment certify?](https://constraintsystemsinstitute.org/papers/which-circuit-identities-can-an-experiment-certify/) (2026-12-16): [10.5281/zenodo.25271042](https://zenodo.org/records/25271042) · publisher record.
+- [Finite-data entanglement certification with unknown measurement identities](https://constraintsystemsinstitute.org/papers/finite-data-entanglement-certification-with-unknown-measurement-identities/) (2026-12-16): [10.5281/zenodo.25266138](https://zenodo.org/records/25266138) · publisher record.
+- [Activation of contextuality by the quantum SWITCH under restrictions](https://constraintsystemsinstitute.org/papers/activation-of-contextuality-by-the-quantum-switch-under-restrictions/) (2026-12-16): [10.5281/zenodo.25262847](https://zenodo.org/records/25262847) · publisher record.
 - [Finite-data entanglement certification with unknown measurement identities](https://constraintsystemsinstitute.org/papers/finite-data-entanglement-certification-with-unknown-measurement-identities/) (2026-12-16): [10.5281/zenodo.25260693](https://zenodo.org/records/25260693) · publisher record.
 - [Classical memory, coherence and query order in the quantum SWITCH](https://constraintsystemsinstitute.org/papers/classical-memory-coherence-and-query-order-in-the-quantum-switch/) (2026-12-16): [10.5281/zenodo.25260321](https://zenodo.org/records/25260321) · publisher record.
 - [Superlinear lower envelopes of cubic polynomials](https://constraintsystemsinstitute.org/papers/superlinear-lower-envelopes-of-cubic-polynomials/) (2026-12-15): [10.5281/zenodo.25240628](https://zenodo.org/records/25240628) · publisher record.
@@ -201,7 +208,7 @@ The six curated foundational summaries below retain their exact source editions.
 
 ## Coverage and source hierarchy
 
-The current canonical catalogue has 256 work records, derived from [papers.json](https://constraintsystemsinstitute.org/papers.json). This guide covers only the 6 verified foundational reading editions in [the public source registry](https://constraintsystemsinstitute.org/manuscripts/registry.json). It does not ingest or summarize all catalogue manuscripts. Existing source holds and author exclusions remain outside this expansion.
+The current canonical catalogue has 261 work records, derived from [papers.json](https://constraintsystemsinstitute.org/papers.json). This guide covers only the 6 verified foundational reading editions in [the public source registry](https://constraintsystemsinstitute.org/manuscripts/registry.json). It does not ingest or summarize all catalogue manuscripts. Existing source holds and author exclusions remain outside this expansion.
 
 For theorem statements, equations, hypotheses, proofs and bibliography, read the exact versioned PDF. Use an exact release DOI plus its SHA256 identity when identifying text. An all-versions work DOI is for discovery. A preferred reading edition is not automatically the frozen edition imported by a consumer. Cover dates and publisher release dates are separately recorded below.
 
@@ -548,6 +555,10 @@ These are unresolved exact-edition identities, not claims that no companion work
 Keep complete-profile equivalence, greatest safe interior, constant candidate readout, single occupant and minimal-realization uniqueness separate. Each has different fixed data and hypotheses. A complete profile can leave multiple occupants; a constant consequence need not identify a single quotient input. Evidence: [structure: Theorems 5.5-5.6 / Theorems 6.3-6.6, PDF pp. 16-21; exact DOI 10.5281/zenodo.22874934](https://constraintsystemsinstitute.org/manuscripts/structure/sha256-065979305b2fc1593abb343e72a86d0ed9c967c089d1a9cbf91be650de25eff2/manuscript.pdf#page=16); [exhaustion: Theorem 8.1 / Corollary 8.2 / Proposition 8.4, PDF pp. 26-27; exact DOI 10.5281/zenodo.22875070](https://constraintsystemsinstitute.org/manuscripts/exhaustion/sha256-d06d39b381edddaafe899f20769b0ba551802b23d7b83121530ecab346feece0/manuscript.pdf#page=26); [ats: Theorem 3.3, PDF pp. 7-8; exact DOI 10.5281/zenodo.22875011](https://constraintsystemsinstitute.org/manuscripts/ats/sha256-1624eacd530dcdaaedec184414c8a7eab8d5096805aee9ffa5452b6f51638c7b/manuscript.pdf#page=7).
 
 Minimal realization uniqueness does not imply uniqueness among every adequate realization. A semantic exhaustion result is not by itself a finite implementation or timeout certificate. Original obligation coverage, compositional closure and candidate identification are separate. Evidence: [exhaustion: Theorem 4.3 / Theorem 4.8, PDF pp. 13-16; exact DOI 10.5281/zenodo.22875070](https://constraintsystemsinstitute.org/manuscripts/exhaustion/sha256-d06d39b381edddaafe899f20769b0ba551802b23d7b83121530ecab346feece0/manuscript.pdf#page=13); [exhaustion: Theorem 5.9, PDF pp. 21-22; exact DOI 10.5281/zenodo.22875070](https://constraintsystemsinstitute.org/manuscripts/exhaustion/sha256-d06d39b381edddaafe899f20769b0ba551802b23d7b83121530ecab346feece0/manuscript.pdf#page=21); [kernel: Theorem 7.1 / Section 7.1, PDF pp. 41-43; exact DOI 10.5281/zenodo.22968658](https://constraintsystemsinstitute.org/manuscripts/kernel/sha256-4e1bafc4844d90ca7ba5268d1b6b5ee21bf92f082a2a61b4eea039faed0c037e/manuscript.pdf#page=41). None of these source-relative claims establishes global uniqueness over other research programs.
+
+## OpenContexts Problems
+
+[OpenContexts Problems](https://constraintsystemsinstitute.org/research-extensions/opencontexts/): Independent contributions, exact paper releases and matching Lean proof scopes.
 
 ## Access and fidelity
 

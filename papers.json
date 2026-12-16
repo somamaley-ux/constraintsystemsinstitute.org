@@ -181,7 +181,7 @@
     "title": "Finite-data entanglement certification with unknown measurement identities",
     "doi": "10.5281/zenodo.25079481",
     "doi_url": "https://doi.org/10.5281/zenodo.25079481",
-    "zenodo_record": "https://zenodo.org/records/25260693",
+    "zenodo_record": "https://zenodo.org/records/25266138",
     "url": "https://constraintsystemsinstitute.org/papers/finite-data-entanglement-certification-with-unknown-measurement-identities/",
     "slug": "finite-data-entanglement-certification-with-unknown-measurement-identities",
     "date": "2026-12-11",
@@ -196,13 +196,22 @@
     ],
     "research_groups": [],
     "preferred_edition": {
-      "doi": "10.5281/zenodo.25260693",
+      "doi": "10.5281/zenodo.25266138",
       "publisher_publication_date": "2026-12-16",
       "publication_status": "published_on_zenodo",
-      "publisher_url": "https://zenodo.org/records/25260693"
+      "publisher_url": "https://zenodo.org/records/25266138"
     },
     "reading_edition_label": "Current published edition",
     "publication_records": [
+      {
+        "title": "Finite-data entanglement certification with unknown measurement identities",
+        "concept_doi": "10.5281/zenodo.25079481",
+        "exact_release_doi": "10.5281/zenodo.25266138",
+        "publisher_url": "https://zenodo.org/records/25266138",
+        "publisher_publication_date": "2026-12-16",
+        "metadata_url": "https://api.datacite.org/dois/10.5281/zenodo.25266138",
+        "edition_role": "publisher_record_link"
+      },
       {
         "title": "Finite-data entanglement certification with unknown measurement identities",
         "concept_doi": "10.5281/zenodo.25260692",
@@ -226,6 +235,12 @@
     ],
     "earlier_editions": [
       {
+        "doi": "10.5281/zenodo.25260693",
+        "publisher_publication_date": "2026-12-16",
+        "publication_status": "published_on_zenodo",
+        "publisher_url": "https://zenodo.org/records/25260693"
+      },
+      {
         "pdf_url": "https://zenodo.org/records/25079482/files/Finite-data%20entanglement%20certification.pdf?download=1",
         "doi": "10.5281/zenodo.25079482",
         "publisher_publication_date": "2026-12-11",
@@ -237,11 +252,11 @@
     ],
     "latest_zenodo_release": {
       "title": "Finite-data entanglement certification with unknown measurement identities",
-      "concept_doi": "10.5281/zenodo.25260692",
-      "exact_release_doi": "10.5281/zenodo.25260693",
-      "publisher_url": "https://zenodo.org/records/25260693",
+      "concept_doi": "10.5281/zenodo.25079481",
+      "exact_release_doi": "10.5281/zenodo.25266138",
+      "publisher_url": "https://zenodo.org/records/25266138",
       "publisher_publication_date": "2026-12-16",
-      "metadata_url": "https://api.datacite.org/dois/10.5281/zenodo.25260693",
+      "metadata_url": "https://api.datacite.org/dois/10.5281/zenodo.25266138",
       "edition_role": "publisher_record_link"
     }
   },
@@ -10117,6 +10132,310 @@
       "publisher_publication_date": "2026-12-13",
       "metadata_url": "https://api.datacite.org/dois/10.5281/zenodo.25146343",
       "edition_role": "publisher_record_link"
+    }
+  },
+  {
+    "work_id": "csi:work:deciding-finite-action-identities-in-contextuality-tests",
+    "title": "Deciding finite action identities in contextuality tests",
+    "doi": "10.5281/zenodo.25273209",
+    "doi_url": "https://doi.org/10.5281/zenodo.25273209",
+    "zenodo_record": "https://zenodo.org/records/25273757",
+    "url": "https://constraintsystemsinstitute.org/papers/deciding-finite-action-identities-in-contextuality-tests/",
+    "slug": "deciding-finite-action-identities-in-contextuality-tests",
+    "date": "2026-12-16",
+    "updated_date": "2026-12-16",
+    "scholar_date": "2026/12/16",
+    "context": "Quantum foundations",
+    "description": "For finite lists of rational preparation actions, deciding whether an exact noncontextual model exists is undecidable, although the minimum mismatch can be approximated. The two-action case is not settled.",
+    "keywords": "Quantum foundations, Measurement and entanglement, OpenContexts",
+    "subjects": [
+      "Quantum foundations",
+      "Measurement and entanglement"
+    ],
+    "research_groups": [
+      "OpenContexts"
+    ],
+    "reading_edition_label": "Published on Zenodo",
+    "preferred_edition": {
+      "doi": "10.5281/zenodo.25273757",
+      "publisher_publication_date": "2026-12-16",
+      "publication_status": "published_on_zenodo",
+      "publisher_url": "https://zenodo.org/records/25273757"
+    },
+    "publication_records": [
+      {
+        "title": "Deciding finite action identities in contextuality tests",
+        "concept_doi": "10.5281/zenodo.25273209",
+        "exact_release_doi": "10.5281/zenodo.25273757",
+        "publisher_url": "https://zenodo.org/records/25273757",
+        "publisher_publication_date": "2026-12-16",
+        "metadata_url": "https://api.datacite.org/dois/10.5281/zenodo.25273757",
+        "edition_role": "publisher_record_link"
+      },
+      {
+        "title": "Deciding finite action identities in contextuality tests",
+        "concept_doi": "10.5281/zenodo.25273209",
+        "exact_release_doi": "10.5281/zenodo.25273210",
+        "publisher_url": "https://zenodo.org/records/25273210",
+        "publisher_publication_date": "2026-12-16",
+        "metadata_url": "https://api.datacite.org/dois/10.5281/zenodo.25273210",
+        "edition_role": "publisher_record_link"
+      }
+    ],
+    "latest_zenodo_release": {
+      "title": "Deciding finite action identities in contextuality tests",
+      "concept_doi": "10.5281/zenodo.25273209",
+      "exact_release_doi": "10.5281/zenodo.25273757",
+      "publisher_url": "https://zenodo.org/records/25273757",
+      "publisher_publication_date": "2026-12-16",
+      "metadata_url": "https://api.datacite.org/dois/10.5281/zenodo.25273757",
+      "edition_role": "publisher_record_link"
+    },
+    "opencontexts_problem": {
+      "number": 22,
+      "url": "https://www.open-contexts.com/contribution/22v1",
+      "collection_url": "https://constraintsystemsinstitute.org/research-extensions/opencontexts/"
+    },
+    "lean_companion": {
+      "url": "https://github.com/somamaley-ux/opencontexts-problem-22-lean/tree/6c631e1ec9491204513ef8b9fcf4262ede97bfee",
+      "scope_url": "https://github.com/somamaley-ux/opencontexts-problem-22-lean/blob/6c631e1ec9491204513ef8b9fcf4262ede97bfee/SCOPE.md",
+      "coverage": "Lean checks the equivalence with the measurable model and the core reduction; it uses the undecidability of the Post correspondence problem as an external input."
+    }
+  },
+  {
+    "work_id": "csi:work:which-circuit-identities-can-an-experiment-certify",
+    "title": "Which circuit identities can an experiment certify?",
+    "doi": "10.5281/zenodo.25271041",
+    "doi_url": "https://doi.org/10.5281/zenodo.25271041",
+    "zenodo_record": "https://zenodo.org/records/25271042",
+    "url": "https://constraintsystemsinstitute.org/papers/which-circuit-identities-can-an-experiment-certify/",
+    "slug": "which-circuit-identities-can-an-experiment-certify",
+    "date": "2026-12-16",
+    "updated_date": "2026-12-16",
+    "scholar_date": "2026/12/16",
+    "context": "Quantum foundations",
+    "description": "For finite circuit menus, a rank criterion characterizes when observed mixture identities are operational identities. The full-tomography decision problem is PSPACE-complete in the specified rational circuit model.",
+    "keywords": "Quantum foundations, Measurement and entanglement, OpenContexts",
+    "subjects": [
+      "Quantum foundations",
+      "Measurement and entanglement"
+    ],
+    "research_groups": [
+      "OpenContexts"
+    ],
+    "reading_edition_label": "Published on Zenodo",
+    "preferred_edition": {
+      "doi": "10.5281/zenodo.25271042",
+      "publisher_publication_date": "2026-12-16",
+      "publication_status": "published_on_zenodo",
+      "publisher_url": "https://zenodo.org/records/25271042"
+    },
+    "publication_records": [
+      {
+        "title": "Which circuit identities can an experiment certify?",
+        "concept_doi": "10.5281/zenodo.25271041",
+        "exact_release_doi": "10.5281/zenodo.25271042",
+        "publisher_url": "https://zenodo.org/records/25271042",
+        "publisher_publication_date": "2026-12-16",
+        "metadata_url": "https://api.datacite.org/dois/10.5281/zenodo.25271042",
+        "edition_role": "publisher_record_link"
+      }
+    ],
+    "latest_zenodo_release": {
+      "title": "Which circuit identities can an experiment certify?",
+      "concept_doi": "10.5281/zenodo.25271041",
+      "exact_release_doi": "10.5281/zenodo.25271042",
+      "publisher_url": "https://zenodo.org/records/25271042",
+      "publisher_publication_date": "2026-12-16",
+      "metadata_url": "https://api.datacite.org/dois/10.5281/zenodo.25271042",
+      "edition_role": "publisher_record_link"
+    },
+    "opencontexts_problem": {
+      "number": 26,
+      "url": "https://www.open-contexts.com/contribution/26v1",
+      "collection_url": "https://constraintsystemsinstitute.org/research-extensions/opencontexts/"
+    },
+    "lean_companion": {
+      "url": "https://github.com/somamaley-ux/opencontexts-problem-26-lean/tree/6fe83b3e884be36684ea95811b93620278f13f39",
+      "scope_url": "https://github.com/somamaley-ux/opencontexts-problem-26-lean/blob/6fe83b3e884be36684ea95811b93620278f13f39/SCOPE.md",
+      "coverage": "Lean checks the rank criterion and supporting constructions, not the full machine-level complexity proof."
+    }
+  },
+  {
+    "work_id": "csi:work:genuine-sequential-contextuality-at-every-depth",
+    "title": "Genuine sequential contextuality at every depth",
+    "doi": "10.5281/zenodo.25286184",
+    "doi_url": "https://doi.org/10.5281/zenodo.25286184",
+    "zenodo_record": "https://zenodo.org/records/25286185",
+    "url": "https://constraintsystemsinstitute.org/papers/genuine-sequential-contextuality-at-every-depth/",
+    "slug": "genuine-sequential-contextuality-at-every-depth",
+    "date": "2026-12-16",
+    "updated_date": "2026-12-16",
+    "scholar_date": "2026/12/16",
+    "context": "Quantum foundations",
+    "description": "In the stated stage-wise event model, genuine sequential contextuality occurs at every depth from two onward, with componentwise minimum (4, 4, 4).",
+    "keywords": "Quantum foundations, Measurement and entanglement, OpenContexts",
+    "subjects": [
+      "Quantum foundations",
+      "Measurement and entanglement"
+    ],
+    "research_groups": [
+      "OpenContexts"
+    ],
+    "reading_edition_label": "Published on Zenodo",
+    "preferred_edition": {
+      "doi": "10.5281/zenodo.25286185",
+      "publisher_publication_date": "2026-12-16",
+      "publication_status": "published_on_zenodo",
+      "publisher_url": "https://zenodo.org/records/25286185"
+    },
+    "publication_records": [
+      {
+        "title": "Genuine sequential contextuality at every depth",
+        "concept_doi": "10.5281/zenodo.25286184",
+        "exact_release_doi": "10.5281/zenodo.25286185",
+        "publisher_url": "https://zenodo.org/records/25286185",
+        "publisher_publication_date": "2026-12-16",
+        "metadata_url": "https://api.datacite.org/dois/10.5281/zenodo.25286185",
+        "edition_role": "publisher_record_link"
+      }
+    ],
+    "latest_zenodo_release": {
+      "title": "Genuine sequential contextuality at every depth",
+      "concept_doi": "10.5281/zenodo.25286184",
+      "exact_release_doi": "10.5281/zenodo.25286185",
+      "publisher_url": "https://zenodo.org/records/25286185",
+      "publisher_publication_date": "2026-12-16",
+      "metadata_url": "https://api.datacite.org/dois/10.5281/zenodo.25286185",
+      "edition_role": "publisher_record_link"
+    },
+    "opencontexts_problem": {
+      "number": 32,
+      "url": "https://www.open-contexts.com/contribution/32v1",
+      "collection_url": "https://constraintsystemsinstitute.org/research-extensions/opencontexts/"
+    },
+    "lean_companion": {
+      "url": "https://github.com/somamaley-ux/opencontexts-problem-32-lean/tree/03828bd1eb0bb0a35304453724a96016bb43f2dc",
+      "scope_url": "https://github.com/somamaley-ux/opencontexts-problem-32-lean/blob/03828bd1eb0bb0a35304453724a96016bb43f2dc/SCOPE.md",
+      "coverage": "Lean checks the all-depth obstruction, the small-menu lower bounds and the quantum constructions. The full geometric facet and perturbation arguments remain in the paper."
+    }
+  },
+  {
+    "work_id": "csi:work:activation-of-contextuality-by-the-quantum-switch-under-restrictions",
+    "title": "Activation of contextuality by the quantum SWITCH under restrictions",
+    "doi": "10.5281/zenodo.25262846",
+    "doi_url": "https://doi.org/10.5281/zenodo.25262846",
+    "zenodo_record": "https://zenodo.org/records/25262847",
+    "url": "https://constraintsystemsinstitute.org/papers/activation-of-contextuality-by-the-quantum-switch-under-restrictions/",
+    "slug": "activation-of-contextuality-by-the-quantum-switch-under-restrictions",
+    "date": "2026-12-16",
+    "updated_date": "2026-12-16",
+    "scholar_date": "2026/12/16",
+    "context": "Quantum foundations",
+    "description": "A finite quantum SWITCH experiment activates contextuality under two explicit rules for operational equivalence. A stronger singleton rule gives a different answer in the studied setting.",
+    "keywords": "Quantum foundations, Measurement and entanglement, OpenContexts",
+    "subjects": [
+      "Quantum foundations",
+      "Measurement and entanglement"
+    ],
+    "research_groups": [
+      "OpenContexts"
+    ],
+    "reading_edition_label": "Published on Zenodo",
+    "preferred_edition": {
+      "doi": "10.5281/zenodo.25262847",
+      "publisher_publication_date": "2026-12-16",
+      "publication_status": "published_on_zenodo",
+      "publisher_url": "https://zenodo.org/records/25262847"
+    },
+    "publication_records": [
+      {
+        "title": "Activation of contextuality by the quantum SWITCH under restrictions",
+        "concept_doi": "10.5281/zenodo.25262846",
+        "exact_release_doi": "10.5281/zenodo.25262847",
+        "publisher_url": "https://zenodo.org/records/25262847",
+        "publisher_publication_date": "2026-12-16",
+        "metadata_url": "https://api.datacite.org/dois/10.5281/zenodo.25262847",
+        "edition_role": "publisher_record_link"
+      }
+    ],
+    "latest_zenodo_release": {
+      "title": "Activation of contextuality by the quantum SWITCH under restrictions",
+      "concept_doi": "10.5281/zenodo.25262846",
+      "exact_release_doi": "10.5281/zenodo.25262847",
+      "publisher_url": "https://zenodo.org/records/25262847",
+      "publisher_publication_date": "2026-12-16",
+      "metadata_url": "https://api.datacite.org/dois/10.5281/zenodo.25262847",
+      "edition_role": "publisher_record_link"
+    },
+    "opencontexts_problem": {
+      "number": 42,
+      "url": "https://www.open-contexts.com/contribution/42v1",
+      "collection_url": "https://constraintsystemsinstitute.org/research-extensions/opencontexts/"
+    },
+    "lean_companion": {
+      "url": "https://github.com/somamaley-ux/quantum-switch-problem-42-lean/tree/87765fef2f7808f7dd941d2adf96fac27319dcde",
+      "scope_url": "https://github.com/somamaley-ux/quantum-switch-problem-42-lean/releases/tag/v1.0.0",
+      "coverage": "Lean checks the finite construction under the stated rules and the composable completely positive bridge; consult the repository for the convention and scope."
+    }
+  },
+  {
+    "work_id": "csi:work:how-many-procedures-certify-robust-contextuality",
+    "title": "How many procedures certify robust contextuality?",
+    "doi": "10.5281/zenodo.25285681",
+    "doi_url": "https://doi.org/10.5281/zenodo.25285681",
+    "zenodo_record": "https://zenodo.org/records/25285682",
+    "url": "https://constraintsystemsinstitute.org/papers/how-many-procedures-certify-robust-contextuality/",
+    "slug": "how-many-procedures-certify-robust-contextuality",
+    "date": "2026-12-16",
+    "updated_date": "2026-12-16",
+    "scholar_date": "2026/12/16",
+    "context": "Quantum foundations",
+    "description": "Even at fixed distance 1/8, binary quantum examples can require exponentially many procedures on both sides for a contextual fragment. This strengthens the known shrinking-margin refutation.",
+    "keywords": "Quantum foundations, Measurement and entanglement, OpenContexts",
+    "subjects": [
+      "Quantum foundations",
+      "Measurement and entanglement"
+    ],
+    "research_groups": [
+      "OpenContexts"
+    ],
+    "reading_edition_label": "Published on Zenodo",
+    "preferred_edition": {
+      "doi": "10.5281/zenodo.25285682",
+      "publisher_publication_date": "2026-12-16",
+      "publication_status": "published_on_zenodo",
+      "publisher_url": "https://zenodo.org/records/25285682"
+    },
+    "publication_records": [
+      {
+        "title": "How many procedures certify robust contextuality?",
+        "concept_doi": "10.5281/zenodo.25285681",
+        "exact_release_doi": "10.5281/zenodo.25285682",
+        "publisher_url": "https://zenodo.org/records/25285682",
+        "publisher_publication_date": "2026-12-16",
+        "metadata_url": "https://api.datacite.org/dois/10.5281/zenodo.25285682",
+        "edition_role": "publisher_record_link"
+      }
+    ],
+    "latest_zenodo_release": {
+      "title": "How many procedures certify robust contextuality?",
+      "concept_doi": "10.5281/zenodo.25285681",
+      "exact_release_doi": "10.5281/zenodo.25285682",
+      "publisher_url": "https://zenodo.org/records/25285682",
+      "publisher_publication_date": "2026-12-16",
+      "metadata_url": "https://api.datacite.org/dois/10.5281/zenodo.25285682",
+      "edition_role": "publisher_record_link"
+    },
+    "opencontexts_problem": {
+      "number": 43,
+      "url": "https://www.open-contexts.com/contribution/43v1",
+      "collection_url": "https://constraintsystemsinstitute.org/research-extensions/opencontexts/"
+    },
+    "lean_companion": {
+      "url": "https://github.com/somamaley-ux/opencontexts-problem-43-lean/tree/3b2f90a89cb41af5f28aa52975dcc00a8c57ac11",
+      "scope_url": "https://github.com/somamaley-ux/opencontexts-problem-43-lean/blob/3b2f90a89cb41af5f28aa52975dcc00a8c57ac11/SCOPE.md",
+      "coverage": "Lean checks the fixed-margin construction and selected quantitative bounds; the general geometric loss-rate proof remains in the paper."
     }
   }
 ]
