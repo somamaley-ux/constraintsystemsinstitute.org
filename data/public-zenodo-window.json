@@ -2,9 +2,35 @@
   "schema_version": 1,
   "publisher": "Zenodo",
   "publication_date_from": "2026-08-12",
-  "publication_date_through": "2026-12-15",
+  "publication_date_through": "2026-12-16",
   "record_scope": "Public Zenodo paper releases in the publication-date window. Software and other related releases are separate. New records verified through public exact-version DOI metadata link to the publisher; no local PDF is implied.",
   "releases": [
+    {
+      "title": "Finite-data entanglement certification with unknown measurement identities",
+      "work_title": "Finite-data entanglement certification with unknown measurement identities",
+      "work_url": "https://constraintsystemsinstitute.org/papers/finite-data-entanglement-certification-with-unknown-measurement-identities/",
+      "work_doi": "10.5281/zenodo.25260692",
+      "exact_release_doi": "10.5281/zenodo.25260693",
+      "publisher_url": "https://zenodo.org/records/25260693",
+      "publisher_publication_date": "2026-12-16",
+      "pdf_url": null,
+      "pages": null,
+      "sha256": null,
+      "metadata_source": "Zenodo public record and DataCite exact-version DOI"
+    },
+    {
+      "title": "Classical memory, coherence and query order in the quantum SWITCH",
+      "work_title": "Classical memory, coherence and query order in the quantum SWITCH",
+      "work_url": "https://constraintsystemsinstitute.org/papers/classical-memory-coherence-and-query-order-in-the-quantum-switch/",
+      "work_doi": "10.5281/zenodo.25260320",
+      "exact_release_doi": "10.5281/zenodo.25260321",
+      "publisher_url": "https://zenodo.org/records/25260321",
+      "publisher_publication_date": "2026-12-16",
+      "pdf_url": null,
+      "pages": null,
+      "sha256": null,
+      "metadata_source": "Zenodo public record and DataCite exact-version DOI"
+    },
     {
       "title": "Superlinear lower envelopes of cubic polynomials",
       "work_title": "Superlinear lower envelopes of cubic polynomials",

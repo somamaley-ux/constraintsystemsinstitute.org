@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd">
-  <responseDate>2026-12-13T10:29:28Z</responseDate>
+  <responseDate>2026-12-16T00:25:07Z</responseDate>
   <request verb="ListRecords" metadataPrefix="oai_dc">https://constraintsystemsinstitute.org/oai.xml</request>
   <ListRecords>
       <record>
@@ -1805,20 +1805,8 @@
         </metadata>
       </record>
       <record>
-        <header><identifier>oai:constraintsystemsinstitute.org:finite-data-entanglement-certification-with-unknown-measurement-identities</identifier><datestamp>2026-12-12</datestamp></header>
-        <metadata>
-          <oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:dc="http://purl.org/dc/elements/1.1/">
-            <dc:title>Finite-data entanglement certification with unknown measurement identities</dc:title>
-            <dc:creator>Amos Jay Maley</dc:creator>
-            <dc:subject>Measurement and entanglement, Quantum foundations</dc:subject>
-            <dc:description>Exact identifiability does not guarantee a uniform sample budget when measurement identities must be learned from the same data. This paper gives finite-sample tests under separation and conditioning assumptions and examples showing the cost of a closing rank gap.</dc:description>
-            <dc:date>2026-12-11</dc:date>
-            <dc:type>Text</dc:type>
-            <dc:identifier>https://constraintsystemsinstitute.org/papers/finite-data-entanglement-certification-with-unknown-measurement-identities/</dc:identifier>
-            <dc:identifier>https://doi.org/10.5281/zenodo.25079482</dc:identifier>
-            <dc:language>en</dc:language>
-          </oai_dc:dc>
-        </metadata>
+        <header><identifier>oai:constraintsystemsinstitute.org:finite-data-entanglement-certification-with-unknown-measurement-identities</identifier><datestamp>2026-12-16</datestamp></header>
+        <metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:dc="http://purl.org/dc/elements/1.1/"><dc:title>Finite-data entanglement certification with unknown measurement identities</dc:title><dc:creator>Amos Jay Maley</dc:creator><dc:subject>Measurement and entanglement, Quantum foundations</dc:subject><dc:description>The original exact-detection promise does not give a uniform finite copy budget. The revised paper proves sharp adaptive copy costs for a covered class of projective qubit measurements and gives sequential and noisy-measurement certification protocols.</dc:description><dc:date>2026-12-16</dc:date><dc:type>Text</dc:type><dc:identifier>https://constraintsystemsinstitute.org/papers/finite-data-entanglement-certification-with-unknown-measurement-identities/</dc:identifier><dc:identifier>https://doi.org/10.5281/zenodo.25260693</dc:identifier><dc:relation>https://doi.org/10.5281/zenodo.25079482</dc:relation><dc:language>en</dc:language></oai_dc:dc></metadata>
       </record>
       <record>
         <header><identifier>oai:constraintsystemsinstitute.org:radial-threshold-of-five-dimensional-topological-stars</identifier><datestamp>2026-12-12</datestamp></header>
@@ -2059,6 +2047,10 @@
       <record>
         <header><identifier>oai:constraintsystemsinstitute.org:arithmetic-reconstruction-from-partial-readings</identifier><datestamp>2026-12-13</datestamp></header>
         <metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:dc="http://purl.org/dc/elements/1.1/"><dc:title>Arithmetic Reconstruction from Partial Readings</dc:title><dc:creator>Amos Jay Maley</dc:creator><dc:subject>Mathematics</dc:subject><dc:description>Gives exact recovery costs and obstructions for several arithmetic problems in which only specified partial readings are available.</dc:description><dc:date>2026-12-13</dc:date><dc:type>Text</dc:type><dc:identifier>https://constraintsystemsinstitute.org/papers/arithmetic-reconstruction-from-partial-readings/</dc:identifier><dc:identifier>https://doi.org/10.5281/zenodo.25146343</dc:identifier><dc:language>en</dc:language></oai_dc:dc></metadata>
+      </record>
+      <record>
+        <header><identifier>oai:constraintsystemsinstitute.org:classical-memory-coherence-and-query-order-in-the-quantum-switch</identifier><datestamp>2026-12-16</datestamp></header>
+        <metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:dc="http://purl.org/dc/elements/1.1/"><dc:title>Classical memory, coherence and query order in the quantum SWITCH</dc:title><dc:creator>Amos Jay Maley</dc:creator><dc:subject>Quantum foundations, Measurement and entanglement</dc:subject><dc:description>For the specified ten-gate quantum SWITCH, exact prediction of a terminal control bit requires 24 stochastic states. With a phase gate added, memory grows with depth and coherence time. A separate 32-word test shows a gap for successive definite-order rounds, but a fixed interleaving wins perfectly.</dc:description><dc:date>2026-12-16</dc:date><dc:type>Text</dc:type><dc:identifier>https://constraintsystemsinstitute.org/papers/classical-memory-coherence-and-query-order-in-the-quantum-switch/</dc:identifier><dc:identifier>https://doi.org/10.5281/zenodo.25260321</dc:identifier><dc:language>en</dc:language></oai_dc:dc></metadata>
       </record>
   </ListRecords>
 </OAI-PMH>

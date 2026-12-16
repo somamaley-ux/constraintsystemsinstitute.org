@@ -138,7 +138,11 @@ ${aidList}
           row.publisher_publication_date > recent.publication_date_through ||
           !/^10\.5281\/zenodo\.\d+$/.test(row.exact_release_doi) ||
           seen.has(row.exact_release_doi) ||
-          !/^[0-9a-f]{64}$/.test(row.sha256)) throw new Error('Invalid public Zenodo release inventory');
+          !(row.pdf_url == null && row.pages == null && row.sha256 == null ||
+            typeof row.pdf_url === 'string' && /^https:\/\//.test(row.pdf_url) &&
+            Number.isInteger(row.pages) && row.pages > 0 && /^[0-9a-f]{64}$/.test(row.sha256))) {
+        throw new Error('Invalid public Zenodo release inventory');
+      }
       seen.add(row.exact_release_doi);
       if (!byWork.has(row.work_url)) byWork.set(row.work_url, row);
     }
@@ -146,7 +150,7 @@ ${aidList}
     const window = `${recent.publication_date_from} through ${recent.publication_date_through} (publication dates), inclusive`;
     const context = `${releases.length} public paper releases across ${byWork.size} works, ${window}. The date window only limits this list; older papers remain in the full catalogue. ${link('Machine-readable release list', origin + '/' + recentPath)}.`;
     const safeLabel = title => title.replace(/[\[\]\n]/g, ' ');
-    const lines = (items, exact) => [...items].map(r => `- ${link(safeLabel(exact ? r.title : r.work_title), r.work_url)} (${r.publisher_publication_date}): ${link(r.exact_release_doi, r.publisher_url)}${exact ? ` · ${link('PDF', r.pdf_url)} · ${r.pages} pages` : ''}.`).join('\n');
+    const lines = (items, exact) => [...items].map(r => `- ${link(safeLabel(exact ? r.title : r.work_title), r.work_url)} (${r.publisher_publication_date}): ${link(r.exact_release_doi, r.publisher_url)}${exact ? (r.pdf_url ? ` · ${link('PDF', r.pdf_url)} · ${r.pages} pages` : ' · publisher record') : ''}.`).join('\n');
     const related = (recent.related_releases || []).map(r => `- ${link(safeLabel(r.title), r.work_url)} (${r.kind}; ${r.publisher_publication_date}): ${link(r.exact_release_doi, r.publisher_url)}.`).join('\n');
     const relatedNote = related ? `\n\n### Related public releases in their existing collections\n\n${related}` : '';
     recentBrief = `${label}\n\n${context} The latest in-window release for each work is listed below. See the expanded guide or the machine-readable list for all exact editions.\n\n${lines(byWork.values(), false)}${relatedNote}`;

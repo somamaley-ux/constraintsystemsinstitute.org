@@ -2,7 +2,7 @@
 
 > Source access for Amos Jay Maley's research manuscripts: exact PDF editions, a bounded foundational reading guide, and catalogue metadata.
 
-The catalogue currently contains 255 canonical work records; records are not PDF editions. Individual versioned PDFs are authoritative manuscript text. Markdown summaries and guides are attributed reading aids, not full manuscript conversions or independent proof verification.
+The catalogue currently contains 256 canonical work records; records are not PDF editions. Individual versioned PDFs are authoritative manuscript text. Markdown summaries and guides are attributed reading aids, not full manuscript conversions or independent proof verification.
 
 The foundational direction argued in the manuscripts is non-degenerate determinate construction -> necessary Kernel -> Admissibility, Standing, Reference and Irreversibility ([kernel: Proposition 2.4; Theorem 3.1 / Theorem 3.6, PDF pp. 14-27; exact DOI 10.5281/zenodo.22968658](https://constraintsystemsinstitute.org/manuscripts/kernel/sha256-4e1bafc4844d90ca7ba5268d1b6b5ee21bf92f082a2a61b4eea039faed0c037e/manuscript.pdf#page=14)). These roles concern qualification, role warrant, identity/original incidence and retained constraint history. Do not turn this into a blanket global uniqueness claim over other research.
 
@@ -34,8 +34,10 @@ Logical dependency, local reconstruction, projection and certificate assembly ha
 
 ## Recent public Zenodo releases
 
-162 public paper releases across 106 works, 2026-08-12 through 2026-12-15 (publication dates), inclusive. The date window only limits this list; older papers remain in the full catalogue. [Machine-readable release list](https://constraintsystemsinstitute.org/data/public-zenodo-window.json). The latest in-window release for each work is listed below. See the expanded guide or the machine-readable list for all exact editions.
+164 public paper releases across 107 works, 2026-08-12 through 2026-12-16 (publication dates), inclusive. The date window only limits this list; older papers remain in the full catalogue. [Machine-readable release list](https://constraintsystemsinstitute.org/data/public-zenodo-window.json). The latest in-window release for each work is listed below. See the expanded guide or the machine-readable list for all exact editions.
 
+- [Finite-data entanglement certification with unknown measurement identities](https://constraintsystemsinstitute.org/papers/finite-data-entanglement-certification-with-unknown-measurement-identities/) (2026-12-16): [10.5281/zenodo.25260693](https://zenodo.org/records/25260693).
+- [Classical memory, coherence and query order in the quantum SWITCH](https://constraintsystemsinstitute.org/papers/classical-memory-coherence-and-query-order-in-the-quantum-switch/) (2026-12-16): [10.5281/zenodo.25260321](https://zenodo.org/records/25260321).
 - [Superlinear lower envelopes of cubic polynomials](https://constraintsystemsinstitute.org/papers/superlinear-lower-envelopes-of-cubic-polynomials/) (2026-12-15): [10.5281/zenodo.25240628](https://zenodo.org/records/25240628).
 - [Exact memory for bit and joint decoding from seven marked fibres](https://constraintsystemsinstitute.org/papers/exact-memory-for-bit-and-joint-decoding-from-seven-marked-fibres/) (2026-12-15): [10.5281/zenodo.25223795](https://zenodo.org/records/25223795).
 - [Optimal radial tests on weak galactic annuli and the recovery of pressure](https://constraintsystemsinstitute.org/papers/optimal-radial-tests-on-weak-galactic-annuli-and-the-recovery-of-pressure/) (2026-12-15): [10.5281/zenodo.25223494](https://zenodo.org/records/25223494).
@@ -69,7 +71,6 @@ Logical dependency, local reconstruction, projection and certificate assembly ha
 - [Absolute polarization calibration in a relative network](https://constraintsystemsinstitute.org/papers/absolute-polarization-calibration-in-a-relative-network/) (2026-12-11): [10.5281/zenodo.25079994](https://zenodo.org/records/25079994).
 - [One-use noncontextuality and a two-use obstruction for the quantum SWITCH](https://constraintsystemsinstitute.org/papers/one-use-noncontextuality-and-two-use-obstruction-for-quantum-switch/) (2026-12-11): [10.5281/zenodo.25079797](https://zenodo.org/records/25079797).
 - [Sharp common-source bounds for coincidence-conditioned quadrature witnesses](https://constraintsystemsinstitute.org/papers/sharp-common-source-bounds-for-coincidence-conditioned-quadrature-witnesses/) (2026-12-11): [10.5281/zenodo.25079651](https://zenodo.org/records/25079651).
-- [Finite-data entanglement certification with unknown measurement identities](https://constraintsystemsinstitute.org/papers/finite-data-entanglement-certification-with-unknown-measurement-identities/) (2026-12-11): [10.5281/zenodo.25079482](https://zenodo.org/records/25079482).
 - [The radial threshold of five-dimensional topological stars](https://constraintsystemsinstitute.org/papers/radial-threshold-of-five-dimensional-topological-stars/) (2026-12-11): [10.5281/zenodo.25079216](https://zenodo.org/records/25079216).
 - [Identifying branches of five-dimensional topological stars](https://constraintsystemsinstitute.org/papers/identifying-branches-of-five-dimensional-topological-stars/) (2026-12-11): [10.5281/zenodo.25078922](https://zenodo.org/records/25078922).
 - [Signed Returns and Finite Prediction in Retained-Family GNS](https://constraintsystemsinstitute.org/papers/signed-returns-and-finite-prediction-in-retained-family-gns/) (2026-12-10): [10.5281/zenodo.25045466](https://zenodo.org/records/25045466).

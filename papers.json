@@ -44,6 +44,53 @@
     ]
   },
   {
+    "work_id": "csi:work:classical-memory-coherence-and-query-order-in-the-quantum-switch",
+    "title": "Classical memory, coherence and query order in the quantum SWITCH",
+    "doi": "10.5281/zenodo.25260320",
+    "doi_url": "https://doi.org/10.5281/zenodo.25260320",
+    "zenodo_record": "https://zenodo.org/records/25260321",
+    "url": "https://constraintsystemsinstitute.org/papers/classical-memory-coherence-and-query-order-in-the-quantum-switch/",
+    "slug": "classical-memory-coherence-and-query-order-in-the-quantum-switch",
+    "date": "2026-12-16",
+    "updated_date": "2026-12-16",
+    "scholar_date": "2026/12/16",
+    "context": "Quantum foundations",
+    "description": "For the specified ten-gate quantum SWITCH, exact prediction of a terminal control bit requires 24 stochastic states. With a phase gate added, memory grows with depth and coherence time. A separate 32-word test shows a gap for successive definite-order rounds, but a fixed interleaving wins perfectly.",
+    "keywords": "Quantum foundations, Measurement and entanglement",
+    "subjects": [
+      "Quantum foundations",
+      "Measurement and entanglement"
+    ],
+    "research_groups": [],
+    "reading_edition_label": "Published on Zenodo",
+    "preferred_edition": {
+      "doi": "10.5281/zenodo.25260321",
+      "publisher_publication_date": "2026-12-16",
+      "publication_status": "published_on_zenodo",
+      "publisher_url": "https://zenodo.org/records/25260321"
+    },
+    "publication_records": [
+      {
+        "title": "Classical memory, coherence and query order in the quantum SWITCH",
+        "concept_doi": "10.5281/zenodo.25260320",
+        "exact_release_doi": "10.5281/zenodo.25260321",
+        "publisher_url": "https://zenodo.org/records/25260321",
+        "publisher_publication_date": "2026-12-16",
+        "metadata_url": "https://api.datacite.org/dois/10.5281/zenodo.25260321",
+        "edition_role": "publisher_record_link"
+      }
+    ],
+    "latest_zenodo_release": {
+      "title": "Classical memory, coherence and query order in the quantum SWITCH",
+      "concept_doi": "10.5281/zenodo.25260320",
+      "exact_release_doi": "10.5281/zenodo.25260321",
+      "publisher_url": "https://zenodo.org/records/25260321",
+      "publisher_publication_date": "2026-12-16",
+      "metadata_url": "https://api.datacite.org/dois/10.5281/zenodo.25260321",
+      "edition_role": "publisher_record_link"
+    }
+  },
+  {
     "work_id": "csi:work:one-use-noncontextuality-and-two-use-obstruction-for-quantum-switch",
     "title": "One-use noncontextuality and a two-use obstruction for the quantum SWITCH",
     "doi": "10.5281/zenodo.25079796",
@@ -134,14 +181,14 @@
     "title": "Finite-data entanglement certification with unknown measurement identities",
     "doi": "10.5281/zenodo.25079481",
     "doi_url": "https://doi.org/10.5281/zenodo.25079481",
-    "zenodo_record": "https://zenodo.org/records/25079482",
+    "zenodo_record": "https://zenodo.org/records/25260693",
     "url": "https://constraintsystemsinstitute.org/papers/finite-data-entanglement-certification-with-unknown-measurement-identities/",
     "slug": "finite-data-entanglement-certification-with-unknown-measurement-identities",
     "date": "2026-12-11",
-    "updated_date": "2026-12-11",
-    "scholar_date": "2026/12/11",
+    "updated_date": "2026-12-16",
+    "scholar_date": "2026/12/16",
     "context": "Measurement and entanglement",
-    "description": "Exact identifiability does not guarantee a uniform sample budget when measurement identities must be learned from the same data. This paper gives finite-sample tests under separation and conditioning assumptions and examples showing the cost of a closing rank gap.",
+    "description": "The original exact-detection promise does not give a uniform finite copy budget. The revised paper proves sharp adaptive copy costs for a covered class of projective qubit measurements and gives sequential and noisy-measurement certification protocols.",
     "keywords": "Measurement and entanglement, Quantum foundations",
     "subjects": [
       "Measurement and entanglement",
@@ -149,16 +196,22 @@
     ],
     "research_groups": [],
     "preferred_edition": {
-      "pdf_url": "https://zenodo.org/records/25079482/files/Finite-data%20entanglement%20certification.pdf?download=1",
-      "doi": "10.5281/zenodo.25079482",
-      "publisher_publication_date": "2026-12-11",
+      "doi": "10.5281/zenodo.25260693",
+      "publisher_publication_date": "2026-12-16",
       "publication_status": "published_on_zenodo",
-      "publisher_url": "https://zenodo.org/records/25079482",
-      "sha256": "ea4ce93f82422b03b33e0f0e3af930a8da0b43b69a769a446f31c6cb3516c068",
-      "pages": 18
+      "publisher_url": "https://zenodo.org/records/25260693"
     },
     "reading_edition_label": "Current published edition",
     "publication_records": [
+      {
+        "title": "Finite-data entanglement certification with unknown measurement identities",
+        "concept_doi": "10.5281/zenodo.25260692",
+        "exact_release_doi": "10.5281/zenodo.25260693",
+        "publisher_url": "https://zenodo.org/records/25260693",
+        "publisher_publication_date": "2026-12-16",
+        "metadata_url": "https://api.datacite.org/dois/10.5281/zenodo.25260693",
+        "edition_role": "publisher_record_link"
+      },
       {
         "title": "Finite-data entanglement certification with unknown measurement identities",
         "concept_doi": "10.5281/zenodo.25079481",
@@ -170,7 +223,27 @@
         "sha256": "ea4ce93f82422b03b33e0f0e3af930a8da0b43b69a769a446f31c6cb3516c068",
         "edition_role": "publisher_copy"
       }
-    ]
+    ],
+    "earlier_editions": [
+      {
+        "pdf_url": "https://zenodo.org/records/25079482/files/Finite-data%20entanglement%20certification.pdf?download=1",
+        "doi": "10.5281/zenodo.25079482",
+        "publisher_publication_date": "2026-12-11",
+        "publication_status": "published_on_zenodo",
+        "publisher_url": "https://zenodo.org/records/25079482",
+        "sha256": "ea4ce93f82422b03b33e0f0e3af930a8da0b43b69a769a446f31c6cb3516c068",
+        "pages": 18
+      }
+    ],
+    "latest_zenodo_release": {
+      "title": "Finite-data entanglement certification with unknown measurement identities",
+      "concept_doi": "10.5281/zenodo.25260692",
+      "exact_release_doi": "10.5281/zenodo.25260693",
+      "publisher_url": "https://zenodo.org/records/25260693",
+      "publisher_publication_date": "2026-12-16",
+      "metadata_url": "https://api.datacite.org/dois/10.5281/zenodo.25260693",
+      "edition_role": "publisher_record_link"
+    }
   },
   {
     "work_id": "csi:work:radial-threshold-of-five-dimensional-topological-stars",

@@ -4,8 +4,10 @@
 
 ## Recent public Zenodo releases
 
-162 public paper releases across 106 works, 2026-08-12 through 2026-12-15 (publication dates), inclusive. The date window only limits this list; older papers remain in the full catalogue. [Machine-readable release list](https://constraintsystemsinstitute.org/data/public-zenodo-window.json). These are publisher records, not new summary or proof reviews.
+164 public paper releases across 107 works, 2026-08-12 through 2026-12-16 (publication dates), inclusive. The date window only limits this list; older papers remain in the full catalogue. [Machine-readable release list](https://constraintsystemsinstitute.org/data/public-zenodo-window.json). These are publisher records, not new summary or proof reviews.
 
+- [Finite-data entanglement certification with unknown measurement identities](https://constraintsystemsinstitute.org/papers/finite-data-entanglement-certification-with-unknown-measurement-identities/) (2026-12-16): [10.5281/zenodo.25260693](https://zenodo.org/records/25260693) · publisher record.
+- [Classical memory, coherence and query order in the quantum SWITCH](https://constraintsystemsinstitute.org/papers/classical-memory-coherence-and-query-order-in-the-quantum-switch/) (2026-12-16): [10.5281/zenodo.25260321](https://zenodo.org/records/25260321) · publisher record.
 - [Superlinear lower envelopes of cubic polynomials](https://constraintsystemsinstitute.org/papers/superlinear-lower-envelopes-of-cubic-polynomials/) (2026-12-15): [10.5281/zenodo.25240628](https://zenodo.org/records/25240628).
 - [Exact memory for bit and joint decoding from seven marked fibres](https://constraintsystemsinstitute.org/papers/exact-memory-for-bit-and-joint-decoding-from-seven-marked-fibres/) (2026-12-15): [10.5281/zenodo.25223795](https://zenodo.org/records/25223795).
 - [Optimal radial tests on weak galactic annuli and the recovery of pressure](https://constraintsystemsinstitute.org/papers/optimal-radial-tests-on-weak-galactic-annuli-and-the-recovery-of-pressure/) (2026-12-15): [10.5281/zenodo.25223494](https://zenodo.org/records/25223494).
@@ -199,7 +201,7 @@ The six curated foundational summaries below retain their exact source editions.
 
 ## Coverage and source hierarchy
 
-The current canonical catalogue has 247 work records, derived from [papers.json](https://constraintsystemsinstitute.org/papers.json). This guide covers only the 6 verified foundational reading editions in [the public source registry](https://constraintsystemsinstitute.org/manuscripts/registry.json). It does not ingest or summarize all catalogue manuscripts. Existing source holds and author exclusions remain outside this expansion.
+The current canonical catalogue has 256 work records, derived from [papers.json](https://constraintsystemsinstitute.org/papers.json). This guide covers only the 6 verified foundational reading editions in [the public source registry](https://constraintsystemsinstitute.org/manuscripts/registry.json). It does not ingest or summarize all catalogue manuscripts. Existing source holds and author exclusions remain outside this expansion.
 
 For theorem statements, equations, hypotheses, proofs and bibliography, read the exact versioned PDF. Use an exact release DOI plus its SHA256 identity when identifying text. An all-versions work DOI is for discovery. A preferred reading edition is not automatically the frozen edition imported by a consumer. Cover dates and publisher release dates are separately recorded below.
 
