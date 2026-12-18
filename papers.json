@@ -10437,5 +10437,48 @@
       "scope_url": "https://github.com/somamaley-ux/opencontexts-problem-43-lean/blob/3b2f90a89cb41af5f28aa52975dcc00a8c57ac11/SCOPE.md",
       "coverage": "Lean checks the fixed-margin construction and selected quantitative bounds; the general geometric loss-rate proof remains in the paper."
     }
+  },
+  {
+    "work_id": "csi:work:arithmetic-tensor-geometry-in-dynamical-and-curved-settings",
+    "title": "Arithmetic Tensor Geometry in Dynamical and Curved Settings",
+    "doi": "10.5281/zenodo.25370883",
+    "doi_url": "https://doi.org/10.5281/zenodo.25370883",
+    "zenodo_record": "https://zenodo.org/records/25370884",
+    "url": "https://constraintsystemsinstitute.org/papers/arithmetic-tensor-geometry-in-dynamical-and-curved-settings/",
+    "slug": "arithmetic-tensor-geometry-in-dynamical-and-curved-settings",
+    "date": "2026-12-18",
+    "updated_date": "2026-12-18",
+    "scholar_date": "2026/12/18",
+    "context": "AASC Extensions of Frontier Research",
+    "description": "Extends arithmetic tensor geometry to communication with deadlines and storage costs, and proves a sharp wire-cost bound in a hyperbolic configuration.",
+    "keywords": "arithmetic tensor geometry, communication deadlines, storage costs, hyperbolic geometry, tensor networks, slice rank",
+    "subjects": [
+      "AASC Extensions of Frontier Research",
+      "Mathematics"
+    ],
+    "research_groups": [
+      "openai-tensor-geometry"
+    ],
+    "preferred_edition": {
+      "pdf_url": "https://zenodo.org/records/25370884/files/Arithmetic-Tensor-Geometry-in-Dynamical-and-Curved-Settings-Revised.pdf",
+      "doi": "10.5281/zenodo.25370884",
+      "publisher_publication_date": "2026-12-18",
+      "publication_status": "published_on_zenodo",
+      "publisher_url": "https://zenodo.org/records/25370884"
+    },
+    "publication_records": [
+      {
+        "title": "Arithmetic Tensor Geometry in Dynamical and Curved Settings",
+        "exact_release_doi": "10.5281/zenodo.25370884",
+        "publisher_url": "https://zenodo.org/records/25370884",
+        "publisher_publication_date": "2026-12-18",
+        "edition_role": "publisher_copy",
+        "sha256": "d393377de9b407b57e8bffe1b04d535a46920ba674dd1e64d0de64c316932e64"
+      }
+    ],
+    "frontier_extension": {
+      "lab": "OpenAI",
+      "upstream_url": "https://github.com/openai/math/tree/main/preprints/Arithmetic-tensor-geometry-December-11-2026"
+    }
   }
 ]

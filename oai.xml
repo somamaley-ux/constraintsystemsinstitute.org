@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd">
-  <responseDate>2026-12-16T00:25:07Z</responseDate>
+  <responseDate>2026-12-18T07:34:41Z</responseDate>
   <request verb="ListRecords" metadataPrefix="oai_dc">https://constraintsystemsinstitute.org/oai.xml</request>
   <ListRecords>
       <record>
@@ -2071,6 +2071,22 @@
       <record>
         <header><identifier>oai:constraintsystemsinstitute.org:how-many-procedures-certify-robust-contextuality</identifier><datestamp>2026-12-16</datestamp></header>
         <metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:dc="http://purl.org/dc/elements/1.1/"><dc:title>How many procedures certify robust contextuality?</dc:title><dc:creator>Amos J. Maley</dc:creator><dc:subject>Quantum foundations, OpenContexts Problem 43</dc:subject><dc:description>Even at fixed distance 1/8, binary quantum examples can require exponentially many procedures on both sides for a contextual fragment. This strengthens the known shrinking-margin refutation.</dc:description><dc:date>2026-12-16</dc:date><dc:type>Text</dc:type><dc:identifier>https://constraintsystemsinstitute.org/papers/how-many-procedures-certify-robust-contextuality/</dc:identifier><dc:identifier>https://doi.org/10.5281/zenodo.25285682</dc:identifier><dc:relation>https://github.com/somamaley-ux/opencontexts-problem-43-lean/tree/3b2f90a89cb41af5f28aa52975dcc00a8c57ac11</dc:relation><dc:language>en</dc:language></oai_dc:dc></metadata>
+      </record>
+      <record>
+        <header><identifier>oai:constraintsystemsinstitute.org:arithmetic-tensor-geometry-in-dynamical-and-curved-settings</identifier><datestamp>2026-12-18</datestamp></header>
+        <metadata>
+          <oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:dc="http://purl.org/dc/elements/1.1/">
+            <dc:title>Arithmetic Tensor Geometry in Dynamical and Curved Settings</dc:title>
+            <dc:creator>Amos J. Maley</dc:creator>
+            <dc:subject>arithmetic tensor geometry, communication deadlines, storage costs, hyperbolic geometry, tensor networks, slice rank</dc:subject>
+            <dc:description>Extends arithmetic tensor geometry to communication with deadlines and storage costs, and proves a sharp wire-cost bound in a hyperbolic configuration.</dc:description>
+            <dc:date>2026-12-18</dc:date>
+            <dc:type>Text</dc:type>
+            <dc:language>en</dc:language>
+            <dc:identifier>https://doi.org/10.5281/zenodo.25370884</dc:identifier>
+            <dc:identifier>https://constraintsystemsinstitute.org/papers/arithmetic-tensor-geometry-in-dynamical-and-curved-settings/</dc:identifier>
+          </oai_dc:dc>
+        </metadata>
       </record>
   </ListRecords>
 </OAI-PMH>
