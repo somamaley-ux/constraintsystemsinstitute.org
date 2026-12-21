@@ -2185,24 +2185,20 @@
     "url": "https://constraintsystemsinstitute.org/papers/admissible-record-construction-in-physically-non-selective-quantum-regimes-measurement/",
     "slug": "admissible-record-construction-in-physically-non-selective-quantum-regimes-measurement",
     "date": "2026-10-08",
-    "scholar_date": "2026/10/08",
+    "scholar_date": "2026/12/18",
     "context": "Gravity / Quantum Unification",
     "report_number": "CSI-GQ",
-    "description": "Specializes the necessary Kernel to determinate measurement-record construction and an explicit finite quantum measurement domain. Fine records remain separated while the declared non-selective surfaces agree on a merged record.",
+    "description": "Studies determinate measurement records in a specified non-selective quantum domain. The December edition clarifies the scope of its comparison with the companion Bell results.",
     "keywords": "AASC, Constraint Systems Institute, theoretical physics, mathematical foundations, Gravity / Quantum Unification, gravity, quantum theory, Einstein dynamics, Schrodinger dynamics, quantum measurement; Everett interpretation; reference fixing; admissibility; standing equivalence; quotient structure; philosophy of quantum mechanics; foundations of physics; mathematical logic; diachronic identity, October 2026 reference update",
-    "zenodo_record": "https://zenodo.org/records/23226453",
+    "zenodo_record": "https://zenodo.org/records/25381920",
     "preferred_edition": {
-      "pdf_url": "https://constraintsystemsinstitute.org/manuscripts/zenodo-18514647/sha256-4bac86a66390c1dbe72a373850cc5815a9b9ef577f07aab5fcae7ff18f5a5725/manuscript.pdf",
-      "publisher_publication_date": "2026-10-08",
-      "sha256": "4bac86a66390c1dbe72a373850cc5815a9b9ef577f07aab5fcae7ff18f5a5725",
-      "pages": 125,
+      "doi": "10.5281/zenodo.25381920",
+      "pdf_url": "https://zenodo.org/api/records/25381920/files/Admissible%20Record%20Construction%20in%20Physically%20Non-Selective%20Quantum%20Regimes.pdf/content",
+      "publisher_publication_date": "2026-12-18",
       "publication_status": "published_on_zenodo",
-      "edition_role": "preferred_reading_edition",
-      "manuscript_date": "2026",
-      "revision_date": "October 2026",
-      "website_updated_date": "2026-10-08",
-      "reading_aid_url": "https://constraintsystemsinstitute.org/manuscripts/zenodo-18514647/sha256-4bac86a66390c1dbe72a373850cc5815a9b9ef577f07aab5fcae7ff18f5a5725/summary.md",
-      "doi": "10.5281/zenodo.23226453"
+      "publisher_url": "https://zenodo.org/records/25381920",
+      "sha256": "4bac86a66390c1dbe72a373850cc5815a9b9ef577f07aab5fcae7ff18f5a5725",
+      "pages": 125
     },
     "repository_layout": "current-paper-with-collapsed-history",
     "subjects": [
@@ -2216,6 +2212,19 @@
     ],
     "earlier_editions": [
       {
+        "pdf_url": "https://constraintsystemsinstitute.org/manuscripts/zenodo-18514647/sha256-4bac86a66390c1dbe72a373850cc5815a9b9ef577f07aab5fcae7ff18f5a5725/manuscript.pdf",
+        "publisher_publication_date": "2026-10-08",
+        "sha256": "4bac86a66390c1dbe72a373850cc5815a9b9ef577f07aab5fcae7ff18f5a5725",
+        "pages": 125,
+        "publication_status": "published_on_zenodo",
+        "edition_role": "historical_edition",
+        "manuscript_date": "2026",
+        "revision_date": "October 2026",
+        "website_updated_date": "2026-10-08",
+        "reading_aid_url": "https://constraintsystemsinstitute.org/manuscripts/zenodo-18514647/sha256-4bac86a66390c1dbe72a373850cc5815a9b9ef577f07aab5fcae7ff18f5a5725/summary.md",
+        "doi": "10.5281/zenodo.23226453"
+      },
+      {
         "pdf_url": "https://constraintsystemsinstitute.org/manuscripts/zenodo-18514647/sha256-578d3af3a1e1fc4fa64049d42dba4883aea25cf89f642fc46cfcb4acb07d4f16/manuscript.pdf",
         "doi": "10.5281/zenodo.21306603",
         "publisher_publication_date": "2026-07-11",
@@ -2224,8 +2233,19 @@
         "edition_role": "historical_edition"
       }
     ],
-    "updated_date": "2026-10-08",
+    "updated_date": "2026-12-18",
     "publication_records": [
+      {
+        "title": "Admissible Record Construction in Physically Non-Selective Quantum Regimes",
+        "concept_doi": "10.5281/zenodo.18514647",
+        "exact_release_doi": "10.5281/zenodo.25381920",
+        "publisher_url": "https://zenodo.org/records/25381920",
+        "publisher_publication_date": "2026-12-18",
+        "metadata_url": "https://zenodo.org/api/records/25381920",
+        "applies_to_edition_sha256": "4bac86a66390c1dbe72a373850cc5815a9b9ef577f07aab5fcae7ff18f5a5725",
+        "sha256": "4bac86a66390c1dbe72a373850cc5815a9b9ef577f07aab5fcae7ff18f5a5725",
+        "edition_role": "publisher_copy"
+      },
       {
         "title": "Admissible Record Construction in Physically Non-Selective Quantum Regimes",
         "concept_doi": "10.5281/zenodo.18514647",
@@ -2235,9 +2255,10 @@
         "metadata_url": "https://zenodo.org/api/records/23226453",
         "applies_to_edition_sha256": "4bac86a66390c1dbe72a373850cc5815a9b9ef577f07aab5fcae7ff18f5a5725",
         "sha256": "4bac86a66390c1dbe72a373850cc5815a9b9ef577f07aab5fcae7ff18f5a5725",
-        "edition_role": "publisher_copy"
+        "edition_role": "earlier_publisher_copy"
       }
-    ]
+    ],
+    "reading_edition_label": "Current published edition"
   },
   {
     "title": "Einstein Dynamics as the Unique Minimal First-Response Metric Projection of AASC Gravity",
@@ -2274,18 +2295,18 @@
     "url": "https://constraintsystemsinstitute.org/papers/quantum-entanglement-as-boundary-level-compatibility-10-5281-zenodo-19401432/",
     "slug": "quantum-entanglement-as-boundary-level-compatibility-10-5281-zenodo-19401432",
     "date": "2026-05-09",
-    "scholar_date": "2026/12/13",
+    "scholar_date": "2026/12/18",
     "context": "Gravity / Quantum Unification",
     "report_number": "CSI-GQ",
-    "description": "In an ideal model of the Delft experiment, photons interfere at a beam splitter. A particular pair of detections heralds the spin singlet. The paper derives the joint probabilities and explains why Alice’s choice cannot send a message through Bob’s complete, isolated record.",
+    "description": "Distinguishes joint Bell records from signaling or a metric causal mechanism. The December edition clarifies the scope of the physically realized preparation.",
     "keywords": "AASC, quantum entanglement, Bell nonlocality, quantum foundations, standing conservation, admissibility, Bell correlations, Bell-Nonlocal Quantum Entanglement as Boundary-Level Compatibility, Joint Standing and Metric Independence on a Certified Bell Interface, Delft, optical herald, spin singlet, CHSH, no-signaling, Lean 4, 10.5281/zenodo.25150762",
-    "zenodo_record": "https://zenodo.org/records/25149999",
+    "zenodo_record": "https://zenodo.org/records/25381266",
     "preferred_edition": {
-      "doi": "10.5281/zenodo.25149999",
-      "publisher_publication_date": "2026-12-13",
+      "doi": "10.5281/zenodo.25381266",
+      "pdf_url": "https://zenodo.org/api/records/25381266/files/What%20Explains%20%E2%80%9CSpooky%20Action%20at%20a%20Distance%E2%80%9D.pdf/content",
+      "publisher_publication_date": "2026-12-18",
       "publication_status": "published_on_zenodo",
-      "publisher_url": "https://zenodo.org/records/25149999",
-      "pdf_url": "https://constraintsystemsinstitute.org/manuscripts/zenodo-19401432/sha256-28505333ce7cd64295bb23ddc127bbd86dfc5df9b0a9d0e4210ecd507eb5a2a9/manuscript.pdf",
+      "publisher_url": "https://zenodo.org/records/25381266",
       "sha256": "28505333ce7cd64295bb23ddc127bbd86dfc5df9b0a9d0e4210ecd507eb5a2a9",
       "pages": 136
     },
@@ -2299,15 +2320,26 @@
       "Quantum Measurement and Entanglement"
     ],
     "subtitle": "Bell-Nonlocal Quantum Entanglement as Boundary-Level Compatibility",
-    "updated_date": "2026-12-13",
+    "updated_date": "2026-12-18",
     "publication_records": [
+      {
+        "title": "What Explains \"Spooky Action at a Distance\"",
+        "concept_doi": "10.5281/zenodo.19401432",
+        "exact_release_doi": "10.5281/zenodo.25381266",
+        "publisher_url": "https://zenodo.org/records/25381266",
+        "publisher_publication_date": "2026-12-18",
+        "metadata_url": "https://zenodo.org/api/records/25381266",
+        "applies_to_edition_sha256": "28505333ce7cd64295bb23ddc127bbd86dfc5df9b0a9d0e4210ecd507eb5a2a9",
+        "sha256": "28505333ce7cd64295bb23ddc127bbd86dfc5df9b0a9d0e4210ecd507eb5a2a9",
+        "edition_role": "publisher_copy"
+      },
       {
         "title": "What Explains “Spooky Action at a Distance”?",
         "concept_doi": "10.5281/zenodo.19401432",
         "exact_release_doi": "10.5281/zenodo.25149999",
         "publisher_url": "https://zenodo.org/records/25149999",
         "publisher_publication_date": "2026-12-13",
-        "edition_role": "publisher_copy",
+        "edition_role": "earlier_publisher_copy",
         "sha256": "28505333ce7cd64295bb23ddc127bbd86dfc5df9b0a9d0e4210ecd507eb5a2a9"
       },
       {
@@ -2348,7 +2380,20 @@
       "version": "v0.9.0",
       "url": "https://constraintsystemsinstitute.org/lean/#spooky-action-at-a-distance",
       "release_url": "https://github.com/somamaley-ux/spooky-action-at-a-distance-lean/releases/tag/v0.9.0"
-    }
+    },
+    "reading_edition_label": "Current published edition",
+    "earlier_editions": [
+      {
+        "doi": "10.5281/zenodo.25149999",
+        "publisher_publication_date": "2026-12-13",
+        "publication_status": "published_on_zenodo",
+        "publisher_url": "https://zenodo.org/records/25149999",
+        "pdf_url": "https://constraintsystemsinstitute.org/manuscripts/zenodo-19401432/sha256-28505333ce7cd64295bb23ddc127bbd86dfc5df9b0a9d0e4210ecd507eb5a2a9/manuscript.pdf",
+        "sha256": "28505333ce7cd64295bb23ddc127bbd86dfc5df9b0a9d0e4210ecd507eb5a2a9",
+        "pages": 136,
+        "edition_role": "historical_edition"
+      }
+    ]
   },
   {
     "title": "Schrödinger Dynamics as the Unique Minimal First-Response Hamiltonian Projection of AASC Quantum Standing",
@@ -10443,14 +10488,14 @@
     "title": "Arithmetic Tensor Geometry in Dynamical and Curved Settings",
     "doi": "10.5281/zenodo.25370883",
     "doi_url": "https://doi.org/10.5281/zenodo.25370883",
-    "zenodo_record": "https://zenodo.org/records/25370884",
+    "zenodo_record": "https://zenodo.org/records/25432833",
     "url": "https://constraintsystemsinstitute.org/papers/arithmetic-tensor-geometry-in-dynamical-and-curved-settings/",
     "slug": "arithmetic-tensor-geometry-in-dynamical-and-curved-settings",
     "date": "2026-12-18",
-    "updated_date": "2026-12-18",
-    "scholar_date": "2026/12/18",
+    "updated_date": "2026-12-19",
+    "scholar_date": "2026/12/19",
     "context": "AASC Extensions of Frontier Research",
-    "description": "Extends arithmetic tensor geometry to communication with deadlines and storage costs, and proves a sharp wire-cost bound in a hyperbolic configuration.",
+    "description": "Extends arithmetic tensor geometry to communication with deadlines and to wire costs in hyperbolic geometry. Separates the sharp results from the remaining unrestricted regimes.",
     "keywords": "arithmetic tensor geometry, communication deadlines, storage costs, hyperbolic geometry, tensor networks, slice rank",
     "subjects": [
       "AASC Extensions of Frontier Research",
@@ -10460,25 +10505,927 @@
       "openai-tensor-geometry"
     ],
     "preferred_edition": {
-      "pdf_url": "https://zenodo.org/records/25370884/files/Arithmetic-Tensor-Geometry-in-Dynamical-and-Curved-Settings-Revised.pdf",
-      "doi": "10.5281/zenodo.25370884",
-      "publisher_publication_date": "2026-12-18",
+      "doi": "10.5281/zenodo.25432833",
+      "pdf_url": "https://zenodo.org/api/records/25432833/files/Arithmetic-Tensor-Geometry-in-Dynamical-and-Curved-Settings.pdf/content",
+      "publisher_publication_date": "2026-12-19",
       "publication_status": "published_on_zenodo",
-      "publisher_url": "https://zenodo.org/records/25370884"
+      "publisher_url": "https://zenodo.org/records/25432833",
+      "sha256": "d2c48de8b09edaef93ad16f8597de9348059d0dee2ab6bac84e93de0840f5155",
+      "pages": 48
     },
     "publication_records": [
+      {
+        "title": "Arithmetic Tensor Geometry in Dynamical and Curved Settings",
+        "concept_doi": "10.5281/zenodo.25370883",
+        "exact_release_doi": "10.5281/zenodo.25432833",
+        "publisher_url": "https://zenodo.org/records/25432833",
+        "publisher_publication_date": "2026-12-19",
+        "metadata_url": "https://zenodo.org/api/records/25432833",
+        "applies_to_edition_sha256": "d2c48de8b09edaef93ad16f8597de9348059d0dee2ab6bac84e93de0840f5155",
+        "sha256": "d2c48de8b09edaef93ad16f8597de9348059d0dee2ab6bac84e93de0840f5155",
+        "edition_role": "publisher_copy"
+      },
       {
         "title": "Arithmetic Tensor Geometry in Dynamical and Curved Settings",
         "exact_release_doi": "10.5281/zenodo.25370884",
         "publisher_url": "https://zenodo.org/records/25370884",
         "publisher_publication_date": "2026-12-18",
-        "edition_role": "publisher_copy",
+        "edition_role": "earlier_publisher_copy",
         "sha256": "d393377de9b407b57e8bffe1b04d535a46920ba674dd1e64d0de64c316932e64"
       }
     ],
     "frontier_extension": {
       "lab": "OpenAI",
       "upstream_url": "https://github.com/openai/math/tree/main/preprints/Arithmetic-tensor-geometry-December-11-2026"
-    }
+    },
+    "reading_edition_label": "Current published edition",
+    "earlier_editions": [
+      {
+        "pdf_url": "https://zenodo.org/records/25370884/files/Arithmetic-Tensor-Geometry-in-Dynamical-and-Curved-Settings-Revised.pdf",
+        "doi": "10.5281/zenodo.25370884",
+        "publisher_publication_date": "2026-12-18",
+        "publication_status": "published_on_zenodo",
+        "publisher_url": "https://zenodo.org/records/25370884",
+        "edition_role": "historical_edition"
+      }
+    ]
+  },
+  {
+    "work_id": "csi:work:a-flag-conditioned-phase-test-for-midcircuit-fault-attribution",
+    "title": "A Flag-Conditioned Phase Test for Midcircuit Fault Attribution",
+    "doi": "10.5281/zenodo.25365437",
+    "doi_url": "https://doi.org/10.5281/zenodo.25365437",
+    "url": "https://constraintsystemsinstitute.org/papers/a-flag-conditioned-phase-test-for-midcircuit-fault-attribution/",
+    "slug": "a-flag-conditioned-phase-test-for-midcircuit-fault-attribution",
+    "date": "2026-12-18",
+    "context": "Measurement and entanglement",
+    "subjects": [
+      "Measurement and entanglement"
+    ],
+    "research_groups": [],
+    "keywords": "Measurement and entanglement, Midcircuit measurement, quantum fault attribution, measurement backaction, coherent errors, flag-conditioned readout, quantum instruments, fault identifiability, transmon diagnostics, finite-sample hypothesis testing",
+    "repository_layout": "current-paper-with-collapsed-history",
+    "description": "Gives a targeted phase test for distinguishing specified midcircuit logging and disturbance faults without full tomography. A public companion code package is available.",
+    "zenodo_record": "https://zenodo.org/records/25365438",
+    "preferred_edition": {
+      "doi": "10.5281/zenodo.25365438",
+      "pdf_url": "https://zenodo.org/api/records/25365438/files/Phase-Fault-Attribution.pdf/content",
+      "publisher_publication_date": "2026-12-18",
+      "publication_status": "published_on_zenodo",
+      "publisher_url": "https://zenodo.org/records/25365438",
+      "sha256": "8b2d379dfa57e300506f1881e260b9f73960e23963fd91568679fa894d3cee18",
+      "pages": 4
+    },
+    "updated_date": "2026-12-18",
+    "scholar_date": "2026/12/18",
+    "reading_edition_label": "Current published edition",
+    "publication_records": [
+      {
+        "title": "A Flag-Conditioned Phase Test for Midcircuit Fault Attribution",
+        "concept_doi": "10.5281/zenodo.25365437",
+        "exact_release_doi": "10.5281/zenodo.25365438",
+        "publisher_url": "https://zenodo.org/records/25365438",
+        "publisher_publication_date": "2026-12-18",
+        "metadata_url": "https://zenodo.org/api/records/25365438",
+        "applies_to_edition_sha256": "8b2d379dfa57e300506f1881e260b9f73960e23963fd91568679fa894d3cee18",
+        "sha256": "8b2d379dfa57e300506f1881e260b9f73960e23963fd91568679fa894d3cee18",
+        "edition_role": "publisher_copy"
+      }
+    ]
+  },
+  {
+    "work_id": "csi:work:certified-bounds-and-near-minimizer-structure-for-wigner-shannon-entropy",
+    "title": "Certified Bounds and Near-Minimizer Structure for Wigner–Shannon Entropy",
+    "doi": "10.5281/zenodo.25404869",
+    "doi_url": "https://doi.org/10.5281/zenodo.25404869",
+    "url": "https://constraintsystemsinstitute.org/papers/certified-bounds-and-near-minimizer-structure-for-wigner-shannon-entropy/",
+    "slug": "certified-bounds-and-near-minimizer-structure-for-wigner-shannon-entropy",
+    "date": "2026-12-19",
+    "context": "Quantum foundations",
+    "subjects": [
+      "Quantum foundations",
+      "Measurement and entanglement"
+    ],
+    "research_groups": [],
+    "keywords": "Quantum foundations, Measurement and entanglement, Wigner–Shannon entropy, Wigner positivity, bosonic quantum states, phase-space methods, entropy bounds, spectral concentration, interval arithmetic, quantum information, OpenContexts Problem 2",
+    "repository_layout": "current-paper-with-collapsed-history",
+    "description": "Tightens certified bounds on the infimum of Wigner–Shannon entropy for one Wigner-positive mode and constrains states near the lower bound. The exact infimum remains open.",
+    "zenodo_record": "https://zenodo.org/records/25404870",
+    "preferred_edition": {
+      "doi": "10.5281/zenodo.25404870",
+      "pdf_url": "https://zenodo.org/api/records/25404870/files/Certified%20Bounds%20and%20Near-Minimizer%20Structure%20forWigner%E2%80%93Shannon%20Entropy.pdf/content",
+      "publisher_publication_date": "2026-12-19",
+      "publication_status": "published_on_zenodo",
+      "publisher_url": "https://zenodo.org/records/25404870",
+      "sha256": "f88615be210d8405db80ceb3f255f22923bd790f3d18b02e35ef007d0a138e73",
+      "pages": 29
+    },
+    "updated_date": "2026-12-19",
+    "scholar_date": "2026/12/19",
+    "reading_edition_label": "Current published edition",
+    "publication_records": [
+      {
+        "title": "Certified Bounds and Near-Minimizer Structure for Wigner–Shannon Entropy",
+        "concept_doi": "10.5281/zenodo.25404869",
+        "exact_release_doi": "10.5281/zenodo.25404870",
+        "publisher_url": "https://zenodo.org/records/25404870",
+        "publisher_publication_date": "2026-12-19",
+        "metadata_url": "https://zenodo.org/api/records/25404870",
+        "applies_to_edition_sha256": "f88615be210d8405db80ceb3f255f22923bd790f3d18b02e35ef007d0a138e73",
+        "sha256": "f88615be210d8405db80ceb3f255f22923bd790f3d18b02e35ef007d0a138e73",
+        "edition_role": "publisher_copy"
+      }
+    ]
+  },
+  {
+    "work_id": "csi:work:certifying-quantum-memory-from-finite-intervention-data",
+    "title": "Certifying Quantum Memory From Finite Intervention Data",
+    "doi": "10.5281/zenodo.25444485",
+    "doi_url": "https://doi.org/10.5281/zenodo.25444485",
+    "url": "https://constraintsystemsinstitute.org/papers/certifying-quantum-memory-from-finite-intervention-data/",
+    "slug": "certifying-quantum-memory-from-finite-intervention-data",
+    "date": "2026-12-20",
+    "context": "Measurement and entanglement",
+    "subjects": [
+      "Measurement and entanglement"
+    ],
+    "research_groups": [],
+    "keywords": "Measurement and entanglement, Quantum memory, memory dimension, quantum instruments, quantum interventions, process tensors, dimension witnesses, finite-sample certification, readout calibration",
+    "repository_layout": "current-paper-with-collapsed-history",
+    "description": "Uses calibrated interventions and exact certificates to lower-bound coherent memory dimension, even when a model can retain free classical flags.",
+    "zenodo_record": "https://zenodo.org/records/25444486",
+    "preferred_edition": {
+      "doi": "10.5281/zenodo.25444486",
+      "pdf_url": "https://zenodo.org/api/records/25444486/files/Certifying%20quantum%20memory%20from%20finite%20intervention%20data.pdf/content",
+      "publisher_publication_date": "2026-12-20",
+      "publication_status": "published_on_zenodo",
+      "publisher_url": "https://zenodo.org/records/25444486",
+      "sha256": "f50ec4efe0ab0efc61ab7d36873aeaf0eae36122864e7189245ce2a2a7a0aa79",
+      "pages": 39
+    },
+    "updated_date": "2026-12-20",
+    "scholar_date": "2026/12/20",
+    "reading_edition_label": "Current published edition",
+    "publication_records": [
+      {
+        "title": "Certifying Quantum Memory From Finite Intervention Data",
+        "concept_doi": "10.5281/zenodo.25444485",
+        "exact_release_doi": "10.5281/zenodo.25444486",
+        "publisher_url": "https://zenodo.org/records/25444486",
+        "publisher_publication_date": "2026-12-20",
+        "metadata_url": "https://zenodo.org/api/records/25444486",
+        "applies_to_edition_sha256": "f50ec4efe0ab0efc61ab7d36873aeaf0eae36122864e7189245ce2a2a7a0aa79",
+        "sha256": "f50ec4efe0ab0efc61ab7d36873aeaf0eae36122864e7189245ce2a2a7a0aa79",
+        "edition_role": "publisher_copy"
+      }
+    ]
+  },
+  {
+    "work_id": "csi:work:classical-representations-of-generalised-process-theories",
+    "title": "Classical representations of generalised process theories",
+    "doi": "10.5281/zenodo.25311429",
+    "doi_url": "https://doi.org/10.5281/zenodo.25311429",
+    "url": "https://constraintsystemsinstitute.org/papers/classical-representations-of-generalised-process-theories/",
+    "slug": "classical-representations-of-generalised-process-theories",
+    "date": "2026-12-17",
+    "context": "Quantum foundations",
+    "subjects": [
+      "Quantum foundations",
+      "Measurement and entanglement"
+    ],
+    "research_groups": [],
+    "keywords": "Quantum foundations, Measurement and entanglement, Generalised process theories, classical realist representations, operad algebras, causal-inferential theories, Leibnizianity, generalized noncontextuality, higher-order processes, operational equivalence, quantum SWITCH, OpenContexts Problem 33",
+    "repository_layout": "current-paper-with-collapsed-history",
+    "description": "Addresses OpenContexts Problem 33 through a finite operational model, recovery of ordinary circuits, and a higher-order obstruction.",
+    "zenodo_record": "https://zenodo.org/records/25311430",
+    "preferred_edition": {
+      "doi": "10.5281/zenodo.25311430",
+      "pdf_url": "https://zenodo.org/api/records/25311430/files/Classical%20representations%20of%20generalised%20process%20theories.pdf/content",
+      "publisher_publication_date": "2026-12-17",
+      "publication_status": "published_on_zenodo",
+      "publisher_url": "https://zenodo.org/records/25311430",
+      "sha256": "5c5d277cb18ed8bbae962e5c8e421ecdf7fdfef7e62847718555d5199a7032f1",
+      "pages": 36
+    },
+    "updated_date": "2026-12-17",
+    "scholar_date": "2026/12/17",
+    "reading_edition_label": "Current published edition",
+    "publication_records": [
+      {
+        "title": "Classical representations of generalised process theories",
+        "concept_doi": "10.5281/zenodo.25311429",
+        "exact_release_doi": "10.5281/zenodo.25311430",
+        "publisher_url": "https://zenodo.org/records/25311430",
+        "publisher_publication_date": "2026-12-17",
+        "metadata_url": "https://zenodo.org/api/records/25311430",
+        "applies_to_edition_sha256": "5c5d277cb18ed8bbae962e5c8e421ecdf7fdfef7e62847718555d5199a7032f1",
+        "sha256": "5c5d277cb18ed8bbae962e5c8e421ecdf7fdfef7e62847718555d5199a7032f1",
+        "edition_role": "publisher_copy"
+      }
+    ],
+    "philpapers_url": "https://philpapers.org/rec/MALCRO-3"
+  },
+  {
+    "work_id": "csi:work:classical-simulation-and-its-limits-for-a-reused-quantum-reference",
+    "title": "Classical simulation and its limits for a reused quantum reference",
+    "doi": "10.5281/zenodo.25436366",
+    "doi_url": "https://doi.org/10.5281/zenodo.25436366",
+    "url": "https://constraintsystemsinstitute.org/papers/classical-simulation-and-its-limits-for-a-reused-quantum-reference/",
+    "slug": "classical-simulation-and-its-limits-for-a-reused-quantum-reference",
+    "date": "2026-12-20",
+    "context": "Measurement and entanglement",
+    "subjects": [
+      "Measurement and entanglement"
+    ],
+    "research_groups": [],
+    "keywords": "Measurement and entanglement, Quantum reference frames, measurement back-action, reference recoil, classical simulation, Wigner negativity, sequential quantum measurements, joint measurement records, instrument calibration",
+    "repository_layout": "current-paper-with-collapsed-history",
+    "description": "Builds an exact classical shared-recoil model for finite reuse experiments and identifies a regime where jointly retained reports distinguish the stated quantum and classical models.",
+    "zenodo_record": "https://zenodo.org/records/25436367",
+    "preferred_edition": {
+      "doi": "10.5281/zenodo.25436367",
+      "pdf_url": "https://zenodo.org/api/records/25436367/files/Classical%20simulation%20and%20its%20limits%20for%20a%20reused%20quantum%20reference.pdf/content",
+      "publisher_publication_date": "2026-12-20",
+      "publication_status": "published_on_zenodo",
+      "publisher_url": "https://zenodo.org/records/25436367",
+      "sha256": "b7c8eab3927d8a42f6e91f6437e92efdabb089269a2bb53633070960cc033986",
+      "pages": 16
+    },
+    "updated_date": "2026-12-20",
+    "scholar_date": "2026/12/20",
+    "reading_edition_label": "Current published edition",
+    "publication_records": [
+      {
+        "title": "Classical simulation and its limits for a reused quantum reference",
+        "concept_doi": "10.5281/zenodo.25436366",
+        "exact_release_doi": "10.5281/zenodo.25436367",
+        "publisher_url": "https://zenodo.org/records/25436367",
+        "publisher_publication_date": "2026-12-20",
+        "metadata_url": "https://zenodo.org/api/records/25436367",
+        "applies_to_edition_sha256": "b7c8eab3927d8a42f6e91f6437e92efdabb089269a2bb53633070960cc033986",
+        "sha256": "b7c8eab3927d8a42f6e91f6437e92efdabb089269a2bb53633070960cc033986",
+        "edition_role": "publisher_copy"
+      }
+    ]
+  },
+  {
+    "work_id": "csi:work:coherent-relay-costs-in-dynamical-arithmetic-tensor-geometry",
+    "title": "Coherent Relay Costs in Dynamical Arithmetic Tensor Geometry",
+    "doi": "10.5281/zenodo.25469865",
+    "doi_url": "https://doi.org/10.5281/zenodo.25469865",
+    "url": "https://constraintsystemsinstitute.org/papers/coherent-relay-costs-in-dynamical-arithmetic-tensor-geometry/",
+    "slug": "coherent-relay-costs-in-dynamical-arithmetic-tensor-geometry",
+    "date": "2026-12-21",
+    "context": "AASC Extensions of Frontier Research",
+    "subjects": [
+      "AASC Extensions of Frontier Research",
+      "Mathematics"
+    ],
+    "research_groups": [
+      "openai-tensor-geometry"
+    ],
+    "keywords": "AASC Extensions of Frontier Research, Mathematics, Arithmetic tensor geometry, coherent quantum transport, quantum relays, quantum network coding, communication cost, catalytic entanglement, product symmetries, Schmidt spectra",
+    "repository_layout": "current-paper-with-collapsed-history",
+    "frontier_extension": {
+      "lab": "OpenAI",
+      "upstream_url": "https://github.com/openai/math/tree/main/preprints/Arithmetic-tensor-geometry-December-11-2026"
+    },
+    "description": "Characterizes when relay chains can attain the cut lower bound under a specified prior-register budget. Coherent return can depend on joint symmetries that separate spectra miss.",
+    "zenodo_record": "https://zenodo.org/records/25469866",
+    "preferred_edition": {
+      "doi": "10.5281/zenodo.25469866",
+      "pdf_url": "https://zenodo.org/api/records/25469866/files/Coherent-Relay-Costs-in-Dynamical-Arithmetic-Tensor-Geometry.pdf/content",
+      "publisher_publication_date": "2026-12-21",
+      "publication_status": "published_on_zenodo",
+      "publisher_url": "https://zenodo.org/records/25469866",
+      "sha256": "948ad9e8e46b18ef499966818cb3be52ae578242d54ef3a15d9a9e5c8af51fb0",
+      "pages": 77
+    },
+    "updated_date": "2026-12-21",
+    "scholar_date": "2026/12/21",
+    "reading_edition_label": "Current published edition",
+    "publication_records": [
+      {
+        "title": "Coherent Relay Costs in Dynamical Arithmetic Tensor Geometry",
+        "concept_doi": "10.5281/zenodo.25469865",
+        "exact_release_doi": "10.5281/zenodo.25469866",
+        "publisher_url": "https://zenodo.org/records/25469866",
+        "publisher_publication_date": "2026-12-21",
+        "metadata_url": "https://zenodo.org/api/records/25469866",
+        "applies_to_edition_sha256": "948ad9e8e46b18ef499966818cb3be52ae578242d54ef3a15d9a9e5c8af51fb0",
+        "sha256": "948ad9e8e46b18ef499966818cb3be52ae578242d54ef3a15d9a9e5c8af51fb0",
+        "edition_role": "publisher_copy"
+      },
+      {
+        "title": "The Cost of Coherent Quantum Transport Through a Relay",
+        "concept_doi": "10.5281/zenodo.25445232",
+        "exact_release_doi": "10.5281/zenodo.25445233",
+        "publisher_url": "https://zenodo.org/records/25445233",
+        "publisher_publication_date": "2026-12-20",
+        "metadata_url": "https://zenodo.org/api/records/25445233",
+        "applies_to_edition_sha256": "babd4f0c6be580c0fe7c3bf2d710941af52ca281db5c7f9a882b66a1e401e2cf",
+        "sha256": "babd4f0c6be580c0fe7c3bf2d710941af52ca281db5c7f9a882b66a1e401e2cf",
+        "edition_role": "related_earlier_title"
+      }
+    ],
+    "earlier_editions": [
+      {
+        "doi": "10.5281/zenodo.25445233",
+        "pdf_url": "https://zenodo.org/api/records/25445233/files/The-Cost-of-Coherent-Quantum-Transport-Through-a-Relay.pdf/content",
+        "publisher_publication_date": "2026-12-20",
+        "publication_status": "published_on_zenodo",
+        "publisher_url": "https://zenodo.org/records/25445233",
+        "sha256": "babd4f0c6be580c0fe7c3bf2d710941af52ca281db5c7f9a882b66a1e401e2cf",
+        "pages": 28,
+        "title": "The Cost of Coherent Quantum Transport Through a Relay",
+        "edition_role": "related_earlier_title"
+      }
+    ]
+  },
+  {
+    "work_id": "csi:work:coherent-return-with-shared-winding-in-dynamical-arithmetic-tensor-geometry",
+    "title": "Coherent Return with Shared Winding in Dynamical Arithmetic Tensor Geometry",
+    "doi": "10.5281/zenodo.25470244",
+    "doi_url": "https://doi.org/10.5281/zenodo.25470244",
+    "url": "https://constraintsystemsinstitute.org/papers/coherent-return-with-shared-winding-in-dynamical-arithmetic-tensor-geometry/",
+    "slug": "coherent-return-with-shared-winding-in-dynamical-arithmetic-tensor-geometry",
+    "date": "2026-12-21",
+    "context": "AASC Extensions of Frontier Research",
+    "subjects": [
+      "AASC Extensions of Frontier Research",
+      "Mathematics"
+    ],
+    "research_groups": [
+      "openai-tensor-geometry"
+    ],
+    "keywords": "AASC Extensions of Frontier Research, Mathematics, Arithmetic tensor geometry, coherent quantum communication, reusable winding records, exact quantum recovery, quantum packet dimension, clean uncomputation, matrix algebras, programmable quantum operations",
+    "repository_layout": "current-paper-with-collapsed-history",
+    "frontier_extension": {
+      "lab": "OpenAI",
+      "upstream_url": "https://github.com/openai/math/tree/main/preprints/Arithmetic-tensor-geometry-December-11-2026"
+    },
+    "description": "Characterizes which branches can share winding records for coherent return in a scalar-phase model. A quaternion example has matching static ranks and spectra but different communication costs.",
+    "zenodo_record": "https://zenodo.org/records/25470247",
+    "preferred_edition": {
+      "doi": "10.5281/zenodo.25470247",
+      "pdf_url": "https://zenodo.org/api/records/25470247/files/Coherent%20Return%20with%20Shared%20Winding%20in%20Dynamical%20Arithmetic%20Tensor%20Geometry.pdf/content",
+      "publisher_publication_date": "2026-12-21",
+      "publication_status": "published_on_zenodo",
+      "publisher_url": "https://zenodo.org/records/25470247",
+      "sha256": "91419035b64719465c975baec8145cee07522448edc3a7fde1fbe66fd5e08ecf",
+      "pages": 22
+    },
+    "updated_date": "2026-12-21",
+    "scholar_date": "2026/12/21",
+    "reading_edition_label": "Current published edition",
+    "publication_records": [
+      {
+        "title": "Coherent Return with Shared Winding in Dynamical Arithmetic Tensor Geometry",
+        "concept_doi": "10.5281/zenodo.25470244",
+        "exact_release_doi": "10.5281/zenodo.25470247",
+        "publisher_url": "https://zenodo.org/records/25470247",
+        "publisher_publication_date": "2026-12-21",
+        "metadata_url": "https://zenodo.org/api/records/25470247",
+        "applies_to_edition_sha256": "91419035b64719465c975baec8145cee07522448edc3a7fde1fbe66fd5e08ecf",
+        "sha256": "91419035b64719465c975baec8145cee07522448edc3a7fde1fbe66fd5e08ecf",
+        "edition_role": "publisher_copy"
+      }
+    ]
+  },
+  {
+    "work_id": "csi:work:exact-and-fault-tolerant-realization-of-paired-reversible-dynamics",
+    "title": "Exact and Fault-Tolerant Realization of Paired Reversible Dynamics",
+    "doi": "10.5281/zenodo.25470376",
+    "doi_url": "https://doi.org/10.5281/zenodo.25470376",
+    "url": "https://constraintsystemsinstitute.org/papers/exact-and-fault-tolerant-realization-of-paired-reversible-dynamics/",
+    "slug": "exact-and-fault-tolerant-realization-of-paired-reversible-dynamics",
+    "date": "2026-12-21",
+    "context": "Mathematics",
+    "subjects": [
+      "AASC Extensions of Frontier Research",
+      "Mathematics"
+    ],
+    "research_groups": [
+      "openai-tensor-geometry"
+    ],
+    "keywords": "AASC Extensions of Frontier Research, Mathematics, Paired reversible dynamics, finite involutions, prescribed commutation relations, quantum communication complexity, dimension lower bounds, Hamming distance, pointwise failures, arithmetic tensor geometry",
+    "repository_layout": "current-paper-with-collapsed-history",
+    "frontier_extension": {
+      "lab": "OpenAI",
+      "upstream_url": "https://github.com/openai/math/tree/main/preprints/Arithmetic-tensor-geometry-December-11-2026"
+    },
+    "description": "Compares two matched reversible systems whose exact realizations need 128 versus 512 points, and identifies what survives approximation.",
+    "zenodo_record": "https://zenodo.org/records/25470377",
+    "preferred_edition": {
+      "doi": "10.5281/zenodo.25470377",
+      "pdf_url": "https://zenodo.org/api/records/25470377/files/Exact%20and%20Fault-Tolerant%20Realization%20of%20Paired%20Reversible%20Dynamics.pdf/content",
+      "publisher_publication_date": "2026-12-21",
+      "publication_status": "published_on_zenodo",
+      "publisher_url": "https://zenodo.org/records/25470377",
+      "sha256": "7955adebef270e2a5f1106a53703bc63c77e93a6714de273c2c6ce6185bd988d",
+      "pages": 14
+    },
+    "updated_date": "2026-12-21",
+    "scholar_date": "2026/12/21",
+    "reading_edition_label": "Current published edition",
+    "publication_records": [
+      {
+        "title": "Exact and Fault-Tolerant Realization of Paired Reversible Dynamics",
+        "concept_doi": "10.5281/zenodo.25470376",
+        "exact_release_doi": "10.5281/zenodo.25470377",
+        "publisher_url": "https://zenodo.org/records/25470377",
+        "publisher_publication_date": "2026-12-21",
+        "metadata_url": "https://zenodo.org/api/records/25470377",
+        "applies_to_edition_sha256": "7955adebef270e2a5f1106a53703bc63c77e93a6714de273c2c6ce6185bd988d",
+        "sha256": "7955adebef270e2a5f1106a53703bc63c77e93a6714de273c2c6ce6185bd988d",
+        "edition_role": "publisher_copy"
+      }
+    ]
+  },
+  {
+    "work_id": "csi:work:geometric-blind-spots-in-black-hole-tidal-response",
+    "title": "Geometric Blind Spots in Black-Hole Tidal Response",
+    "doi": "10.5281/zenodo.25445551",
+    "doi_url": "https://doi.org/10.5281/zenodo.25445551",
+    "url": "https://constraintsystemsinstitute.org/papers/geometric-blind-spots-in-black-hole-tidal-response/",
+    "slug": "geometric-blind-spots-in-black-hole-tidal-response",
+    "date": "2026-12-20",
+    "context": "Gravity and quantum dynamics",
+    "subjects": [
+      "Gravity and quantum dynamics"
+    ],
+    "research_groups": [],
+    "keywords": "Gravity and quantum dynamics, Black-hole tidal response, tidal Love numbers, higher-curvature gravity, Schwarzschild black holes, slow rotation, Pontryagin scalar, curvature invariants, worldline effective field theory",
+    "repository_layout": "current-paper-with-collapsed-history",
+    "description": "Shows how a specified curvature measurement can agree with general relativity on a sphere despite a nonzero tidal response in a higher-curvature model.",
+    "zenodo_record": "https://zenodo.org/records/25445552",
+    "preferred_edition": {
+      "doi": "10.5281/zenodo.25445552",
+      "pdf_url": "https://zenodo.org/api/records/25445552/files/Geometric%20blind%20spots%20in%20black-hole%20tidal%20response.pdf/content",
+      "publisher_publication_date": "2026-12-20",
+      "publication_status": "published_on_zenodo",
+      "publisher_url": "https://zenodo.org/records/25445552",
+      "sha256": "02658418ab53acd5ed04787dad93af113f540f2ffd43f6466218e22c5285aa56",
+      "pages": 34
+    },
+    "updated_date": "2026-12-20",
+    "scholar_date": "2026/12/20",
+    "reading_edition_label": "Current published edition",
+    "publication_records": [
+      {
+        "title": "Geometric Blind Spots in Black-Hole Tidal Response",
+        "concept_doi": "10.5281/zenodo.25445551",
+        "exact_release_doi": "10.5281/zenodo.25445552",
+        "publisher_url": "https://zenodo.org/records/25445552",
+        "publisher_publication_date": "2026-12-20",
+        "metadata_url": "https://zenodo.org/api/records/25445552",
+        "applies_to_edition_sha256": "02658418ab53acd5ed04787dad93af113f540f2ffd43f6466218e22c5285aa56",
+        "sha256": "02658418ab53acd5ed04787dad93af113f540f2ffd43f6466218e22c5285aa56",
+        "edition_role": "publisher_copy"
+      }
+    ]
+  },
+  {
+    "work_id": "csi:work:neutron-proton-rates-from-neutrino-spectra-with-finite-expansion-data",
+    "title": "Neutron–proton rates from neutrino spectra with finite expansion data",
+    "doi": "10.5281/zenodo.25435974",
+    "doi_url": "https://doi.org/10.5281/zenodo.25435974",
+    "url": "https://constraintsystemsinstitute.org/papers/neutron-proton-rates-from-neutrino-spectra-with-finite-expansion-data/",
+    "slug": "neutron-proton-rates-from-neutrino-spectra-with-finite-expansion-data",
+    "date": "2026-12-20",
+    "context": "Standard Model and particles",
+    "subjects": [
+      "Standard Model and particles"
+    ],
+    "research_groups": [],
+    "keywords": "Standard Model and particles, Neutrino spectra, neutron-proton conversion, weak interaction rates, Big Bang nucleosynthesis, cosmological expansion, neutrino decoupling, spectral distortions, identifiability, Pauli blocking",
+    "repository_layout": "current-paper-with-collapsed-history",
+    "description": "Tests what finite expansion data can establish about neutron–proton conversion rates. Matched energy records can leave distinct weak-rate responses in the stated model.",
+    "zenodo_record": "https://zenodo.org/records/25435975",
+    "preferred_edition": {
+      "doi": "10.5281/zenodo.25435975",
+      "pdf_url": "https://zenodo.org/api/records/25435975/files/Neutron%E2%80%93proton%20rates%20from%20neutrino%20spectra%20with%20finite%20expansion%20data.pdf/content",
+      "publisher_publication_date": "2026-12-20",
+      "publication_status": "published_on_zenodo",
+      "publisher_url": "https://zenodo.org/records/25435975",
+      "sha256": "19c910c42a72151162e2d24964ed702421f44b938fc3dab0ce656f44a9b468fa",
+      "pages": 14
+    },
+    "updated_date": "2026-12-20",
+    "scholar_date": "2026/12/20",
+    "reading_edition_label": "Current published edition",
+    "publication_records": [
+      {
+        "title": "Neutron–proton rates from neutrino spectra with finite expansion data",
+        "concept_doi": "10.5281/zenodo.25435974",
+        "exact_release_doi": "10.5281/zenodo.25435975",
+        "publisher_url": "https://zenodo.org/records/25435975",
+        "publisher_publication_date": "2026-12-20",
+        "metadata_url": "https://zenodo.org/api/records/25435975",
+        "applies_to_edition_sha256": "19c910c42a72151162e2d24964ed702421f44b938fc3dab0ce656f44a9b468fa",
+        "sha256": "19c910c42a72151162e2d24964ed702421f44b938fc3dab0ce656f44a9b468fa",
+        "edition_role": "publisher_copy"
+      }
+    ]
+  },
+  {
+    "work_id": "csi:work:one-call-adjoint-synthesis-for-a-dephased-qutrit-switch",
+    "title": "One-call adjoint synthesis for a dephased qutrit switch",
+    "doi": "10.5281/zenodo.25409701",
+    "doi_url": "https://doi.org/10.5281/zenodo.25409701",
+    "url": "https://constraintsystemsinstitute.org/papers/one-call-adjoint-synthesis-for-a-dephased-qutrit-switch/",
+    "slug": "one-call-adjoint-synthesis-for-a-dephased-qutrit-switch",
+    "date": "2026-12-19",
+    "context": "Quantum foundations",
+    "subjects": [
+      "Quantum foundations",
+      "Measurement and entanglement"
+    ],
+    "research_groups": [],
+    "keywords": "Quantum foundations, Measurement and entanglement, Quantum channel adjoints, one-call synthesis, qutrit channels, dephasing, quantum superchannels, diamond norm, quantum retrodiction, side information, interval certification",
+    "repository_layout": "current-paper-with-collapsed-history",
+    "description": "Studies how well one forward use of a dephased three-path device can synthesize its adjoint under the stated access restrictions.",
+    "zenodo_record": "https://zenodo.org/records/25409702",
+    "preferred_edition": {
+      "doi": "10.5281/zenodo.25409702",
+      "pdf_url": "https://zenodo.org/api/records/25409702/files/One-call%20adjoint%20synthesis%20for%20a%20dephased%20qutrit%20switch.pdf/content",
+      "publisher_publication_date": "2026-12-19",
+      "publication_status": "published_on_zenodo",
+      "publisher_url": "https://zenodo.org/records/25409702",
+      "sha256": "5220f9fdb02814012caab71e43e5eae24fdd6b8690d80e82955ec631ce7b4ee6",
+      "pages": 19
+    },
+    "updated_date": "2026-12-19",
+    "scholar_date": "2026/12/19",
+    "reading_edition_label": "Current published edition",
+    "publication_records": [
+      {
+        "title": "One-call adjoint synthesis for a dephased qutrit switch",
+        "concept_doi": "10.5281/zenodo.25409701",
+        "exact_release_doi": "10.5281/zenodo.25409702",
+        "publisher_url": "https://zenodo.org/records/25409702",
+        "publisher_publication_date": "2026-12-19",
+        "metadata_url": "https://zenodo.org/api/records/25409702",
+        "applies_to_edition_sha256": "5220f9fdb02814012caab71e43e5eae24fdd6b8690d80e82955ec631ce7b4ee6",
+        "sha256": "5220f9fdb02814012caab71e43e5eae24fdd6b8690d80e82955ec631ce7b4ee6",
+        "edition_role": "publisher_copy"
+      }
+    ]
+  },
+  {
+    "work_id": "csi:work:optical-commutator-reconstruction-at-high-detector-loss",
+    "title": "Optical commutator reconstruction at high detector loss",
+    "doi": "10.5281/zenodo.25436181",
+    "doi_url": "https://doi.org/10.5281/zenodo.25436181",
+    "url": "https://constraintsystemsinstitute.org/papers/optical-commutator-reconstruction-at-high-detector-loss/",
+    "slug": "optical-commutator-reconstruction-at-high-detector-loss",
+    "date": "2026-12-20",
+    "context": "Measurement and entanglement",
+    "subjects": [
+      "Measurement and entanglement"
+    ],
+    "research_groups": [],
+    "keywords": "Measurement and entanglement, Quantum optomechanics, phase-space commutation relations, photon counting, detector loss, phase reconstruction, sample complexity, factorial moments, detector calibration",
+    "repository_layout": "current-paper-with-collapsed-history",
+    "description": "Finds which optical measurements identify commutator information and compares the statistical cost of one versus two brightness settings at high loss.",
+    "zenodo_record": "https://zenodo.org/records/25436182",
+    "preferred_edition": {
+      "doi": "10.5281/zenodo.25436182",
+      "pdf_url": "https://zenodo.org/api/records/25436182/files/Optical%20commutator%20reconstruction%20at%20high%20detector%20loss.pdf/content",
+      "publisher_publication_date": "2026-12-20",
+      "publication_status": "published_on_zenodo",
+      "publisher_url": "https://zenodo.org/records/25436182",
+      "sha256": "053801c234d64b9c55652290c0bd5717ed2f4ffb9ac5835f771dbcb63686ae36",
+      "pages": 12
+    },
+    "updated_date": "2026-12-20",
+    "scholar_date": "2026/12/20",
+    "reading_edition_label": "Current published edition",
+    "publication_records": [
+      {
+        "title": "Optical commutator reconstruction at high detector loss",
+        "concept_doi": "10.5281/zenodo.25436181",
+        "exact_release_doi": "10.5281/zenodo.25436182",
+        "publisher_url": "https://zenodo.org/records/25436182",
+        "publisher_publication_date": "2026-12-20",
+        "metadata_url": "https://zenodo.org/api/records/25436182",
+        "applies_to_edition_sha256": "053801c234d64b9c55652290c0bd5717ed2f4ffb9ac5835f771dbcb63686ae36",
+        "sha256": "053801c234d64b9c55652290c0bd5717ed2f4ffb9ac5835f771dbcb63686ae36",
+        "edition_role": "publisher_copy"
+      }
+    ]
+  },
+  {
+    "work_id": "csi:work:shared-point-rank-obstructions-for-joint-kakeya-directions-over-composite-moduli",
+    "title": "Shared-Point Rank Obstructions for Joint Kakeya Directions over Composite Moduli",
+    "doi": "10.5281/zenodo.25470533",
+    "doi_url": "https://doi.org/10.5281/zenodo.25470533",
+    "url": "https://constraintsystemsinstitute.org/papers/shared-point-rank-obstructions-for-joint-kakeya-directions-over-composite-moduli/",
+    "slug": "shared-point-rank-obstructions-for-joint-kakeya-directions-over-composite-moduli",
+    "date": "2026-12-21",
+    "context": "Mathematics",
+    "subjects": [
+      "Mathematics"
+    ],
+    "research_groups": [],
+    "keywords": "Mathematics, Finite Kakeya sets, composite moduli, finite geometry, prescribed margins, shared-point rank, simultaneous realizability, incidence matrices, Chinese remainder theorem",
+    "repository_layout": "current-paper-with-collapsed-history",
+    "description": "Shows how matched pairwise residue counts can hide joint rank obstructions for full Kakeya lines over composite moduli. Includes a separate three-prime boundary result.",
+    "zenodo_record": "https://zenodo.org/records/25470534",
+    "preferred_edition": {
+      "doi": "10.5281/zenodo.25470534",
+      "pdf_url": "https://zenodo.org/api/records/25470534/files/Shared-Point%20Rank%20Obstructions%20for%20Joint%20Kakeya%20Directions%20over%20Composite%20Moduli.pdf/content",
+      "publisher_publication_date": "2026-12-21",
+      "publication_status": "published_on_zenodo",
+      "publisher_url": "https://zenodo.org/records/25470534",
+      "sha256": "c8ca4956113990fb32977435faec0b67f26167fca8b345fe614e3b54c0e4e918",
+      "pages": 19
+    },
+    "updated_date": "2026-12-21",
+    "scholar_date": "2026/12/21",
+    "reading_edition_label": "Current published edition",
+    "publication_records": [
+      {
+        "title": "Shared-Point Rank Obstructions for Joint Kakeya Directions over Composite Moduli",
+        "concept_doi": "10.5281/zenodo.25470533",
+        "exact_release_doi": "10.5281/zenodo.25470534",
+        "publisher_url": "https://zenodo.org/records/25470534",
+        "publisher_publication_date": "2026-12-21",
+        "metadata_url": "https://zenodo.org/api/records/25470534",
+        "applies_to_edition_sha256": "c8ca4956113990fb32977435faec0b67f26167fca8b345fe614e3b54c0e4e918",
+        "sha256": "c8ca4956113990fb32977435faec0b67f26167fca8b345fe614e3b54c0e4e918",
+        "edition_role": "publisher_copy"
+      }
+    ]
+  },
+  {
+    "work_id": "csi:work:terminal-prediction-on-a-constrained-quantum-boundary",
+    "title": "Terminal prediction on a constrained quantum boundary",
+    "doi": "10.5281/zenodo.25409974",
+    "doi_url": "https://doi.org/10.5281/zenodo.25409974",
+    "url": "https://constraintsystemsinstitute.org/papers/terminal-prediction-on-a-constrained-quantum-boundary/",
+    "slug": "terminal-prediction-on-a-constrained-quantum-boundary",
+    "date": "2026-12-19",
+    "context": "Quantum foundations",
+    "subjects": [
+      "Quantum foundations",
+      "Measurement and entanglement"
+    ],
+    "research_groups": [],
+    "keywords": "Quantum foundations, Measurement and entanglement, Constrained quantum boundaries, terminal prediction, zero-error communication, one-way communication complexity, graph coloring, hidden sectors, quantum memory, Pauli correlations",
+    "repository_layout": "current-paper-with-collapsed-history",
+    "description": "Determines which information has to cross a cut to predict specified terminal signs in a constrained quantum boundary model.",
+    "zenodo_record": "https://zenodo.org/records/25409975",
+    "preferred_edition": {
+      "doi": "10.5281/zenodo.25409975",
+      "pdf_url": "https://zenodo.org/api/records/25409975/files/Terminal%20prediction%20on%20a%20constrained%20quantum%20boundary.pdf/content",
+      "publisher_publication_date": "2026-12-19",
+      "publication_status": "published_on_zenodo",
+      "publisher_url": "https://zenodo.org/records/25409975",
+      "sha256": "ba03cf1d234bc05f2abecdb9a0908bfe975973fd88ada97102cd2ad5885deec8",
+      "pages": 15
+    },
+    "updated_date": "2026-12-19",
+    "scholar_date": "2026/12/19",
+    "reading_edition_label": "Current published edition",
+    "publication_records": [
+      {
+        "title": "Terminal prediction on a constrained quantum boundary",
+        "concept_doi": "10.5281/zenodo.25409974",
+        "exact_release_doi": "10.5281/zenodo.25409975",
+        "publisher_url": "https://zenodo.org/records/25409975",
+        "publisher_publication_date": "2026-12-19",
+        "metadata_url": "https://zenodo.org/api/records/25409975",
+        "applies_to_edition_sha256": "ba03cf1d234bc05f2abecdb9a0908bfe975973fd88ada97102cd2ad5885deec8",
+        "sha256": "ba03cf1d234bc05f2abecdb9a0908bfe975973fd88ada97102cd2ad5885deec8",
+        "edition_role": "publisher_copy"
+      }
+    ]
+  },
+  {
+    "work_id": "csi:work:the-cost-of-reusable-winding-records-in-dynamical-arithmetic-tensor-geometry",
+    "title": "The Cost of Reusable Winding Records in Dynamical Arithmetic Tensor Geometry",
+    "doi": "10.5281/zenodo.25470074",
+    "doi_url": "https://doi.org/10.5281/zenodo.25470074",
+    "url": "https://constraintsystemsinstitute.org/papers/the-cost-of-reusable-winding-records-in-dynamical-arithmetic-tensor-geometry/",
+    "slug": "the-cost-of-reusable-winding-records-in-dynamical-arithmetic-tensor-geometry",
+    "date": "2026-12-21",
+    "context": "AASC Extensions of Frontier Research",
+    "subjects": [
+      "AASC Extensions of Frontier Research",
+      "Mathematics"
+    ],
+    "research_groups": [
+      "openai-tensor-geometry"
+    ],
+    "keywords": "AASC Extensions of Frontier Research, Mathematics, Arithmetic tensor geometry, winding records, communication cost, reusable records, modular arithmetic, causal networks, translation covariance, stochastic decoding",
+    "repository_layout": "current-paper-with-collapsed-history",
+    "frontier_extension": {
+      "lab": "OpenAI",
+      "upstream_url": "https://github.com/openai/math/tree/main/preprints/Arithmetic-tensor-geometry-December-11-2026"
+    },
+    "description": "Prices reusable winding records subject to exact-copy and downstream access requirements. Includes an explicit obstruction for the all-period-three diamond.",
+    "zenodo_record": "https://zenodo.org/records/25470075",
+    "preferred_edition": {
+      "doi": "10.5281/zenodo.25470075",
+      "pdf_url": "https://zenodo.org/api/records/25470075/files/Reusable-Winding-Records-in-Dynamical-Arithmetic-Tensor-Geometry.pdf/content",
+      "publisher_publication_date": "2026-12-21",
+      "publication_status": "published_on_zenodo",
+      "publisher_url": "https://zenodo.org/records/25470075",
+      "sha256": "c0c6fb6ba0a8a52dfc2b2ebd1d11d7e2544d86bfb5e7c5927c453ecc99beba96",
+      "pages": 40
+    },
+    "updated_date": "2026-12-21",
+    "scholar_date": "2026/12/21",
+    "reading_edition_label": "Current published edition",
+    "publication_records": [
+      {
+        "title": "The Cost of Reusable Winding Records in Dynamical Arithmetic Tensor Geometry",
+        "concept_doi": "10.5281/zenodo.25470074",
+        "exact_release_doi": "10.5281/zenodo.25470075",
+        "publisher_url": "https://zenodo.org/records/25470075",
+        "publisher_publication_date": "2026-12-21",
+        "metadata_url": "https://zenodo.org/api/records/25470075",
+        "applies_to_edition_sha256": "c0c6fb6ba0a8a52dfc2b2ebd1d11d7e2544d86bfb5e7c5927c453ecc99beba96",
+        "sha256": "c0c6fb6ba0a8a52dfc2b2ebd1d11d7e2544d86bfb5e7c5927c453ecc99beba96",
+        "edition_role": "publisher_copy"
+      }
+    ]
+  },
+  {
+    "work_id": "csi:work:the-exact-white-noise-threshold-for-the-pompili-weilenmann-bell-behavior",
+    "title": "The exact white-noise threshold for the Pompili–Weilenmann Bell behavior",
+    "doi": "10.5281/zenodo.25382002",
+    "doi_url": "https://doi.org/10.5281/zenodo.25382002",
+    "url": "https://constraintsystemsinstitute.org/papers/the-exact-white-noise-threshold-for-the-pompili-weilenmann-bell-behavior/",
+    "slug": "the-exact-white-noise-threshold-for-the-pompili-weilenmann-bell-behavior",
+    "date": "2026-12-18",
+    "context": "Measurement and entanglement",
+    "subjects": [
+      "Measurement and entanglement"
+    ],
+    "research_groups": [],
+    "keywords": "Measurement and entanglement, Bell correlations, quantum nonlocality, information causality, white-noise threshold, quantum correlation set, commuting-operator model, semidefinite hierarchy, almost-quantum correlations, exact certificates",
+    "repository_layout": "current-paper-with-collapsed-history",
+    "description": "Determines the exact amount of uniform noise required for the specified Pompili–Weilenmann behavior to enter the quantum set.",
+    "zenodo_record": "https://zenodo.org/records/25382003",
+    "preferred_edition": {
+      "doi": "10.5281/zenodo.25382003",
+      "pdf_url": "https://zenodo.org/api/records/25382003/files/The%20exact%20white-noise%20threshold%20for%20the%20Pompili%E2%80%93Weilenmann%20Bell%20behavior.pdf/content",
+      "publisher_publication_date": "2026-12-18",
+      "publication_status": "published_on_zenodo",
+      "publisher_url": "https://zenodo.org/records/25382003",
+      "sha256": "ee411a69484bb02f618a47be29170ff1deaaf1207969fb32cb2b9b25e9bcef36",
+      "pages": 6
+    },
+    "updated_date": "2026-12-18",
+    "scholar_date": "2026/12/18",
+    "reading_edition_label": "Current published edition",
+    "publication_records": [
+      {
+        "title": "The exact white-noise threshold for the Pompili–Weilenmann Bell behavior",
+        "concept_doi": "10.5281/zenodo.25382002",
+        "exact_release_doi": "10.5281/zenodo.25382003",
+        "publisher_url": "https://zenodo.org/records/25382003",
+        "publisher_publication_date": "2026-12-18",
+        "metadata_url": "https://zenodo.org/api/records/25382003",
+        "applies_to_edition_sha256": "ee411a69484bb02f618a47be29170ff1deaaf1207969fb32cb2b9b25e9bcef36",
+        "sha256": "ee411a69484bb02f618a47be29170ff1deaaf1207969fb32cb2b9b25e9bcef36",
+        "edition_role": "publisher_copy"
+      }
+    ]
+  },
+  {
+    "work_id": "csi:work:the-minimum-size-of-a-noncontextual-model",
+    "title": "The minimum size of a noncontextual model",
+    "doi": "10.5281/zenodo.25311599",
+    "doi_url": "https://doi.org/10.5281/zenodo.25311599",
+    "url": "https://constraintsystemsinstitute.org/papers/the-minimum-size-of-a-noncontextual-model/",
+    "slug": "the-minimum-size-of-a-noncontextual-model",
+    "date": "2026-12-17",
+    "context": "Quantum foundations",
+    "subjects": [
+      "Quantum foundations",
+      "Measurement and entanglement"
+    ],
+    "research_groups": [],
+    "keywords": "Quantum foundations, Measurement and entanglement, Generalized contextuality, noncontextual models, ontic state cardinality, operational equivalence, prepare-and-measure experiments, nonnegative rank, constrained factorization, existential theory of the reals, computational complexity, OpenContexts Problem 13",
+    "repository_layout": "current-paper-with-collapsed-history",
+    "description": "Addresses OpenContexts Problem 13 on deciding the minimum number of ontic states in a finite noncontextual model.",
+    "zenodo_record": "https://zenodo.org/records/25311600",
+    "preferred_edition": {
+      "doi": "10.5281/zenodo.25311600",
+      "pdf_url": "https://zenodo.org/api/records/25311600/files/The%20minimum%20size%20of%20a%20noncontextual%20model.pdf/content",
+      "publisher_publication_date": "2026-12-17",
+      "publication_status": "published_on_zenodo",
+      "publisher_url": "https://zenodo.org/records/25311600",
+      "sha256": "15a8fc9635f57316b4cf52ee9b1302185f0757241058648ceb830bb139367640",
+      "pages": 21
+    },
+    "updated_date": "2026-12-17",
+    "scholar_date": "2026/12/17",
+    "reading_edition_label": "Current published edition",
+    "publication_records": [
+      {
+        "title": "The minimum size of a noncontextual model",
+        "concept_doi": "10.5281/zenodo.25311599",
+        "exact_release_doi": "10.5281/zenodo.25311600",
+        "publisher_url": "https://zenodo.org/records/25311600",
+        "publisher_publication_date": "2026-12-17",
+        "metadata_url": "https://zenodo.org/api/records/25311600",
+        "applies_to_edition_sha256": "15a8fc9635f57316b4cf52ee9b1302185f0757241058648ceb830bb139367640",
+        "sha256": "15a8fc9635f57316b4cf52ee9b1302185f0757241058648ceb830bb139367640",
+        "edition_role": "publisher_copy"
+      }
+    ],
+    "philpapers_url": "https://philpapers.org/rec/MALTMS-6"
+  },
+  {
+    "work_id": "csi:work:the-sample-complexity-of-relative-tomography-on-a-fixed-fragment",
+    "title": "The sample complexity of relative tomography on a fixed fragment",
+    "doi": "10.5281/zenodo.25311753",
+    "doi_url": "https://doi.org/10.5281/zenodo.25311753",
+    "url": "https://constraintsystemsinstitute.org/papers/the-sample-complexity-of-relative-tomography-on-a-fixed-fragment/",
+    "slug": "the-sample-complexity-of-relative-tomography-on-a-fixed-fragment",
+    "date": "2026-12-17",
+    "context": "Quantum foundations",
+    "subjects": [
+      "Quantum foundations",
+      "Measurement and entanglement"
+    ],
+    "research_groups": [],
+    "keywords": "Quantum foundations, Measurement and entanglement, Relative tomography, sample complexity, prepare-and-measure experiments, operational dimension, rank estimation, spectral gap, adaptive sampling, minimax risk, measurement design, generalized probabilistic theories, OpenContexts Problem 11",
+    "repository_layout": "current-paper-with-collapsed-history",
+    "description": "Addresses OpenContexts Problem 11 on estimating operational dimension and probabilities for a fixed prepare-and-measure fragment.",
+    "zenodo_record": "https://zenodo.org/records/25311754",
+    "preferred_edition": {
+      "doi": "10.5281/zenodo.25311754",
+      "pdf_url": "https://zenodo.org/api/records/25311754/files/The%20sample%20complexity%20of%20relative%20tomography%20on%20a%20fixed%20fragment.pdf/content",
+      "publisher_publication_date": "2026-12-17",
+      "publication_status": "published_on_zenodo",
+      "publisher_url": "https://zenodo.org/records/25311754",
+      "sha256": "ea2be278063b5e577cd8169255b0c4522815bd2613bc23441d57521774a6ebf8",
+      "pages": 112
+    },
+    "updated_date": "2026-12-17",
+    "scholar_date": "2026/12/17",
+    "reading_edition_label": "Current published edition",
+    "publication_records": [
+      {
+        "title": "The sample complexity of relative tomography on a fixed fragment",
+        "concept_doi": "10.5281/zenodo.25311753",
+        "exact_release_doi": "10.5281/zenodo.25311754",
+        "publisher_url": "https://zenodo.org/records/25311754",
+        "publisher_publication_date": "2026-12-17",
+        "metadata_url": "https://zenodo.org/api/records/25311754",
+        "applies_to_edition_sha256": "ea2be278063b5e577cd8169255b0c4522815bd2613bc23441d57521774a6ebf8",
+        "sha256": "ea2be278063b5e577cd8169255b0c4522815bd2613bc23441d57521774a6ebf8",
+        "edition_role": "publisher_copy"
+      }
+    ],
+    "philpapers_url": "https://philpapers.org/rec/MALTSC-15"
+  },
+  {
+    "work_id": "csi:work:which-bell-comparisons-survive-a-change-of-marker",
+    "title": "Which Bell comparisons survive a change of marker?",
+    "doi": "10.5281/zenodo.25409844",
+    "doi_url": "https://doi.org/10.5281/zenodo.25409844",
+    "url": "https://constraintsystemsinstitute.org/papers/which-bell-comparisons-survive-a-change-of-marker/",
+    "slug": "which-bell-comparisons-survive-a-change-of-marker",
+    "date": "2026-12-19",
+    "context": "Measurement and entanglement",
+    "subjects": [
+      "Measurement and entanglement"
+    ],
+    "research_groups": [],
+    "keywords": "Measurement and entanglement, Bell correlations, quantum nonlocality, postquantum correlations, no-signaling completions, sequential measurements, marker measurements, operational calibration, white-noise threshold, network-flow certificates",
+    "repository_layout": "current-paper-with-collapsed-history",
+    "description": "Derives a sharp threshold for calibrated no-signaling completions under alternate readings of a marker, with the past record and bypass controls held fixed.",
+    "zenodo_record": "https://zenodo.org/records/25409845",
+    "preferred_edition": {
+      "doi": "10.5281/zenodo.25409845",
+      "pdf_url": "https://zenodo.org/api/records/25409845/files/Which%20Bell%20comparisons%20survive%20a%20change%20of%20marker.pdf/content",
+      "publisher_publication_date": "2026-12-19",
+      "publication_status": "published_on_zenodo",
+      "publisher_url": "https://zenodo.org/records/25409845",
+      "sha256": "41d52bfa987d8c139ffc5ab5b80c703e56011e55d1085ae016089c2d6d71bc2f",
+      "pages": 17
+    },
+    "updated_date": "2026-12-19",
+    "scholar_date": "2026/12/19",
+    "reading_edition_label": "Current published edition",
+    "publication_records": [
+      {
+        "title": "Which Bell comparisons survive a change of marker?",
+        "concept_doi": "10.5281/zenodo.25409844",
+        "exact_release_doi": "10.5281/zenodo.25409845",
+        "publisher_url": "https://zenodo.org/records/25409845",
+        "publisher_publication_date": "2026-12-19",
+        "metadata_url": "https://zenodo.org/api/records/25409845",
+        "applies_to_edition_sha256": "41d52bfa987d8c139ffc5ab5b80c703e56011e55d1085ae016089c2d6d71bc2f",
+        "sha256": "41d52bfa987d8c139ffc5ab5b80c703e56011e55d1085ae016089c2d6d71bc2f",
+        "edition_role": "publisher_copy"
+      }
+    ]
   }
 ]
