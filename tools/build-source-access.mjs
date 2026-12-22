@@ -150,7 +150,7 @@ ${aidList}
     }
     const label = '## Recent public Zenodo releases';
     const window = `${recent.publication_date_from} through ${recent.publication_date_through} (publication dates), inclusive`;
-    const context = `${releases.length} public paper releases across ${byWork.size} works, ${window}. The date window only limits this list; older papers remain in the full catalogue. ${link('Machine-readable release list', origin + '/' + recentPath)}.`;
+    const context = `${releases.length} public paper releases across ${byWork.size} works, ${window}. The date window only limits this list; older papers remain in the full catalogue. ${link('Machine-readable release list', origin + '/' + recentPath)}. ${link('Arithmetic Tensor Geometry collection', origin + '/research-extensions/#atg-dynamics-curvature')}.`;
     const safeLabel = title => title.replace(/[\[\]\n]/g, ' ');
     const lines = (items, exact) => [...items].map(r => `- ${link(safeLabel(exact ? r.title : r.work_title), r.work_url)} (${r.publisher_publication_date}): ${link(r.exact_release_doi, r.publisher_url)}${exact ? (r.pdf_url ? ` · ${link('PDF', r.pdf_url)} · ${r.pages} pages` : ' · publisher record') : ''}.`).join('\n');
     const related = (recent.related_releases || []).map(r => `- ${link(safeLabel(r.title), r.work_url)} (${r.kind}; ${r.publisher_publication_date}): ${link(r.exact_release_doi, r.publisher_url)}.`).join('\n');

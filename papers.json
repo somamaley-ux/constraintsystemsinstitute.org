@@ -10532,6 +10532,17 @@
         "publisher_publication_date": "2026-12-18",
         "edition_role": "earlier_publisher_copy",
         "sha256": "d393377de9b407b57e8bffe1b04d535a46920ba674dd1e64d0de64c316932e64"
+      },
+      {
+        "title": "Arithmetic Tensor Geometry in Dynamical and Curved Settings",
+        "concept_doi": "10.5281/zenodo.25370883",
+        "exact_release_doi": "10.5281/zenodo.25404354",
+        "publisher_url": "https://zenodo.org/records/25404354",
+        "publisher_publication_date": "2026-12-19",
+        "metadata_url": "https://zenodo.org/api/records/25404354",
+        "applies_to_edition_sha256": "8ed4e31400cd146fe8cdf2d660ffb224e07d2c179ef35678f696f8ae0e88607d",
+        "sha256": "8ed4e31400cd146fe8cdf2d660ffb224e07d2c179ef35678f696f8ae0e88607d",
+        "edition_role": "earlier_publisher_copy"
       }
     ],
     "frontier_extension": {
@@ -11424,6 +11435,578 @@
         "metadata_url": "https://zenodo.org/api/records/25409845",
         "applies_to_edition_sha256": "41d52bfa987d8c139ffc5ab5b80c703e56011e55d1085ae016089c2d6d71bc2f",
         "sha256": "41d52bfa987d8c139ffc5ab5b80c703e56011e55d1085ae016089c2d6d71bc2f",
+        "edition_role": "publisher_copy"
+      }
+    ]
+  },
+  {
+    "work_id": "csi:work:a-resource-theory-of-relational-access-for-finite-quantum-references",
+    "title": "A Resource Theory of Relational Access for Finite Quantum References",
+    "doi": "10.5281/zenodo.25533125",
+    "doi_url": "https://doi.org/10.5281/zenodo.25533125",
+    "url": "https://constraintsystemsinstitute.org/papers/a-resource-theory-of-relational-access-for-finite-quantum-references/",
+    "slug": "a-resource-theory-of-relational-access-for-finite-quantum-references",
+    "date": "2026-12-22",
+    "context": "Quantum foundations",
+    "subjects": [
+      "Quantum foundations",
+      "Mathematics"
+    ],
+    "research_groups": [],
+    "keywords": "Quantum foundations, Mathematics, Quantum reference frames, resource theories, relational access, coherent control, pulse complexity, programmable quantum operations, scratch space, fault tolerance",
+    "repository_layout": "current-paper-with-collapsed-history",
+    "description": "Prices allowed exchange pulses and neutral workspace for charge-preserving operations across sectors of a finite quantum reference. Separates exact implementation costs from fault-tolerant costs.",
+    "zenodo_record": "https://zenodo.org/records/25533126",
+    "preferred_edition": {
+      "doi": "10.5281/zenodo.25533126",
+      "pdf_url": "https://zenodo.org/api/records/25533126/files/A%20resource%20theory%20of%20relational%20access%20for%20finite%20quantum%20references.pdf/content",
+      "publisher_publication_date": "2026-12-22",
+      "publication_status": "published_on_zenodo",
+      "publisher_url": "https://zenodo.org/records/25533126",
+      "sha256": "83e614a7b54dcd3666d5f20da9f2c0dbaa8c93250656ebec7ae16fc352e62be2",
+      "pages": 57
+    },
+    "updated_date": "2026-12-22",
+    "scholar_date": "2026/12/22",
+    "reading_edition_label": "Current published edition",
+    "publication_records": [
+      {
+        "title": "A Resource Theory of Relational Access for Finite Quantum References",
+        "concept_doi": "10.5281/zenodo.25533125",
+        "exact_release_doi": "10.5281/zenodo.25533126",
+        "publisher_url": "https://zenodo.org/records/25533126",
+        "publisher_publication_date": "2026-12-22",
+        "metadata_url": "https://zenodo.org/api/records/25533126",
+        "applies_to_edition_sha256": "83e614a7b54dcd3666d5f20da9f2c0dbaa8c93250656ebec7ae16fc352e62be2",
+        "sha256": "83e614a7b54dcd3666d5f20da9f2c0dbaa8c93250656ebec7ae16fc352e62be2",
+        "edition_role": "publisher_copy"
+      }
+    ]
+  },
+  {
+    "work_id": "csi:work:word-length-and-coherent-readout-for-finite-quantum-references",
+    "title": "Word length and coherent readout for finite quantum references",
+    "doi": "10.5281/zenodo.25532803",
+    "doi_url": "https://doi.org/10.5281/zenodo.25532803",
+    "url": "https://constraintsystemsinstitute.org/papers/word-length-and-coherent-readout-for-finite-quantum-references/",
+    "slug": "word-length-and-coherent-readout-for-finite-quantum-references",
+    "date": "2026-12-22",
+    "context": "Quantum foundations",
+    "subjects": [
+      "Quantum foundations",
+      "Mathematics"
+    ],
+    "research_groups": [],
+    "keywords": "Quantum foundations, Mathematics, Quantum reference frames, relational observables, charge conservation, operator algebras, word length, coherent readout, quantum instruments, exchange interactions, diamond distance",
+    "repository_layout": "current-paper-with-collapsed-history",
+    "description": "Computes an algebraic word-length filtration and compares it with the physical cost of coherent readout. In a specified full-exchange model, a signature needs eight exchanges rather than the seven suggested by the algebraic degree.",
+    "zenodo_record": "https://zenodo.org/records/25532804",
+    "preferred_edition": {
+      "doi": "10.5281/zenodo.25532804",
+      "pdf_url": "https://zenodo.org/api/records/25532804/files/Word%20length%20and%20coherent%20readout%20for%20finite%20quantum%20references.pdf/content",
+      "publisher_publication_date": "2026-12-22",
+      "publication_status": "published_on_zenodo",
+      "publisher_url": "https://zenodo.org/records/25532804",
+      "sha256": "ce387348f58954914203de66b97a87e0386cc514785aa50bf99439ec386f3424",
+      "pages": 23
+    },
+    "updated_date": "2026-12-22",
+    "scholar_date": "2026/12/22",
+    "reading_edition_label": "Current published edition",
+    "publication_records": [
+      {
+        "title": "Word length and coherent readout for finite quantum references",
+        "concept_doi": "10.5281/zenodo.25532803",
+        "exact_release_doi": "10.5281/zenodo.25532804",
+        "publisher_url": "https://zenodo.org/records/25532804",
+        "publisher_publication_date": "2026-12-22",
+        "metadata_url": "https://zenodo.org/api/records/25532804",
+        "applies_to_edition_sha256": "ce387348f58954914203de66b97a87e0386cc514785aa50bf99439ec386f3424",
+        "sha256": "ce387348f58954914203de66b97a87e0386cc514785aa50bf99439ec386f3424",
+        "edition_role": "publisher_copy"
+      }
+    ]
+  },
+  {
+    "work_id": "csi:work:binary-exterior-syzygies-and-optimal-subspace-queries",
+    "title": "Binary exterior syzygies and optimal subspace queries",
+    "doi": "10.5281/zenodo.25532524",
+    "doi_url": "https://doi.org/10.5281/zenodo.25532524",
+    "url": "https://constraintsystemsinstitute.org/papers/binary-exterior-syzygies-and-optimal-subspace-queries/",
+    "slug": "binary-exterior-syzygies-and-optimal-subspace-queries",
+    "date": "2026-12-22",
+    "context": "Mathematics",
+    "subjects": [
+      "Mathematics"
+    ],
+    "research_groups": [],
+    "keywords": "Mathematics, Exterior syzygies, exterior algebra, alternating forms, finite geometry, subspace recovery, query complexity, separating systems, error correction",
+    "repository_layout": "current-paper-with-collapsed-history",
+    "description": "Uses binary exterior syzygies to design fixed and adaptive subspace queries, separating exact query counts from bounds that hold only in restricted test families.",
+    "zenodo_record": "https://zenodo.org/records/25532525",
+    "preferred_edition": {
+      "doi": "10.5281/zenodo.25532525",
+      "pdf_url": "https://zenodo.org/api/records/25532525/files/Binary%20exterior%20syzygies%20and%20optimal%20subspace%20queries.pdf/content",
+      "publisher_publication_date": "2026-12-22",
+      "publication_status": "published_on_zenodo",
+      "publisher_url": "https://zenodo.org/records/25532525",
+      "sha256": "e7f2a5fb8ae9ba4dee860829816c21e420ffceef80067805e6dd20dff4ad8326",
+      "pages": 22
+    },
+    "updated_date": "2026-12-22",
+    "scholar_date": "2026/12/22",
+    "reading_edition_label": "Current published edition",
+    "publication_records": [
+      {
+        "title": "Binary exterior syzygies and optimal subspace queries",
+        "concept_doi": "10.5281/zenodo.25532524",
+        "exact_release_doi": "10.5281/zenodo.25532525",
+        "publisher_url": "https://zenodo.org/records/25532525",
+        "publisher_publication_date": "2026-12-22",
+        "metadata_url": "https://zenodo.org/api/records/25532525",
+        "applies_to_edition_sha256": "e7f2a5fb8ae9ba4dee860829816c21e420ffceef80067805e6dd20dff4ad8326",
+        "sha256": "e7f2a5fb8ae9ba4dee860829816c21e420ffceef80067805e6dd20dff4ad8326",
+        "edition_role": "publisher_copy"
+      }
+    ]
+  },
+  {
+    "work_id": "csi:work:dynamical-arithmetic-tensor-geometry-transmission-and-retention-under-deadlines",
+    "title": "Dynamical Arithmetic Tensor Geometry: Transmission and Retention under Deadlines",
+    "doi": "10.5281/zenodo.25531833",
+    "doi_url": "https://doi.org/10.5281/zenodo.25531833",
+    "url": "https://constraintsystemsinstitute.org/papers/dynamical-arithmetic-tensor-geometry-transmission-and-retention-under-deadlines/",
+    "slug": "dynamical-arithmetic-tensor-geometry-transmission-and-retention-under-deadlines",
+    "date": "2026-12-22",
+    "context": "AASC Extensions of Frontier Research",
+    "subjects": [
+      "AASC Extensions of Frontier Research",
+      "Mathematics"
+    ],
+    "research_groups": [
+      "openai-tensor-geometry"
+    ],
+    "keywords": "AASC Extensions of Frontier Research, Mathematics, Dynamical arithmetic tensor geometry, transmission and retention, deadline scheduling, index coding, fixed broadcast audiences, joint success exponent, encoder selection, geodesic coverage",
+    "repository_layout": "current-paper-with-collapsed-history",
+    "description": "Separates the cost of transmitting information from the cost of retaining it under deadlines. Gives exact laws in specified audiences and cycle models, and distinguishes redesign from a schedule compiled in advance.",
+    "zenodo_record": "https://zenodo.org/records/25531834",
+    "preferred_edition": {
+      "doi": "10.5281/zenodo.25531834",
+      "pdf_url": "https://zenodo.org/api/records/25531834/files/Dynamical-Arithmetic-Tensor-Geometry-Transmission-and-Retention-under-Deadlines.pdf/content",
+      "publisher_publication_date": "2026-12-22",
+      "publication_status": "published_on_zenodo",
+      "publisher_url": "https://zenodo.org/records/25531834",
+      "sha256": "2995528bdc8723c9911ff8794452cc91f5d183434632dac593e0f7ba00c3741a",
+      "pages": 63
+    },
+    "updated_date": "2026-12-22",
+    "scholar_date": "2026/12/22",
+    "reading_edition_label": "Current published edition",
+    "publication_records": [
+      {
+        "title": "Dynamical Arithmetic Tensor Geometry: Transmission and Retention under Deadlines",
+        "concept_doi": "10.5281/zenodo.25531833",
+        "exact_release_doi": "10.5281/zenodo.25531834",
+        "publisher_url": "https://zenodo.org/records/25531834",
+        "publisher_publication_date": "2026-12-22",
+        "metadata_url": "https://zenodo.org/api/records/25531834",
+        "applies_to_edition_sha256": "2995528bdc8723c9911ff8794452cc91f5d183434632dac593e0f7ba00c3741a",
+        "sha256": "2995528bdc8723c9911ff8794452cc91f5d183434632dac593e0f7ba00c3741a",
+        "edition_role": "publisher_copy"
+      }
+    ]
+  },
+  {
+    "work_id": "csi:work:local-conversion-of-the-fermion-decohered-toric-code",
+    "title": "Local Conversion of the Fermion-Decohered Toric Code",
+    "doi": "10.5281/zenodo.25531510",
+    "doi_url": "https://doi.org/10.5281/zenodo.25531510",
+    "url": "https://constraintsystemsinstitute.org/papers/local-conversion-of-the-fermion-decohered-toric-code/",
+    "slug": "local-conversion-of-the-fermion-decohered-toric-code",
+    "date": "2026-12-22",
+    "context": "Quantum foundations",
+    "subjects": [
+      "Quantum foundations"
+    ],
+    "research_groups": [],
+    "keywords": "Quantum foundations, Fermion-decohered toric code, mixed-state topological order, local state conversion, recovery radius, syndrome decoding, correlated noise, quantum error correction, arithmetic tensor geometry",
+    "repository_layout": "current-paper-with-collapsed-history",
+    "description": "Bounds the radius required to recover the full state after noise in specified toric-code models, distinguishing whole-state recovery from passing a signed-loop test.",
+    "zenodo_record": "https://zenodo.org/records/25531511",
+    "preferred_edition": {
+      "doi": "10.5281/zenodo.25531511",
+      "pdf_url": "https://zenodo.org/api/records/25531511/files/Local%20Conversion%20of%20the%20Fermion-Decohered%20Toric%20Code.pdf/content",
+      "publisher_publication_date": "2026-12-22",
+      "publication_status": "published_on_zenodo",
+      "publisher_url": "https://zenodo.org/records/25531511",
+      "sha256": "07484272f2225febad61ab13fd159155eae30b1993ede3b9eb15ce5fcca86aa3",
+      "pages": 80
+    },
+    "updated_date": "2026-12-22",
+    "scholar_date": "2026/12/22",
+    "reading_edition_label": "Current published edition",
+    "publication_records": [
+      {
+        "title": "Local Conversion of the Fermion-Decohered Toric Code",
+        "concept_doi": "10.5281/zenodo.25531510",
+        "exact_release_doi": "10.5281/zenodo.25531511",
+        "publisher_url": "https://zenodo.org/records/25531511",
+        "publisher_publication_date": "2026-12-22",
+        "metadata_url": "https://zenodo.org/api/records/25531511",
+        "applies_to_edition_sha256": "07484272f2225febad61ab13fd159155eae30b1993ede3b9eb15ce5fcca86aa3",
+        "sha256": "07484272f2225febad61ab13fd159155eae30b1993ede3b9eb15ce5fcca86aa3",
+        "edition_role": "publisher_copy"
+      }
+    ]
+  },
+  {
+    "work_id": "csi:work:two-signed-loops-in-the-fermion-decohered-toric-code",
+    "title": "Two Signed Loops in the Fermion-Decohered Toric Code",
+    "doi": "10.5281/zenodo.25531186",
+    "doi_url": "https://doi.org/10.5281/zenodo.25531186",
+    "url": "https://constraintsystemsinstitute.org/papers/two-signed-loops-in-the-fermion-decohered-toric-code/",
+    "slug": "two-signed-loops-in-the-fermion-decohered-toric-code",
+    "date": "2026-12-22",
+    "context": "Quantum foundations",
+    "subjects": [
+      "Quantum foundations",
+      "Measurement and entanglement"
+    ],
+    "research_groups": [],
+    "keywords": "Quantum foundations, Measurement and entanglement, Fermion-decohered toric code, mixed-state topological order, signed fermion loops, entanglement certification, local state preparation, spatial recovery, quantum error correction, syndrome decoding",
+    "repository_layout": "current-paper-with-collapsed-history",
+    "description": "Uses two signed loops to distinguish a fermion-decohered toric-code state from a comparison that matches selected subsystem spectra. Bounds what the stated shallow preparations can achieve.",
+    "zenodo_record": "https://zenodo.org/records/25531187",
+    "preferred_edition": {
+      "doi": "10.5281/zenodo.25531187",
+      "pdf_url": "https://zenodo.org/api/records/25531187/files/Two%20signed%20loops%20in%20the%20fermion-decohered%20toric%20code.pdf/content",
+      "publisher_publication_date": "2026-12-22",
+      "publication_status": "published_on_zenodo",
+      "publisher_url": "https://zenodo.org/records/25531187",
+      "sha256": "f540dd4d53478812926e1368f32dc2562fd68a378f7907444c20437ff5da144d",
+      "pages": 20
+    },
+    "updated_date": "2026-12-22",
+    "scholar_date": "2026/12/22",
+    "reading_edition_label": "Current published edition",
+    "publication_records": [
+      {
+        "title": "Two Signed Loops in the Fermion-Decohered Toric Code",
+        "concept_doi": "10.5281/zenodo.25531186",
+        "exact_release_doi": "10.5281/zenodo.25531187",
+        "publisher_url": "https://zenodo.org/records/25531187",
+        "publisher_publication_date": "2026-12-22",
+        "metadata_url": "https://zenodo.org/api/records/25531187",
+        "applies_to_edition_sha256": "f540dd4d53478812926e1368f32dc2562fd68a378f7907444c20437ff5da144d",
+        "sha256": "f540dd4d53478812926e1368f32dc2562fd68a378f7907444c20437ff5da144d",
+        "edition_role": "publisher_copy"
+      }
+    ]
+  },
+  {
+    "work_id": "csi:work:from-signed-rectangles-to-deterministic-protocols",
+    "title": "From Signed Rectangles to Deterministic Protocols",
+    "doi": "10.5281/zenodo.25517084",
+    "doi_url": "https://doi.org/10.5281/zenodo.25517084",
+    "url": "https://constraintsystemsinstitute.org/papers/from-signed-rectangles-to-deterministic-protocols/",
+    "slug": "from-signed-rectangles-to-deterministic-protocols",
+    "date": "2026-12-22",
+    "context": "Mathematics",
+    "subjects": [
+      "Mathematics"
+    ],
+    "research_groups": [],
+    "keywords": "Mathematics, Deterministic communication complexity, signed rectangle rank, common shattering dimension, log-rank conjecture, Boolean matrices, communication protocols, monochromatic partitions, arithmetic tensor geometry",
+    "repository_layout": "current-paper-with-collapsed-history",
+    "description": "Turns signed rectangle representations into deterministic communication protocols using a common shattering dimension. The bounds apply to the supplied representation, not to the general log-rank conjecture.",
+    "zenodo_record": "https://zenodo.org/records/25517085",
+    "preferred_edition": {
+      "doi": "10.5281/zenodo.25517085",
+      "pdf_url": "https://zenodo.org/api/records/25517085/files/From%20Signed%20Rectangles%20to%20Deterministic%20Protocols.pdf/content",
+      "publisher_publication_date": "2026-12-22",
+      "publication_status": "published_on_zenodo",
+      "publisher_url": "https://zenodo.org/records/25517085",
+      "sha256": "a91b49f400d2fe318e855eb592b55eb9aa94e3cf19e6685796701f801864c14c",
+      "pages": 26
+    },
+    "updated_date": "2026-12-22",
+    "scholar_date": "2026/12/22",
+    "reading_edition_label": "Current published edition",
+    "publication_records": [
+      {
+        "title": "From Signed Rectangles to Deterministic Protocols",
+        "concept_doi": "10.5281/zenodo.25517084",
+        "exact_release_doi": "10.5281/zenodo.25517085",
+        "publisher_url": "https://zenodo.org/records/25517085",
+        "publisher_publication_date": "2026-12-22",
+        "metadata_url": "https://zenodo.org/api/records/25517085",
+        "applies_to_edition_sha256": "a91b49f400d2fe318e855eb592b55eb9aa94e3cf19e6685796701f801864c14c",
+        "sha256": "a91b49f400d2fe318e855eb592b55eb9aa94e3cf19e6685796701f801864c14c",
+        "edition_role": "publisher_copy"
+      }
+    ]
+  },
+  {
+    "work_id": "csi:work:mixed-defect-certificates-for-three-commuting-contractions",
+    "title": "Mixed-Defect Certificates for Three Commuting Contractions",
+    "doi": "10.5281/zenodo.25516912",
+    "doi_url": "https://doi.org/10.5281/zenodo.25516912",
+    "url": "https://constraintsystemsinstitute.org/papers/mixed-defect-certificates-for-three-commuting-contractions/",
+    "slug": "mixed-defect-certificates-for-three-commuting-contractions",
+    "date": "2026-12-22",
+    "context": "Mathematics",
+    "subjects": [
+      "Mathematics"
+    ],
+    "research_groups": [],
+    "keywords": "Mathematics, Commuting contractions, von Neumann inequality, tridisc, mixed defects, Schur-Agler norm, Gram matrix domination, positivity certificates, operator theory",
+    "repository_layout": "current-paper-with-collapsed-history",
+    "description": "Develops mixed-defect certificates for polynomials of three commuting contractions and proves sharp bounds in selected classes. A uniform bound for all cyclic sources remains open.",
+    "zenodo_record": "https://zenodo.org/records/25516913",
+    "preferred_edition": {
+      "doi": "10.5281/zenodo.25516913",
+      "pdf_url": "https://zenodo.org/api/records/25516913/files/Mixed-defect%20certificates%20for%20three%20commuting%20contractions.pdf/content",
+      "publisher_publication_date": "2026-12-22",
+      "publication_status": "published_on_zenodo",
+      "publisher_url": "https://zenodo.org/records/25516913",
+      "sha256": "ae0f009c6d2a853f0f5796fc7d91f3c3a1b43f5027211e197bc5b69121647806",
+      "pages": 47
+    },
+    "updated_date": "2026-12-22",
+    "scholar_date": "2026/12/22",
+    "reading_edition_label": "Current published edition",
+    "publication_records": [
+      {
+        "title": "Mixed-Defect Certificates for Three Commuting Contractions",
+        "concept_doi": "10.5281/zenodo.25516912",
+        "exact_release_doi": "10.5281/zenodo.25516913",
+        "publisher_url": "https://zenodo.org/records/25516913",
+        "publisher_publication_date": "2026-12-22",
+        "metadata_url": "https://zenodo.org/api/records/25516913",
+        "applies_to_edition_sha256": "ae0f009c6d2a853f0f5796fc7d91f3c3a1b43f5027211e197bc5b69121647806",
+        "sha256": "ae0f009c6d2a853f0f5796fc7d91f3c3a1b43f5027211e197bc5b69121647806",
+        "edition_role": "publisher_copy"
+      }
+    ]
+  },
+  {
+    "work_id": "csi:work:nine-reads-at-the-optimum",
+    "title": "Nine Reads at the Optimum",
+    "doi": "10.5281/zenodo.25516754",
+    "doi_url": "https://doi.org/10.5281/zenodo.25516754",
+    "url": "https://constraintsystemsinstitute.org/papers/nine-reads-at-the-optimum/",
+    "slug": "nine-reads-at-the-optimum",
+    "date": "2026-12-22",
+    "context": "Mathematics",
+    "subjects": [
+      "Mathematics"
+    ],
+    "research_groups": [],
+    "keywords": "Mathematics, Zero-error query complexity, randomized decision trees, minimax expected cost, hard deadlines, adaptive measurement, public rank data, least favorable distributions, exact certificates",
+    "repository_layout": "current-paper-with-collapsed-history",
+    "description": "In a finite zero-error query game, six reads suffice for correctness, but policies that attain the optimal worst-case expected cost must be allowed nine.",
+    "zenodo_record": "https://zenodo.org/records/25516755",
+    "preferred_edition": {
+      "doi": "10.5281/zenodo.25516755",
+      "pdf_url": "https://zenodo.org/api/records/25516755/files/Nine%20Reads%20at%20the%20Optimum.pdf/content",
+      "publisher_publication_date": "2026-12-22",
+      "publication_status": "published_on_zenodo",
+      "publisher_url": "https://zenodo.org/records/25516755",
+      "sha256": "4a1703b5b252d57720f33d168dc864005b0cf4010401453c8e047b6ec19769d4",
+      "pages": 16
+    },
+    "updated_date": "2026-12-22",
+    "scholar_date": "2026/12/22",
+    "reading_edition_label": "Current published edition",
+    "publication_records": [
+      {
+        "title": "Nine Reads at the Optimum",
+        "concept_doi": "10.5281/zenodo.25516754",
+        "exact_release_doi": "10.5281/zenodo.25516755",
+        "publisher_url": "https://zenodo.org/records/25516755",
+        "publisher_publication_date": "2026-12-22",
+        "metadata_url": "https://zenodo.org/api/records/25516755",
+        "applies_to_edition_sha256": "4a1703b5b252d57720f33d168dc864005b0cf4010401453c8e047b6ec19769d4",
+        "sha256": "4a1703b5b252d57720f33d168dc864005b0cf4010401453c8e047b6ec19769d4",
+        "edition_role": "publisher_copy"
+      }
+    ]
+  },
+  {
+    "work_id": "csi:work:support-rigidity-at-the-upper-quantum-turan-bound",
+    "title": "Support Rigidity at the Upper Quantum Turán Bound",
+    "doi": "10.5281/zenodo.25513468",
+    "doi_url": "https://doi.org/10.5281/zenodo.25513468",
+    "url": "https://constraintsystemsinstitute.org/papers/support-rigidity-at-the-upper-quantum-turan-bound/",
+    "slug": "support-rigidity-at-the-upper-quantum-turan-bound",
+    "date": "2026-12-22",
+    "context": "Quantum foundations",
+    "subjects": [
+      "Quantum foundations",
+      "Mathematics"
+    ],
+    "research_groups": [],
+    "keywords": "Quantum foundations, Mathematics, Quantum Turán numbers, operator systems, quantum cliques, noncommutative graphs, support rigidity, Hermitian annihilators, extremal stability, matrix compression",
+    "repository_layout": "current-paper-with-collapsed-history",
+    "description": "Proves support rigidity at the quantum Turán bound for clique codimension at least two, gives a codimension-one counterexample, and proves a sharp stability result in the first case.",
+    "zenodo_record": "https://zenodo.org/records/25513469",
+    "preferred_edition": {
+      "doi": "10.5281/zenodo.25513469",
+      "pdf_url": "https://zenodo.org/api/records/25513469/files/Support%20rigidity%20at%20the%20upper%20quantum%20Tur%C3%A1n%20bound.pdf/content",
+      "publisher_publication_date": "2026-12-22",
+      "publication_status": "published_on_zenodo",
+      "publisher_url": "https://zenodo.org/records/25513469",
+      "sha256": "9b1b77288c93eac39388bc0a5f3a64d23e22853fef42e96b60dc0d431c4978e0",
+      "pages": 10
+    },
+    "updated_date": "2026-12-22",
+    "scholar_date": "2026/12/22",
+    "reading_edition_label": "Current published edition",
+    "publication_records": [
+      {
+        "title": "Support Rigidity at the Upper Quantum Turán Bound",
+        "concept_doi": "10.5281/zenodo.25513468",
+        "exact_release_doi": "10.5281/zenodo.25513469",
+        "publisher_url": "https://zenodo.org/records/25513469",
+        "publisher_publication_date": "2026-12-22",
+        "metadata_url": "https://zenodo.org/api/records/25513469",
+        "applies_to_edition_sha256": "9b1b77288c93eac39388bc0a5f3a64d23e22853fef42e96b60dc0d431c4978e0",
+        "sha256": "9b1b77288c93eac39388bc0a5f3a64d23e22853fef42e96b60dc0d431c4978e0",
+        "edition_role": "publisher_copy"
+      }
+    ]
+  },
+  {
+    "work_id": "csi:work:steklov-isospectrality-and-the-cost-of-a-boundary-record",
+    "title": "Steklov Isospectrality and the Cost of a Boundary Record",
+    "doi": "10.5281/zenodo.25512252",
+    "doi_url": "https://doi.org/10.5281/zenodo.25512252",
+    "url": "https://constraintsystemsinstitute.org/papers/steklov-isospectrality-and-the-cost-of-a-boundary-record/",
+    "slug": "steklov-isospectrality-and-the-cost-of-a-boundary-record",
+    "date": "2026-12-22",
+    "context": "AASC Extensions of Frontier Research",
+    "subjects": [
+      "AASC Extensions of Frontier Research",
+      "Mathematics"
+    ],
+    "research_groups": [
+      "openai-tensor-geometry"
+    ],
+    "keywords": "AASC Extensions of Frontier Research, Mathematics, Steklov isospectrality, spectral geometry, Dirichlet-to-Neumann operator, boundary measurements, joint records, zero-error coding, side information, curved arithmetic tensor geometry",
+    "repository_layout": "current-paper-with-collapsed-history",
+    "description": "Constructs Steklov-isospectral manifolds with matching boundary collars but different joint boundary records, then uses the difference to separate zero-error storage costs.",
+    "zenodo_record": "https://zenodo.org/records/25512253",
+    "preferred_edition": {
+      "doi": "10.5281/zenodo.25512253",
+      "pdf_url": "https://zenodo.org/api/records/25512253/files/Steklov-Isospectrality-and-the-Cost-of-a-Boundary-Record.pdf/content",
+      "publisher_publication_date": "2026-12-22",
+      "publication_status": "published_on_zenodo",
+      "publisher_url": "https://zenodo.org/records/25512253",
+      "sha256": "8a4160104c80dc12c59e9b7ef1c8c65ec68760ec938158f814f3b0caf94c7e09",
+      "pages": 27
+    },
+    "updated_date": "2026-12-22",
+    "scholar_date": "2026/12/22",
+    "reading_edition_label": "Current published edition",
+    "publication_records": [
+      {
+        "title": "Steklov Isospectrality and the Cost of a Boundary Record",
+        "concept_doi": "10.5281/zenodo.25512252",
+        "exact_release_doi": "10.5281/zenodo.25512253",
+        "publisher_url": "https://zenodo.org/records/25512253",
+        "publisher_publication_date": "2026-12-22",
+        "metadata_url": "https://zenodo.org/api/records/25512253",
+        "applies_to_edition_sha256": "8a4160104c80dc12c59e9b7ef1c8c65ec68760ec938158f814f3b0caf94c7e09",
+        "sha256": "8a4160104c80dc12c59e9b7ef1c8c65ec68760ec938158f814f3b0caf94c7e09",
+        "edition_role": "publisher_copy"
+      }
+    ]
+  },
+  {
+    "work_id": "csi:work:retained-records-and-retrieval-width-in-arithmetic-tensor-geometry",
+    "title": "Retained Records and Retrieval Width in Arithmetic Tensor Geometry",
+    "doi": "10.5281/zenodo.25512113",
+    "doi_url": "https://doi.org/10.5281/zenodo.25512113",
+    "url": "https://constraintsystemsinstitute.org/papers/retained-records-and-retrieval-width-in-arithmetic-tensor-geometry/",
+    "slug": "retained-records-and-retrieval-width-in-arithmetic-tensor-geometry",
+    "date": "2026-12-22",
+    "context": "AASC Extensions of Frontier Research",
+    "subjects": [
+      "AASC Extensions of Frontier Research",
+      "Mathematics"
+    ],
+    "research_groups": [
+      "openai-tensor-geometry"
+    ],
+    "keywords": "AASC Extensions of Frontier Research, Mathematics, Arithmetic tensor geometry, retained records, retrieval width, zero-error side information, graph coloring, matrix factorization, modular correction, finite-precision retrieval",
+    "repository_layout": "current-paper-with-collapsed-history",
+    "description": "Separates storage size from retrieval width when the same retained symbol must support two later lookups. Equal single-deadline tradeoffs need not give equal joint costs.",
+    "zenodo_record": "https://zenodo.org/records/25512114",
+    "preferred_edition": {
+      "doi": "10.5281/zenodo.25512114",
+      "pdf_url": "https://zenodo.org/api/records/25512114/files/Retained-Records-and-Retrieval-Width-in-Arithmetic-Tensor-Geometry.pdf/content",
+      "publisher_publication_date": "2026-12-22",
+      "publication_status": "published_on_zenodo",
+      "publisher_url": "https://zenodo.org/records/25512114",
+      "sha256": "e13369a433ba35de2abdf4af2a13c3231ab789370be9f0bd63e017ef30923474",
+      "pages": 24
+    },
+    "updated_date": "2026-12-22",
+    "scholar_date": "2026/12/22",
+    "reading_edition_label": "Current published edition",
+    "publication_records": [
+      {
+        "title": "Retained Records and Retrieval Width in Arithmetic Tensor Geometry",
+        "concept_doi": "10.5281/zenodo.25512113",
+        "exact_release_doi": "10.5281/zenodo.25512114",
+        "publisher_url": "https://zenodo.org/records/25512114",
+        "publisher_publication_date": "2026-12-22",
+        "metadata_url": "https://zenodo.org/api/records/25512114",
+        "applies_to_edition_sha256": "e13369a433ba35de2abdf4af2a13c3231ab789370be9f0bd63e017ef30923474",
+        "sha256": "e13369a433ba35de2abdf4af2a13c3231ab789370be9f0bd63e017ef30923474",
+        "edition_role": "publisher_copy"
+      }
+    ]
+  },
+  {
+    "work_id": "csi:work:finite-precision-recovery-of-divisor-classes",
+    "title": "Finite-Precision Recovery of Divisor Classes",
+    "doi": "10.5281/zenodo.25511936",
+    "doi_url": "https://doi.org/10.5281/zenodo.25511936",
+    "url": "https://constraintsystemsinstitute.org/papers/finite-precision-recovery-of-divisor-classes/",
+    "slug": "finite-precision-recovery-of-divisor-classes",
+    "date": "2026-12-22",
+    "context": "Mathematics",
+    "subjects": [
+      "Mathematics"
+    ],
+    "research_groups": [],
+    "keywords": "Mathematics, Divisor classes, Frobenius invariance, elliptic surfaces, Tate modules, Brauer groups, finite-precision recovery, filtered modules, integral isometries",
+    "repository_layout": "current-paper-with-collapsed-history",
+    "description": "Separates integral generation, invariant lifting, and joint finite-precision recovery for a fixed list of divisor classes.",
+    "zenodo_record": "https://zenodo.org/records/25511937",
+    "preferred_edition": {
+      "doi": "10.5281/zenodo.25511937",
+      "pdf_url": "https://zenodo.org/api/records/25511937/files/Finite-Precision-Recovery-of-Divisor-Classes.pdf/content",
+      "publisher_publication_date": "2026-12-22",
+      "publication_status": "published_on_zenodo",
+      "publisher_url": "https://zenodo.org/records/25511937",
+      "sha256": "2f2acf8e3cb50229dc1b261cdecc5a6e4ea5af4c9ca710ab554345a26aa725d2",
+      "pages": 32
+    },
+    "updated_date": "2026-12-22",
+    "scholar_date": "2026/12/22",
+    "reading_edition_label": "Current published edition",
+    "publication_records": [
+      {
+        "title": "Finite-Precision Recovery of Divisor Classes",
+        "concept_doi": "10.5281/zenodo.25511936",
+        "exact_release_doi": "10.5281/zenodo.25511937",
+        "publisher_url": "https://zenodo.org/records/25511937",
+        "publisher_publication_date": "2026-12-22",
+        "metadata_url": "https://zenodo.org/api/records/25511937",
+        "applies_to_edition_sha256": "2f2acf8e3cb50229dc1b261cdecc5a6e4ea5af4c9ca710ab554345a26aa725d2",
+        "sha256": "2f2acf8e3cb50229dc1b261cdecc5a6e4ea5af4c9ca710ab554345a26aa725d2",
         "edition_role": "publisher_copy"
       }
     ]
