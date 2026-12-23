@@ -2,7 +2,7 @@
 
 > Source access for Amos Jay Maley's research manuscripts: exact PDF editions, a bounded foundational reading guide, and catalogue metadata.
 
-The catalogue currently contains 299 canonical work records; records are not PDF editions. Individual versioned PDFs are authoritative manuscript text. Markdown summaries and guides are attributed reading aids, not full manuscript conversions or independent proof verification.
+The catalogue currently contains 300 canonical work records; records are not PDF editions. Individual versioned PDFs are authoritative manuscript text. Markdown summaries and guides are attributed reading aids, not full manuscript conversions or independent proof verification.
 
 The foundational direction argued in the manuscripts is non-degenerate determinate construction -> necessary Kernel -> Admissibility, Standing, Reference and Irreversibility ([kernel: Proposition 2.4; Theorem 3.1 / Theorem 3.6, PDF pp. 14-27; exact DOI 10.5281/zenodo.22968658](https://constraintsystemsinstitute.org/manuscripts/kernel/sha256-4e1bafc4844d90ca7ba5268d1b6b5ee21bf92f082a2a61b4eea039faed0c037e/manuscript.pdf#page=14)). These roles concern qualification, role warrant, identity/original incidence and retained constraint history. Do not turn this into a blanket global uniqueness claim over other research.
 
@@ -35,8 +35,9 @@ Logical dependency, local reconstruction, projection and certificate assembly ha
 
 ## Recent public Zenodo releases
 
-214 public paper releases across 151 works, 2026-08-12 through 2026-12-23 (publication dates), inclusive. The date window only limits this list; older papers remain in the full catalogue. [Machine-readable release list](https://constraintsystemsinstitute.org/data/public-zenodo-window.json). [Arithmetic Tensor Geometry collection](https://constraintsystemsinstitute.org/research-extensions/#atg-dynamics-curvature). The latest in-window release for each work is listed below. See the expanded guide or the machine-readable list for all exact editions.
+215 public paper releases across 151 works, 2026-08-12 through 2026-12-23 (publication dates), inclusive. The date window only limits this list; older papers remain in the full catalogue. [Machine-readable release list](https://constraintsystemsinstitute.org/data/public-zenodo-window.json). [Arithmetic Tensor Geometry collection](https://constraintsystemsinstitute.org/research-extensions/#atg-dynamics-curvature). The latest in-window release for each work is listed below. See the expanded guide or the machine-readable list for all exact editions.
 
+- [Extremal Binary Qubit Measurements: Rigidity, Thresholds, and Cut Certificates](https://constraintsystemsinstitute.org/papers/extremal-binary-qubit-measurements/) (2026-12-23): [10.5281/zenodo.25574378](https://zenodo.org/records/25574378).
 - [Frobenius data, adelic gaps and the 4- and 8-ranks of quadratic class groups](https://constraintsystemsinstitute.org/papers/frobenius-data-adelic-gaps-and-the-4-and-8-ranks-of-quadratic-class-groups/) (2026-12-23): [10.5281/zenodo.25551275](https://zenodo.org/records/25551275).
 - [Minimax reconstruction of directional backgrounds from signed forces](https://constraintsystemsinstitute.org/papers/minimax-reconstruction-of-directional-backgrounds-from-signed-forces/) (2026-12-23): [10.5281/zenodo.25551175](https://zenodo.org/records/25551175).
 - [Universal Preparation for a Binary Qubit Ensemble](https://constraintsystemsinstitute.org/papers/universal-preparation-for-a-binary-qubit-ensemble/) (2026-12-23): [10.5281/zenodo.25551058](https://zenodo.org/records/25551058).

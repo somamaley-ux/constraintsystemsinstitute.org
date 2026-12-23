@@ -12230,5 +12230,50 @@
         "edition_role": "publisher_copy"
       }
     ]
+  },
+  {
+    "work_id": "csi:work:extremal-binary-qubit-measurements",
+    "title": "Extremal Binary Qubit Measurements: Rigidity, Thresholds, and Cut Certificates",
+    "doi": "10.5281/zenodo.25574377",
+    "doi_url": "https://doi.org/10.5281/zenodo.25574377",
+    "url": "https://constraintsystemsinstitute.org/papers/extremal-binary-qubit-measurements/",
+    "slug": "extremal-binary-qubit-measurements",
+    "date": "2026-12-23",
+    "context": "Quantum foundations",
+    "subjects": [
+      "Quantum foundations",
+      "Measurement and entanglement",
+      "AASC Extensions of Frontier Research"
+    ],
+    "research_groups": [],
+    "keywords": "Quantum foundations, Measurement and entanglement, AASC Extensions of Frontier Research, Joint measurability, measurement incompatibility, binary qubit measurements, white-noise thresholds, cut polytopes, Gram matrices, rigidity, sparse certificates",
+    "repository_layout": "current-paper-with-collapsed-history",
+    "description": "Determines the exact white-noise compatibility threshold for five binary qubit measurements, proves uniqueness and stability at the known six-setting threshold, and narrows the open seven-setting optimum to 102 contact classes that could contain a better maximizer.",
+    "zenodo_record": "https://zenodo.org/records/25574378",
+    "preferred_edition": {
+      "doi": "10.5281/zenodo.25574378",
+      "pdf_url": "https://zenodo.org/records/25574378/files/Extremal%20Binary%20Qubit%20Measurements%20Rigidity%2C%20Thresholds%2C%20and%20Cut%20Certificates.pdf?download=1",
+      "publisher_publication_date": "2026-12-23",
+      "publication_status": "published_on_zenodo",
+      "publisher_url": "https://zenodo.org/records/25574378",
+      "sha256": "d8e18c21f558fa18a88f75d4aafb62602f2c019f1c9e6d237254e7570a9a2193",
+      "pages": 91
+    },
+    "updated_date": "2026-12-23",
+    "scholar_date": "2026/12/23",
+    "reading_edition_label": "Current published edition",
+    "publication_records": [
+      {
+        "title": "Extremal Binary Qubit Measurements: Rigidity, Thresholds, and Cut Certificates",
+        "concept_doi": "10.5281/zenodo.25574377",
+        "exact_release_doi": "10.5281/zenodo.25574378",
+        "publisher_url": "https://zenodo.org/records/25574378",
+        "publisher_publication_date": "2026-12-23",
+        "metadata_url": "https://api.datacite.org/dois/10.5281/zenodo.25574378",
+        "applies_to_edition_sha256": "d8e18c21f558fa18a88f75d4aafb62602f2c019f1c9e6d237254e7570a9a2193",
+        "sha256": "d8e18c21f558fa18a88f75d4aafb62602f2c019f1c9e6d237254e7570a9a2193",
+        "edition_role": "publisher_copy"
+      }
+    ]
   }
 ]

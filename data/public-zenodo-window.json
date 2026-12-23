@@ -6,6 +6,19 @@
   "record_scope": "Public Zenodo paper releases in the publication-date window. Software and other related releases are separate. New records verified through public exact-version DOI metadata link to the publisher; no local PDF is implied.",
   "releases": [
     {
+      "title": "Extremal Binary Qubit Measurements: Rigidity, Thresholds, and Cut Certificates",
+      "work_title": "Extremal Binary Qubit Measurements: Rigidity, Thresholds, and Cut Certificates",
+      "work_url": "https://constraintsystemsinstitute.org/papers/extremal-binary-qubit-measurements/",
+      "work_doi": "10.5281/zenodo.25574377",
+      "exact_release_doi": "10.5281/zenodo.25574378",
+      "publisher_url": "https://zenodo.org/records/25574378",
+      "publisher_publication_date": "2026-12-23",
+      "pdf_url": "https://zenodo.org/records/25574378/files/Extremal%20Binary%20Qubit%20Measurements%20Rigidity%2C%20Thresholds%2C%20and%20Cut%20Certificates.pdf?download=1",
+      "pages": 91,
+      "sha256": "d8e18c21f558fa18a88f75d4aafb62602f2c019f1c9e6d237254e7570a9a2193",
+      "metadata_source": "Zenodo public record and checksum-verified exact PDF against the displayed publisher MD5"
+    },
+    {
       "title": "Frobenius data, adelic gaps and the 4- and 8-ranks of quadratic class groups",
       "work_title": "Frobenius data, adelic gaps and the 4- and 8-ranks of quadratic class groups",
       "work_url": "https://constraintsystemsinstitute.org/papers/frobenius-data-adelic-gaps-and-the-4-and-8-ranks-of-quadratic-class-groups/",

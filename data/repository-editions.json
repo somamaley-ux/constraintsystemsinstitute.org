@@ -5885,6 +5885,21 @@
       "publisher_url": "https://zenodo.org/records/25550769",
       "verification": "Public exact release PDF, cover and publisher checksum checked; not a proof audit.",
       "conversion": "Catalogue summary and external exact-release PDF."
+    },
+    {
+      "work_doi": "10.5281/zenodo.25574377",
+      "exact_release_doi": "10.5281/zenodo.25574378",
+      "title": "Extremal Binary Qubit Measurements: Rigidity, Thresholds, and Cut Certificates",
+      "publisher_publication_date": "2026-12-23",
+      "publisher_version": "v1",
+      "sha256": "d8e18c21f558fa18a88f75d4aafb62602f2c019f1c9e6d237254e7570a9a2193",
+      "bytes": 962455,
+      "pages": 91,
+      "pdf_url": "https://zenodo.org/records/25574378/files/Extremal%20Binary%20Qubit%20Measurements%20Rigidity%2C%20Thresholds%2C%20and%20Cut%20Certificates.pdf?download=1",
+      "canonical_work_url": "https://constraintsystemsinstitute.org/papers/extremal-binary-qubit-measurements/",
+      "publisher_url": "https://zenodo.org/records/25574378",
+      "verification": "Public exact release PDF matched the publisher checksum; not a proof audit.",
+      "conversion": "Catalogue summary and external exact-release PDF."
     }
   ],
   "cited_editions": [
@@ -6430,7 +6445,7 @@
       "conversion": "Repository reading summary; no full-text HTML conversion."
     }
   ],
-  "updated_utc": "2026-12-23T04:21:55Z",
+  "updated_utc": "2026-12-23T16:31:01Z",
   "preferred_reading_editions": {
     "10.5281/zenodo.20039309": "3aa37d699c266fd5a4cdc2a806c67ec162ae5066b4a9d38e5c3e2275bbbb9ea6",
     "10.5281/zenodo.20129504": "e225d6fb90b476980f246fbbd12b1406397da1c712c63d3989a282009e619de5",
@@ -6696,6 +6711,7 @@
     "10.5281/zenodo.25551174": "d91141648fd9b9e36c7f4df4f73eb5bb09209070621909d2b1affbaba897ab91",
     "10.5281/zenodo.25551057": "b13ce30b8033751f0edac7206bf100fab707697c6f5b06fa961f0237b263e4cb",
     "10.5281/zenodo.25550921": "98a92e8164dd1e2053300db8fab7b2cd7d3d9038a41d5e769f27a4745b293441",
-    "10.5281/zenodo.25550768": "cadb782917ee6f529799a28a9b3e6ee7ad42760ec6223a086d52cf79fd882931"
+    "10.5281/zenodo.25550768": "cadb782917ee6f529799a28a9b3e6ee7ad42760ec6223a086d52cf79fd882931",
+    "10.5281/zenodo.25574377": "d8e18c21f558fa18a88f75d4aafb62602f2c019f1c9e6d237254e7570a9a2193"
   }
 }

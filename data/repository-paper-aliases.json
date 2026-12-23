@@ -2566,5 +2566,15 @@
     "url": "/papers/dimension-witnesses-from-two-orders-of-three-projective-tests/",
     "work_doi": "10.5281/zenodo.25550768",
     "title": "Dimension witnesses from two orders of three projective tests"
+  },
+  "10.5281/zenodo.25574377": {
+    "url": "/papers/extremal-binary-qubit-measurements/",
+    "work_doi": "10.5281/zenodo.25574377",
+    "title": "Extremal Binary Qubit Measurements: Rigidity, Thresholds, and Cut Certificates"
+  },
+  "10.5281/zenodo.25574378": {
+    "url": "/papers/extremal-binary-qubit-measurements/",
+    "work_doi": "10.5281/zenodo.25574377",
+    "title": "Extremal Binary Qubit Measurements: Rigidity, Thresholds, and Cut Certificates"
   }
 }
