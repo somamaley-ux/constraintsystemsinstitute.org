@@ -2576,5 +2576,55 @@
     "url": "/papers/extremal-binary-qubit-measurements/",
     "work_doi": "10.5281/zenodo.25574377",
     "title": "Extremal Binary Qubit Measurements: Rigidity, Thresholds, and Cut Certificates"
+  },
+  "10.5281/zenodo.25624588": {
+    "url": "/papers/one-draw-per-unhit-range/",
+    "work_doi": "10.5281/zenodo.25624588",
+    "title": "One Draw per Unhit Range: Shallow-Cell Bounds for Adaptive ε-Net Sampling"
+  },
+  "10.5281/zenodo.25624589": {
+    "url": "/papers/one-draw-per-unhit-range/",
+    "work_doi": "10.5281/zenodo.25624588",
+    "title": "One Draw per Unhit Range: Shallow-Cell Bounds for Adaptive ε-Net Sampling"
+  },
+  "10.5281/zenodo.25624411": {
+    "url": "/papers/strong-epsilon-nets-for-balls-tangent-to-a-line/",
+    "work_doi": "10.5281/zenodo.25624411",
+    "title": "Strong ε-Nets for Balls Tangent to a Line at Bounded Coordinate Precision"
+  },
+  "10.5281/zenodo.25624412": {
+    "url": "/papers/strong-epsilon-nets-for-balls-tangent-to-a-line/",
+    "work_doi": "10.5281/zenodo.25624411",
+    "title": "Strong ε-Nets for Balls Tangent to a Line at Bounded Coordinate Precision"
+  },
+  "10.5281/zenodo.25624257": {
+    "url": "/papers/sharp-coordinate-bounds-for-a-dyadic-table-of-balls/",
+    "work_doi": "10.5281/zenodo.25624257",
+    "title": "Sharp Coordinate Bounds for a Dyadic Table of Balls Tangent to a Line"
+  },
+  "10.5281/zenodo.25624258": {
+    "url": "/papers/sharp-coordinate-bounds-for-a-dyadic-table-of-balls/",
+    "work_doi": "10.5281/zenodo.25624257",
+    "title": "Sharp Coordinate Bounds for a Dyadic Table of Balls Tangent to a Line"
+  },
+  "10.5281/zenodo.25592208": {
+    "url": "/papers/quadratic-locality-in-spin-one-decays/",
+    "work_doi": "10.5281/zenodo.25592208",
+    "title": "Quadratic locality in spin-one decays with signed angular correlations"
+  },
+  "10.5281/zenodo.25592209": {
+    "url": "/papers/quadratic-locality-in-spin-one-decays/",
+    "work_doi": "10.5281/zenodo.25592208",
+    "title": "Quadratic locality in spin-one decays with signed angular correlations"
+  },
+  "10.5281/zenodo.25591958": {
+    "url": "/papers/two-trials-certify-a-binary-recorder/",
+    "work_doi": "10.5281/zenodo.25591958",
+    "title": "Two Trials Certify a Binary Recorder, but No Uniform Horizon Certifies Three Reports"
+  },
+  "10.5281/zenodo.25591959": {
+    "url": "/papers/two-trials-certify-a-binary-recorder/",
+    "work_doi": "10.5281/zenodo.25591958",
+    "title": "Two Trials Certify a Binary Recorder, but No Uniform Horizon Certifies Three Reports"
   }
 }

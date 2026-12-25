@@ -12275,5 +12275,200 @@
         "edition_role": "publisher_copy"
       }
     ]
+  },
+  {
+    "work_id": "csi:work:one-draw-per-unhit-range",
+    "title": "One Draw per Unhit Range: Shallow-Cell Bounds for Adaptive ε-Net Sampling",
+    "doi": "10.5281/zenodo.25624588",
+    "doi_url": "https://doi.org/10.5281/zenodo.25624588",
+    "url": "https://constraintsystemsinstitute.org/papers/one-draw-per-unhit-range/",
+    "slug": "one-draw-per-unhit-range",
+    "date": "2026-12-25",
+    "updated_date": "2026-12-25",
+    "scholar_date": "2026/12/25",
+    "context": "Mathematics",
+    "description": "An adaptive sampling rule starts empty and takes one weighted draw from each unhit range. The paper proves expected-size and exponential-tail bounds and applies them to fractional hitting sets and balls tangent to a line.",
+    "keywords": "Strong epsilon-nets, adaptive sampling, shallow-cell complexity, weighted range spaces, VC dimension, randomized algorithms, fractional hitting sets, geometric hitting sets, Poisson sampling, martingale concentration, shallow packing, nonanticipating processes, arithmetic tensor geometry, retained records, coordinate precision, computational geometry",
+    "subjects": [
+      "Mathematics",
+      "AASC Extensions of Frontier Research"
+    ],
+    "research_groups": [],
+    "repository_layout": "current-paper-with-collapsed-history",
+    "zenodo_record": "https://zenodo.org/records/25624589",
+    "preferred_edition": {
+      "doi": "10.5281/zenodo.25624589",
+      "publisher_publication_date": "2026-12-25",
+      "publication_status": "published_on_zenodo",
+      "publisher_url": "https://zenodo.org/records/25624589"
+    },
+    "reading_edition_label": "Current published edition",
+    "publication_records": [
+      {
+        "title": "One Draw per Unhit Range: Shallow-Cell Bounds for Adaptive ε-Net Sampling",
+        "concept_doi": "10.5281/zenodo.25624588",
+        "exact_release_doi": "10.5281/zenodo.25624589",
+        "publisher_url": "https://zenodo.org/records/25624589",
+        "publisher_publication_date": "2026-12-25",
+        "metadata_url": "https://api.datacite.org/dois/10.5281/zenodo.25624589",
+        "edition_role": "publisher_record"
+      }
+    ]
+  },
+  {
+    "work_id": "csi:work:strong-epsilon-nets-for-balls-tangent-to-a-line",
+    "title": "Strong ε-Nets for Balls Tangent to a Line at Bounded Coordinate Precision",
+    "doi": "10.5281/zenodo.25624411",
+    "doi_url": "https://doi.org/10.5281/zenodo.25624411",
+    "url": "https://constraintsystemsinstitute.org/papers/strong-epsilon-nets-for-balls-tangent-to-a-line/",
+    "slug": "strong-epsilon-nets-for-balls-tangent-to-a-line",
+    "date": "2026-12-25",
+    "updated_date": "2026-12-25",
+    "scholar_date": "2026/12/25",
+    "context": "Mathematics",
+    "description": "Establishes a sharp worst-case trade-off between rational coordinate precision and strong ε-net size for equal-radius balls tangent to one line. The upper bound applies to all incidence tables and can charge either sites or centers.",
+    "keywords": "Strong epsilon-nets, discrete geometry, computational geometry, coordinate precision, geometric incidence systems, extremal geometry, tangent balls, shallow-cell complexity, rational coordinate complexity, distance spread, arithmetic tensor geometry, retrieval width, rounded observations, real algebraic geometry, geometric robustness",
+    "subjects": [
+      "Mathematics",
+      "AASC Extensions of Frontier Research"
+    ],
+    "research_groups": [],
+    "repository_layout": "current-paper-with-collapsed-history",
+    "zenodo_record": "https://zenodo.org/records/25624412",
+    "preferred_edition": {
+      "doi": "10.5281/zenodo.25624412",
+      "publisher_publication_date": "2026-12-25",
+      "publication_status": "published_on_zenodo",
+      "publisher_url": "https://zenodo.org/records/25624412"
+    },
+    "reading_edition_label": "Current published edition",
+    "publication_records": [
+      {
+        "title": "Strong ε-Nets for Balls Tangent to a Line at Bounded Coordinate Precision",
+        "concept_doi": "10.5281/zenodo.25624411",
+        "exact_release_doi": "10.5281/zenodo.25624412",
+        "publisher_url": "https://zenodo.org/records/25624412",
+        "publisher_publication_date": "2026-12-25",
+        "metadata_url": "https://api.datacite.org/dois/10.5281/zenodo.25624412",
+        "edition_role": "publisher_record"
+      }
+    ]
+  },
+  {
+    "work_id": "csi:work:sharp-coordinate-bounds-for-a-dyadic-table-of-balls",
+    "title": "Sharp Coordinate Bounds for a Dyadic Table of Balls Tangent to a Line",
+    "doi": "10.5281/zenodo.25624257",
+    "doi_url": "https://doi.org/10.5281/zenodo.25624257",
+    "url": "https://constraintsystemsinstitute.org/papers/sharp-coordinate-bounds-for-a-dyadic-table-of-balls/",
+    "slug": "sharp-coordinate-bounds-for-a-dyadic-table-of-balls",
+    "date": "2026-12-25",
+    "updated_date": "2026-12-25",
+    "scholar_date": "2026/12/25",
+    "context": "Mathematics",
+    "description": "Establishes matching quadratic-logarithmic precision bounds for a prescribed dyadic incidence table realized by equal-radius balls tangent to a common line.",
+    "keywords": "Strong epsilon-nets, discrete geometry, computational geometry, rational coordinate complexity, geometric incidence systems, tangent balls, dyadic rectangles, arithmetic tensor geometry, information-theoretic lower bounds, geometric representation, signed margins, hitting sets, Davenport-Schinzel sequences",
+    "subjects": [
+      "Mathematics",
+      "AASC Extensions of Frontier Research"
+    ],
+    "research_groups": [],
+    "repository_layout": "current-paper-with-collapsed-history",
+    "zenodo_record": "https://zenodo.org/records/25624258",
+    "preferred_edition": {
+      "doi": "10.5281/zenodo.25624258",
+      "publisher_publication_date": "2026-12-25",
+      "publication_status": "published_on_zenodo",
+      "publisher_url": "https://zenodo.org/records/25624258"
+    },
+    "reading_edition_label": "Current published edition",
+    "publication_records": [
+      {
+        "title": "Sharp Coordinate Bounds for a Dyadic Table of Balls Tangent to a Line",
+        "concept_doi": "10.5281/zenodo.25624257",
+        "exact_release_doi": "10.5281/zenodo.25624258",
+        "publisher_url": "https://zenodo.org/records/25624258",
+        "publisher_publication_date": "2026-12-25",
+        "metadata_url": "https://api.datacite.org/dois/10.5281/zenodo.25624258",
+        "edition_role": "publisher_record"
+      }
+    ]
+  },
+  {
+    "work_id": "csi:work:quadratic-locality-in-spin-one-decays",
+    "title": "Quadratic locality in spin-one decays with signed angular correlations",
+    "doi": "10.5281/zenodo.25592208",
+    "doi_url": "https://doi.org/10.5281/zenodo.25592208",
+    "url": "https://constraintsystemsinstitute.org/papers/quadratic-locality-in-spin-one-decays/",
+    "slug": "quadratic-locality-in-spin-one-decays",
+    "date": "2026-12-24",
+    "updated_date": "2026-12-24",
+    "scholar_date": "2026/12/24",
+    "context": "Measurement and entanglement",
+    "description": "Characterizes quadratic decay locality from signed angular correlations in specified spin-one families and shows why charge-blind records can miss changes in the locality verdict. The experimental discussion is theoretical.",
+    "keywords": "Spin-one decays, quadratic decay-local models, signed angular correlations, spin tomography, dipole correlations, analyzing powers, collider quantum information, detector acceptance",
+    "subjects": [
+      "Measurement and entanglement",
+      "AASC Extensions of Frontier Research"
+    ],
+    "research_groups": [],
+    "repository_layout": "current-paper-with-collapsed-history",
+    "zenodo_record": "https://zenodo.org/records/25592209",
+    "preferred_edition": {
+      "doi": "10.5281/zenodo.25592209",
+      "publisher_publication_date": "2026-12-24",
+      "publication_status": "published_on_zenodo",
+      "publisher_url": "https://zenodo.org/records/25592209"
+    },
+    "reading_edition_label": "Current published edition",
+    "publication_records": [
+      {
+        "title": "Quadratic locality in spin-one decays with signed angular correlations",
+        "concept_doi": "10.5281/zenodo.25592208",
+        "exact_release_doi": "10.5281/zenodo.25592209",
+        "publisher_url": "https://zenodo.org/records/25592209",
+        "publisher_publication_date": "2026-12-24",
+        "metadata_url": "https://api.datacite.org/dois/10.5281/zenodo.25592209",
+        "edition_role": "publisher_record"
+      }
+    ]
+  },
+  {
+    "work_id": "csi:work:two-trials-certify-a-binary-recorder",
+    "title": "Two Trials Certify a Binary Recorder, but No Uniform Horizon Certifies Three Reports",
+    "doi": "10.5281/zenodo.25591958",
+    "doi_url": "https://doi.org/10.5281/zenodo.25591958",
+    "url": "https://constraintsystemsinstitute.org/papers/two-trials-certify-a-binary-recorder/",
+    "slug": "two-trials-certify-a-binary-recorder",
+    "date": "2026-12-24",
+    "updated_date": "2026-12-24",
+    "scholar_date": "2026/12/24",
+    "context": "Mathematics",
+    "description": "Shows that two trials certify a binary statistical recorder under the stated hypotheses, while no uniform finite trial horizon provides the analogous guarantee for three reports.",
+    "keywords": "Hypothesis testing, statistical power, comparison of experiments, quantization, adaptive composite nulls, binary recorders, finite certification, retrieval width",
+    "subjects": [
+      "Mathematics",
+      "AASC Extensions of Frontier Research"
+    ],
+    "research_groups": [],
+    "repository_layout": "current-paper-with-collapsed-history",
+    "zenodo_record": "https://zenodo.org/records/25591959",
+    "preferred_edition": {
+      "doi": "10.5281/zenodo.25591959",
+      "publisher_publication_date": "2026-12-24",
+      "publication_status": "published_on_zenodo",
+      "publisher_url": "https://zenodo.org/records/25591959"
+    },
+    "reading_edition_label": "Current published edition",
+    "publication_records": [
+      {
+        "title": "Two Trials Certify a Binary Recorder, but No Uniform Horizon Certifies Three Reports",
+        "concept_doi": "10.5281/zenodo.25591958",
+        "exact_release_doi": "10.5281/zenodo.25591959",
+        "publisher_url": "https://zenodo.org/records/25591959",
+        "publisher_publication_date": "2026-12-24",
+        "metadata_url": "https://api.datacite.org/dois/10.5281/zenodo.25591959",
+        "edition_role": "publisher_record"
+      }
+    ]
   }
 ]
