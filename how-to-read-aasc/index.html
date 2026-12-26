@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How to Read AASC: A Guide for Physicists | Constraint Systems Institute</title>
+  <meta name="description" content="A physicist’s introduction to Admissibility and Standing Constraint: gauge analogy, the four kernel roles, and the boundary between structural results and physical laws.">
+  <link rel="canonical" href="https://constraintsystemsinstitute.org/how-to-read-aasc/">
+  <link rel="stylesheet" href="/manuscripts/reader.css">
+  <link rel="stylesheet" href="/assets/site-quality.css">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Constraint Systems Institute">
+  <meta property="og:title" content="How to Read AASC: A Guide for Physicists">
+  <meta property="og:description" content="A physicist’s introduction to Admissibility and Standing Constraint: gauge analogy, the four kernel roles, and the boundary between structural results and physical laws.">
+  <meta property="og:url" content="https://constraintsystemsinstitute.org/how-to-read-aasc/">
+  <meta property="og:image" content="https://constraintsystemsinstitute.org/assets/social/site.jpg">
+</head>
+<body>
+  <a class="site-skip-link skip" href="#main">Skip to content</a>
+  <header>
+    <nav aria-label="Main navigation">
+      <a href="/">Constraint Systems Institute</a>
+      <a href="/manuscripts/guide/">Formalism and dependencies</a>
+      <a href="/papers/">Papers</a>
+    </nav>
+  </header>
+  <main id="main" tabindex="-1">
+    <article aria-labelledby="guide-title">
+      <p class="eyebrow">Reading guide · Theoretical physics</p>
+      <h1 id="guide-title">How to Read AASC: A Guide for Physicists</h1>
+      <p>Gauge theory and constrained Hamiltonian mechanics distinguish two questions that are easy to conflate: which configurations satisfy the constraints, and which descriptions represent the same physical configuration? Admissibility and Standing Constraint (AASC) takes that distinction as a starting point. Its claim is that a version of this bookkeeping is needed before a metric, manifold or Hilbert space is supplied.</p>
+      <p class="notice"><strong>Governance before optimization.</strong> First decide which descriptions and continuations are allowed, what they must agree on, and what they must preserve. Only then compare dynamics or costs. Dirac–Bergmann theory is a useful analogy for that order of questions, not a claim that AASC is a gauge theory or a BRST construction.</p>
+      <nav class="buttons" aria-label="On this page">
+        <a class="button" href="#kernel">The four roles</a>
+        <a class="button" href="#example">Worked example</a>
+        <a class="button" href="#reading">Where to start reading</a>
+      </nav>
+
+      <section aria-labelledby="kernel">
+        <h2 id="kernel">The four roles of the kernel</h2>
+        <dl>
+          <dt>Reference (Ref): What are we still describing?</dt>
+          <dd>Reference tracks what remains the same across allowed redescriptions. Gauge invariance is a familiar analogue. AASC’s AMetric boundary is not a gauge choice; it is the level at which metric comparison is not yet licensed. In formal language, invariance under a specified equivalence is an example of how answers can depend on the thing described rather than on a representative.</dd>
+          <dt>Standing (St): Is this description qualified for this use?</dt>
+          <dd>A Hamiltonian constraint surface is a useful starting analogy, but standing qualifies a specific use in a specific setting. A formal operator expression, for example, does not by itself specify a self-adjoint operator or its domain. Having a representation and being entitled to draw a particular conclusion from it are different things.</dd>
+          <dt>Admissibility (Adm): Can the requirements be met together?</dt>
+          <dd>The structural question is whether there is one joint witness, not whether each requirement can be met separately. Consistency of the constraints is the analogue; closure of a first-class Poisson algebra is a particular mechanism in an already specified Hamiltonian setting, not the definition of admissibility.</dd>
+          <dt>Irreversibility (Irr): What must later descriptions preserve?</dt>
+          <dd>Once an occurrence has been fixed and has standing, a later admitted continuation cannot treat it as if it did not occur. A persistent record is a closer analogue than a well-posed Cauchy problem, which can also describe reversible evolution. This role does not posit dissipative dynamics or identify record fixation with decoherence.</dd>
+        </dl>
+      </section>
+
+      <section aria-labelledby="example">
+        <h2 id="example">Worked example: a change of description is not a change of record</h2>
+        <p>On a local Maxwell patch, replacing a potential <var>A</var> by <var>A</var> + d<var>λ</var> leaves the field strength <var>F</var> = d<var>A</var> unchanged. But take a proposed vacuum field on Minkowski spacetime with a static electric field <var>E</var> = (<var>x</var>, 0, 0). It fails the source-free Gauss law because ∇·<var>E</var> = 1. Changing the potential’s gauge cannot repair that failure: the electric field does not change. And if a detector reading was already fixed, a change of gauge is not permission to rewrite the record. These are three different operations: identify equivalent descriptions, reject an inconsistent candidate, and preserve a fixed occurrence.</p>
+        <p>The example illustrates the distinction in familiar physics. It is not a derivation of Maxwell’s equations or a proof of the kernel’s necessity.</p>
+      </section>
+
+      <section aria-labelledby="closure">
+        <h2 id="closure">From constraints to a physical realization</h2>
+        <dl>
+          <dt>Exact realization quotient: Which distinctions can be discarded?</dt>
+          <dd>Like a reduced phase space, a quotient identifies descriptions that an agreed relation treats as equivalent. The relation has to be justified first, and the answers one wants to retain must respect it. In Lean, <code>Quot.sound</code> identifies related representatives; <code>Quot.lift</code> requires a proof that the function respects the relation. A quotient is not a license to forget data that a later test can distinguish.</dd>
+          <dt>Greatest admissible interior: Where is continuation still sound?</dt>
+          <dd>Dirac–Bergmann stabilization is the analogue: it tests which candidates can remain consistent under continuation. In <cite>Unus Solus Possibilis Est</cite>, greatestness refers to one region for a fixed contract, with its own declared continuations. A unique greatest region need not be nonempty or a singleton, and it does not select a physical model by itself.</dd>
+          <dt>Carrier exhaustion and metric licensing: What is unique after extra assumptions?</dt>
+          <dd>Anomaly cancellation and unitarity bounds are familiar examples of pruning within a specified class. AASC carrier and role arguments likewise have to declare which alternatives they cover and why the list is complete. Lovelock’s theorem is an analogue for the next step: it classifies tensors under hypotheses that already include a metric. AASC’s Einstein-form, Schrödinger-form and Standard Model arguments are separate, conditional downstream results in the corpus, not consequences of the kernel statement alone.</dd>
+        </dl>
+      </section>
+
+      <section aria-labelledby="reading">
+        <h2 id="reading">A three-step reading path</h2>
+        <ol>
+          <li><strong>Start with the structural obstruction.</strong> Read <a href="/papers/non-degenerate-construction-and-the-kernel-of-admissibility-10-5281-zenodo-19324199/">Non-Degenerate Construction and the Kernel of Admissibility</a>. Ask how non-degeneracy is specified, which hypotheses are used, and what fails when a role is absent.</li>
+          <li><strong>Fix the continuation rules.</strong> Read <a href="/papers/unus-solus-possibilis-est-uniqueness-10-5281-zenodo-18518484/">Unus Solus Possibilis Est</a> for the distinction between a greatest admissible region and a unique occupant.</li>
+          <li><strong>Choose a physical interface.</strong> Start with <a href="/papers/aasc-constraint-field-theory/">AASC Constraint Field Theory</a>, then follow the hypotheses in the <a href="/manuscripts/guide/">formalism and dependency guide</a> to the gravity, quantum and matter arcs.</li>
+        </ol>
+        <p class="citations">Background: <a href="https://www.pims.math.ca/~gotay/TEXAS.pdf">Gotay and Nester on presymplectic constraints</a> · <a href="https://doi.org/10.1063/1.1665613">Lovelock on the Einstein tensor</a> · <a href="https://lean-lang.org/doc/reference/latest/The-Type-System/Quotients/">Lean’s quotient reference</a>.</p>
+      </section>
+    </article>
+  </main>
+  <footer><a href="/">Back to the archive</a> · <a href="/manuscripts/guide/">Formalism and dependencies</a></footer>
+  <nav class="site-information-footer" aria-label="Website information"><a href="/privacy/">Privacy</a><a href="/using-the-research/">Citation &amp; reuse</a><a href="mailto:amos@constraintsystemsinstitute.org">Contact</a></nav>
+</body>
+</html>
