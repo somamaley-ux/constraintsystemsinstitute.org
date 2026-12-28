@@ -15,6 +15,19 @@
   <meta property="og:description" content="A physicist’s introduction to Admissibility and Standing Constraint: gauge analogy, the four kernel roles, and the boundary between structural results and physical laws.">
   <meta property="og:url" content="https://constraintsystemsinstitute.org/how-to-read-aasc/">
   <meta property="og:image" content="https://constraintsystemsinstitute.org/assets/social/site.jpg">
+  <style>
+    .gauge-key th[scope="row"]{width:19%}
+    .gauge-key th[scope="col"]:nth-child(2){width:35%}
+    .gauge-key-label{display:none}
+    @media (max-width:660px){
+      .gauge-key,.gauge-key tbody,.gauge-key tr,.gauge-key th,.gauge-key td{display:block;width:100%}
+      .gauge-key thead{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+      .gauge-key tbody tr{margin:0 0 14px;padding:12px 14px;border:1px solid #334259;border-radius:8px;background:#141f30}
+      .gauge-key th[scope="row"],.gauge-key td{width:100%;padding:4px 0 8px;border:0}
+      .gauge-key th[scope="row"]{font-size:1.05rem}
+      .gauge-key-label{display:block;font-size:.83rem;font-weight:600;color:#b8d8ee}
+    }
+  </style>
 </head>
 <body>
   <a class="site-skip-link skip" href="#main">Skip to content</a>
@@ -32,23 +45,27 @@
       <p>Gauge theory and constrained Hamiltonian mechanics distinguish two questions that are easy to conflate: which configurations satisfy the constraints, and which descriptions represent the same physical configuration? Admissibility and Standing Constraint (AASC) takes that distinction as a starting point. Its claim is that a version of this bookkeeping is needed before a metric, manifold or Hilbert space is supplied.</p>
       <p class="notice"><strong>Governance before optimization.</strong> First decide which descriptions and continuations are allowed, what they must agree on, and what they must preserve. Only then compare dynamics or costs. Dirac–Bergmann theory is a useful analogy for that order of questions, not a claim that AASC is a gauge theory or a BRST construction.</p>
       <nav class="buttons" aria-label="On this page">
-        <a class="button" href="#kernel">The four roles</a>
+        <a class="button" href="#kernel">Gauge analogy key</a>
         <a class="button" href="#example">Worked example</a>
         <a class="button" href="#reading">Where to start reading</a>
       </nav>
 
       <section aria-labelledby="kernel">
-        <h2 id="kernel">The four roles of the kernel</h2>
-        <dl>
-          <dt>Reference (Ref): What are we still describing?</dt>
-          <dd>Reference tracks what remains the same across allowed redescriptions. Gauge invariance is a familiar analogue. AASC’s AMetric boundary is not a gauge choice; it is the level at which metric comparison is not yet licensed. In formal language, invariance under a specified equivalence is an example of how answers can depend on the thing described rather than on a representative.</dd>
-          <dt>Standing (St): Is this description qualified for this use?</dt>
-          <dd>A Hamiltonian constraint surface is a useful starting analogy, but standing qualifies a specific use in a specific setting. A formal operator expression, for example, does not by itself specify a self-adjoint operator or its domain. Having a representation and being entitled to draw a particular conclusion from it are different things.</dd>
-          <dt>Admissibility (Adm): Can the requirements be met together?</dt>
-          <dd>The structural question is whether there is one joint witness, not whether each requirement can be met separately. Consistency of the constraints is the analogue; closure of a first-class Poisson algebra is a particular mechanism in an already specified Hamiltonian setting, not the definition of admissibility.</dd>
-          <dt>Irreversibility (Irr): What must later descriptions preserve?</dt>
-          <dd>Once an occurrence has been fixed and has standing, a later admitted continuation cannot treat it as if it did not occur. A persistent record is a closer analogue than a well-posed Cauchy problem, which can also describe reversible evolution. This role does not posit dissipative dynamics or identify record fixation with decoherence.</dd>
-        </dl>
+        <h2 id="kernel">AASC and gauge theory: a side-by-side key</h2>
+        <p>Read across each row to see the familiar analogue and the point where it stops. These are parallels in role, not equivalences of mechanism.</p>
+        <table class="gauge-key" aria-labelledby="kernel" role="table">
+          <thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">AASC role</th><th scope="col" role="columnheader">Familiar gauge-theory analogue</th><th scope="col" role="columnheader">Where the analogy stops</th></tr></thead>
+          <tbody role="rowgroup">
+            <tr role="row"><th scope="row" role="rowheader">Reference (Ref)</th><td role="cell"><span class="gauge-key-label" aria-hidden="true">Familiar analogue</span>Gauge invariance: different potentials can represent the same electromagnetic field.</td><td role="cell"><span class="gauge-key-label" aria-hidden="true">Where the analogy stops</span>AASC tracks which subject is being described. Its AMetric boundary says metric comparison is not yet licensed; it is not a gauge choice.</td></tr>
+            <tr role="row"><th scope="row" role="rowheader">Standing (St)</th><td role="cell"><span class="gauge-key-label" aria-hidden="true">Familiar analogue</span>A Hamiltonian constraint surface separates configurations that qualify from those that do not.</td><td role="cell"><span class="gauge-key-label" aria-hidden="true">Where the analogy stops</span>Standing qualifies a particular description for a particular use. An operator formula, for example, does not by itself specify a self-adjoint operator or its domain.</td></tr>
+            <tr role="row"><th scope="row" role="rowheader">Admissibility (Adm)</th><td role="cell"><span class="gauge-key-label" aria-hidden="true">Familiar analogue</span>Dirac–Bergmann consistency checks whether the constraints can hold together and persist under evolution.</td><td role="cell"><span class="gauge-key-label" aria-hidden="true">Where the analogy stops</span>AASC asks for one witness that meets all requirements at once. It does not assume a Poisson bracket or define admissibility by first-class closure.</td></tr>
+            <tr role="row"><th scope="row" role="rowheader">Irreversibility (Irr)</th><td role="cell"><span class="gauge-key-label" aria-hidden="true">Familiar analogue</span>A persistent detector record retains a fact across later descriptions of the experiment.</td><td role="cell"><span class="gauge-key-label" aria-hidden="true">Where the analogy stops</span>The fixed occurrence must retain its attribution. This is not dissipative evolution, decoherence, or merely a well-posed Cauchy problem, which can be reversible.</td></tr>
+            <tr role="row"><th scope="row" role="rowheader">Exact realization quotient</th><td role="cell"><span class="gauge-key-label" aria-hidden="true">Familiar analogue</span>Reduced phase space identifies gauge-equivalent descriptions and keeps gauge-invariant observables.</td><td role="cell"><span class="gauge-key-label" aria-hidden="true">Where the analogy stops</span>A reduction is exact only if every observation licensed by the original task still factors through the retained representation. No gauge orbit is assumed.</td></tr>
+            <tr role="row"><th scope="row" role="rowheader">Greatest admissible interior</th><td role="cell"><span class="gauge-key-label" aria-hidden="true">Familiar analogue</span>Dirac–Bergmann stabilization tests which candidates remain consistent under continuation.</td><td role="cell"><span class="gauge-key-label" aria-hidden="true">Where the analogy stops</span>Greatestness is defined for a specified set of permitted continuations. A greatest region need not be nonempty or pick out one physical model.</td></tr>
+            <tr role="row"><th scope="row" role="rowheader">Carrier and role exhaustion</th><td role="cell"><span class="gauge-key-label" aria-hidden="true">Familiar analogue</span>Anomaly cancellation and unitarity bounds eliminate candidates in a specified class.</td><td role="cell"><span class="gauge-key-label" aria-hidden="true">Where the analogy stops</span>An AASC exhaustion argument must justify that its candidate list is complete. The kernel alone does not select a gauge group or matter sector.</td></tr>
+            <tr role="row"><th scope="row" role="rowheader">Metric licensing</th><td role="cell"><span class="gauge-key-label" aria-hidden="true">Familiar analogue</span>Lovelock’s theorem illustrates what hypotheses can force once a metric and a class of tensors are specified.</td><td role="cell"><span class="gauge-key-label" aria-hidden="true">Where the analogy stops</span>The kernel does not supply those hypotheses or derive field equations by itself. Physical realizations require their own carrier assumptions and proofs.</td></tr>
+          </tbody>
+        </table>
       </section>
 
       <section aria-labelledby="example">
