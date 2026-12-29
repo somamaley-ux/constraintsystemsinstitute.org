@@ -2626,5 +2626,155 @@
     "url": "/papers/two-trials-certify-a-binary-recorder/",
     "work_doi": "10.5281/zenodo.25591958",
     "title": "Two Trials Certify a Binary Recorder, but No Uniform Horizon Certifies Three Reports"
+  },
+  "10.5281/zenodo.25755381": {
+    "url": "/papers/eight-or-eleven-symbols-for-the-same-chsh-correlators/",
+    "work_doi": "10.5281/zenodo.25755381",
+    "title": "Eight or Eleven Symbols for the Same CHSH Correlators"
+  },
+  "10.5281/zenodo.25755382": {
+    "url": "/papers/eight-or-eleven-symbols-for-the-same-chsh-correlators/",
+    "work_doi": "10.5281/zenodo.25755381",
+    "title": "Eight or Eleven Symbols for the Same CHSH Correlators"
+  },
+  "10.5281/zenodo.25754474": {
+    "url": "/papers/i3322-bell-inequality-local-dimension-seven/",
+    "work_doi": "10.5281/zenodo.25754474",
+    "title": "The maximum of the I3322 Bell inequality in local dimension seven"
+  },
+  "10.5281/zenodo.25754475": {
+    "url": "/papers/i3322-bell-inequality-local-dimension-seven/",
+    "work_doi": "10.5281/zenodo.25754474",
+    "title": "The maximum of the I3322 Bell inequality in local dimension seven"
+  },
+  "10.5281/zenodo.25749656": {
+    "url": "/papers/i3322-bell-inequality-local-dimensions-five-and-six/",
+    "work_doi": "10.5281/zenodo.25749656",
+    "title": "The maximum of I3322 in local dimensions five and six"
+  },
+  "10.5281/zenodo.25749657": {
+    "url": "/papers/i3322-bell-inequality-local-dimensions-five-and-six/",
+    "work_doi": "10.5281/zenodo.25749656",
+    "title": "The maximum of I3322 in local dimensions five and six"
+  },
+  "10.5281/zenodo.25740248": {
+    "url": "/papers/phase-repair-on-a-graph/",
+    "work_doi": "10.5281/zenodo.25740248",
+    "title": "Phase Repair on a Graph Orientation, Scheduling and the Value of Feedback"
+  },
+  "10.5281/zenodo.25740249": {
+    "url": "/papers/phase-repair-on-a-graph/",
+    "work_doi": "10.5281/zenodo.25740248",
+    "title": "Phase Repair on a Graph Orientation, Scheduling and the Value of Feedback"
+  },
+  "10.5281/zenodo.25739915": {
+    "url": "/papers/visibility-and-sharp-bias-threshold-in-a-two-source-network/",
+    "work_doi": "10.5281/zenodo.25739915",
+    "title": "Visibility and the sharp bias threshold for separable measurements in a two-source network"
+  },
+  "10.5281/zenodo.25739916": {
+    "url": "/papers/visibility-and-sharp-bias-threshold-in-a-two-source-network/",
+    "work_doi": "10.5281/zenodo.25739915",
+    "title": "Visibility and the sharp bias threshold for separable measurements in a two-source network"
+  },
+  "10.5281/zenodo.25737834": {
+    "url": "/papers/seven-binary-qubit-measurements/",
+    "work_doi": "10.5281/zenodo.25737834",
+    "title": "Seven Binary Qubit Measurements: Exact White-Noise Threshold and Uniqueness"
+  },
+  "10.5281/zenodo.25737835": {
+    "url": "/papers/seven-binary-qubit-measurements/",
+    "work_doi": "10.5281/zenodo.25737834",
+    "title": "Seven Binary Qubit Measurements: Exact White-Noise Threshold and Uniqueness"
+  },
+  "10.5281/zenodo.25736088": {
+    "url": "/papers/retrieving-sparse-answers-by-a-deadline/",
+    "work_doi": "10.5281/zenodo.25736088",
+    "title": "Retrieving Sparse Answers by a Deadline"
+  },
+  "10.5281/zenodo.25736089": {
+    "url": "/papers/retrieving-sparse-answers-by-a-deadline/",
+    "work_doi": "10.5281/zenodo.25736088",
+    "title": "Retrieving Sparse Answers by a Deadline"
+  },
+  "10.5281/zenodo.25735098": {
+    "url": "/papers/from-static-approximation-to-timed-decisions-in-arithmetic-tensor-geometry/",
+    "work_doi": "10.5281/zenodo.25735098",
+    "title": "From Static Approximation to Timed Decisions in Arithmetic Tensor Geometry"
+  },
+  "10.5281/zenodo.25735099": {
+    "url": "/papers/from-static-approximation-to-timed-decisions-in-arithmetic-tensor-geometry/",
+    "work_doi": "10.5281/zenodo.25735098",
+    "title": "From Static Approximation to Timed Decisions in Arithmetic Tensor Geometry"
+  },
+  "10.5281/zenodo.25697465": {
+    "url": "/papers/finite-catalysts-for-converting-two-weak-phase-gates/",
+    "work_doi": "10.5281/zenodo.25697465",
+    "title": "Finite catalysts for converting two weak phase gates into a controlled broadcast"
+  },
+  "10.5281/zenodo.25697466": {
+    "url": "/papers/finite-catalysts-for-converting-two-weak-phase-gates/",
+    "work_doi": "10.5281/zenodo.25697465",
+    "title": "Finite catalysts for converting two weak phase gates into a controlled broadcast"
+  },
+  "10.5281/zenodo.25687125": {
+    "url": "/papers/ccz-and-controlled-phases/",
+    "work_doi": "10.5281/zenodo.25687125",
+    "title": "CCZ and controlled phases"
+  },
+  "10.5281/zenodo.25687126": {
+    "url": "/papers/ccz-and-controlled-phases/",
+    "work_doi": "10.5281/zenodo.25687125",
+    "title": "CCZ and controlled phases"
+  },
+  "10.5281/zenodo.25686568": {
+    "url": "/papers/recovery-of-a-cold-extremal-horizon-amplitude-from-two-windows/",
+    "work_doi": "10.5281/zenodo.25686568",
+    "title": "Recovery of a cold extremal horizon amplitude from two finite observation windows"
+  },
+  "10.5281/zenodo.25686569": {
+    "url": "/papers/recovery-of-a-cold-extremal-horizon-amplitude-from-two-windows/",
+    "work_doi": "10.5281/zenodo.25686568",
+    "title": "Recovery of a cold extremal horizon amplitude from two finite observation windows"
+  },
+  "10.5281/zenodo.25686146": {
+    "url": "/papers/sharp-observation-times-for-a-cold-extremal-horizon-amplitude/",
+    "work_doi": "10.5281/zenodo.25686146",
+    "title": "Sharp observation times and conditional recovery of a cold extremal horizon amplitude"
+  },
+  "10.5281/zenodo.25686147": {
+    "url": "/papers/sharp-observation-times-for-a-cold-extremal-horizon-amplitude/",
+    "work_doi": "10.5281/zenodo.25686146",
+    "title": "Sharp observation times and conditional recovery of a cold extremal horizon amplitude"
+  },
+  "10.5281/zenodo.25685718": {
+    "url": "/papers/constructive-bell-locality-for-anisotropic-two-qubit-states/",
+    "work_doi": "10.5281/zenodo.25685718",
+    "title": "Constructive Bell locality for anisotropic two-qubit states beyond circular mixtures"
+  },
+  "10.5281/zenodo.25685719": {
+    "url": "/papers/constructive-bell-locality-for-anisotropic-two-qubit-states/",
+    "work_doi": "10.5281/zenodo.25685718",
+    "title": "Constructive Bell locality for anisotropic two-qubit states beyond circular mixtures"
+  },
+  "10.5281/zenodo.25685453": {
+    "url": "/papers/bell-locality-for-two-qubit-werner-states-with-one-fixed-plane/",
+    "work_doi": "10.5281/zenodo.25685453",
+    "title": "Bell locality for two-qubit Werner states with one fixed measurement plane"
+  },
+  "10.5281/zenodo.25685454": {
+    "url": "/papers/bell-locality-for-two-qubit-werner-states-with-one-fixed-plane/",
+    "work_doi": "10.5281/zenodo.25685453",
+    "title": "Bell locality for two-qubit Werner states with one fixed measurement plane"
+  },
+  "10.5281/zenodo.25659425": {
+    "url": "/papers/non-degenerate-construction-and-the-kernel-of-admissibility-10-5281-zenodo-19324199/",
+    "work_doi": "10.5281/zenodo.19324199",
+    "title": "Non-Degenerate Construction and the Kernel of Admissibility: An Exhaustion Theorem for Standing, Reference, and Irreversibility"
+  },
+  "10.5281/zenodo.25650445": {
+    "url": "/papers/non-degenerate-construction-and-the-kernel-of-admissibility-10-5281-zenodo-19324199/",
+    "work_doi": "10.5281/zenodo.19324199",
+    "title": "Non-Degenerate Construction and the Kernel of Admissibility: An Exhaustion Theorem for Standing, Reference, and Irreversibility"
   }
 }

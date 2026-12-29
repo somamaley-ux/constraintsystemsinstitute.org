@@ -1185,7 +1185,7 @@
         "title": "Non-Degenerate Construction and the Kernel of Admissibility"
       }
     ],
-    "updated_date": "2026-12-13",
+    "updated_date": "2026-12-26",
     "publication_records": [
       {
         "title": "Non-Degenerate Construction and the Kernel of Admissibility",
@@ -1239,6 +1239,28 @@
         "applies_to_edition_sha256": "f3e6dc354c4d507d18dfd2903a4cfb6ad4b51c49f79607ed20d85fee99d36c09",
         "sha256": "f3e6dc354c4d507d18dfd2903a4cfb6ad4b51c49f79607ed20d85fee99d36c09",
         "edition_role": "publisher_copy"
+      },
+      {
+        "title": "Non-Degenerate Construction and the Kernel of Admissibility",
+        "concept_doi": "10.5281/zenodo.19324199",
+        "exact_release_doi": "10.5281/zenodo.25659425",
+        "publisher_url": "https://zenodo.org/records/25659425",
+        "publisher_publication_date": "2026-12-26",
+        "metadata_url": "https://zenodo.org/api/records/25659425",
+        "edition_role": "publisher_record",
+        "sha256": "05366558f4af712d043a3fffaf16c2d519825d6c1316e381963fb3f95d6b8b1a",
+        "applies_to_edition_sha256": "05366558f4af712d043a3fffaf16c2d519825d6c1316e381963fb3f95d6b8b1a"
+      },
+      {
+        "title": "Non-Degenerate Construction and the Kernel of Admissibility",
+        "concept_doi": "10.5281/zenodo.19324199",
+        "exact_release_doi": "10.5281/zenodo.25650445",
+        "publisher_url": "https://zenodo.org/records/25650445",
+        "publisher_publication_date": "2026-12-26",
+        "metadata_url": "https://zenodo.org/api/records/25650445",
+        "edition_role": "publisher_record",
+        "sha256": "54ad395cebf39316a8346a260cae97f7a48f31b806e3fe735cee2dd923c34298",
+        "applies_to_edition_sha256": "54ad395cebf39316a8346a260cae97f7a48f31b806e3fe735cee2dd923c34298"
       }
     ],
     "latest_zenodo_release": {
@@ -12468,6 +12490,612 @@
         "publisher_publication_date": "2026-12-24",
         "metadata_url": "https://api.datacite.org/dois/10.5281/zenodo.25591959",
         "edition_role": "publisher_record"
+      }
+    ]
+  },
+  {
+    "work_id": "csi:work:eight-or-eleven-symbols-for-the-same-chsh-correlators",
+    "title": "Eight or Eleven Symbols for the Same CHSH Correlators",
+    "doi": "10.5281/zenodo.25755381",
+    "doi_url": "https://doi.org/10.5281/zenodo.25755381",
+    "url": "https://constraintsystemsinstitute.org/papers/eight-or-eleven-symbols-for-the-same-chsh-correlators/",
+    "slug": "eight-or-eleven-symbols-for-the-same-chsh-correlators",
+    "date": "2026-12-29",
+    "updated_date": "2026-12-29",
+    "scholar_date": "2026/12/29",
+    "context": "Quantum foundations",
+    "description": "The same CHSH correlators and separately optimized power curves can hide different recorder costs. In the two joint tests studied, one recorder needs eight symbols per trial and the other needs eleven.",
+    "keywords": "CHSH, Bell inequalities, finite-sample testing, test power, stochastic recorders, data compression, report alphabet, memory loophole, Arithmetic Tensor Geometry",
+    "subjects": [
+      "Quantum foundations",
+      "Measurement and entanglement"
+    ],
+    "research_groups": [],
+    "repository_layout": "current-paper-with-collapsed-history",
+    "zenodo_record": "https://zenodo.org/records/25755382",
+    "preferred_edition": {
+      "doi": "10.5281/zenodo.25755382",
+      "publisher_publication_date": "2026-12-29",
+      "publication_status": "published_on_zenodo",
+      "publisher_url": "https://zenodo.org/records/25755382",
+      "pdf_url": "https://zenodo.org/api/records/25755382/files/Eight%20or%20Eleven%20Symbols%20for%20the%20Same%20CHSH%20Correlators.pdf/content",
+      "pages": 27,
+      "sha256": "f323112f6b5ca7599401cec3afc909cecbe681dc7df2d4f8bb3ff694a4a9cce2"
+    },
+    "reading_edition_label": "Current published edition",
+    "publication_records": [
+      {
+        "title": "Eight or Eleven Symbols for the Same CHSH Correlators",
+        "concept_doi": "10.5281/zenodo.25755381",
+        "exact_release_doi": "10.5281/zenodo.25755382",
+        "publisher_url": "https://zenodo.org/records/25755382",
+        "publisher_publication_date": "2026-12-29",
+        "metadata_url": "https://zenodo.org/api/records/25755382",
+        "edition_role": "publisher_record",
+        "sha256": "f323112f6b5ca7599401cec3afc909cecbe681dc7df2d4f8bb3ff694a4a9cce2",
+        "applies_to_edition_sha256": "f323112f6b5ca7599401cec3afc909cecbe681dc7df2d4f8bb3ff694a4a9cce2"
+      }
+    ]
+  },
+  {
+    "work_id": "csi:work:i3322-bell-inequality-local-dimension-seven",
+    "title": "The maximum of the I3322 Bell inequality in local dimension seven",
+    "doi": "10.5281/zenodo.25754474",
+    "doi_url": "https://doi.org/10.5281/zenodo.25754474",
+    "url": "https://constraintsystemsinstitute.org/papers/i3322-bell-inequality-local-dimension-seven/",
+    "slug": "i3322-bell-inequality-local-dimension-seven",
+    "date": "2026-12-29",
+    "updated_date": "2026-12-29",
+    "scholar_date": "2026/12/29",
+    "context": "Quantum foundations",
+    "description": "Proves that the I3322 maximum is 1/4 through local dimension seven for arbitrary complex states and binary effects. The computer-assisted proof handles three Jordan pairs and a singleton.",
+    "keywords": "I3322, Bell inequalities, quantum nonlocality, dimension witnesses, Schmidt number, Jordan decomposition, Stein equation, computer-assisted proof, exact verification",
+    "subjects": [
+      "Quantum foundations",
+      "Measurement and entanglement"
+    ],
+    "research_groups": [],
+    "repository_layout": "current-paper-with-collapsed-history",
+    "zenodo_record": "https://zenodo.org/records/25754475",
+    "preferred_edition": {
+      "doi": "10.5281/zenodo.25754475",
+      "publisher_publication_date": "2026-12-29",
+      "publication_status": "published_on_zenodo",
+      "publisher_url": "https://zenodo.org/records/25754475",
+      "pdf_url": "https://zenodo.org/api/records/25754475/files/The%20maximum%20of%20the%20I3322%20Bell%20inequality%20in%20local%20dimension%20seven.pdf/content",
+      "pages": 32,
+      "sha256": "93ece2ba65d91f9d803cee6efedbb326660b6b9b9662128a6f8f8480d3e91fe4"
+    },
+    "reading_edition_label": "Current published edition",
+    "publication_records": [
+      {
+        "title": "The maximum of the I3322 Bell inequality in local dimension seven",
+        "concept_doi": "10.5281/zenodo.25754474",
+        "exact_release_doi": "10.5281/zenodo.25754475",
+        "publisher_url": "https://zenodo.org/records/25754475",
+        "publisher_publication_date": "2026-12-29",
+        "metadata_url": "https://zenodo.org/api/records/25754475",
+        "edition_role": "publisher_record",
+        "sha256": "93ece2ba65d91f9d803cee6efedbb326660b6b9b9662128a6f8f8480d3e91fe4",
+        "applies_to_edition_sha256": "93ece2ba65d91f9d803cee6efedbb326660b6b9b9662128a6f8f8480d3e91fe4"
+      }
+    ]
+  },
+  {
+    "work_id": "csi:work:i3322-bell-inequality-local-dimensions-five-and-six",
+    "title": "The maximum of I3322 in local dimensions five and six",
+    "doi": "10.5281/zenodo.25749656",
+    "doi_url": "https://doi.org/10.5281/zenodo.25749656",
+    "url": "https://constraintsystemsinstitute.org/papers/i3322-bell-inequality-local-dimensions-five-and-six/",
+    "slug": "i3322-bell-inequality-local-dimensions-five-and-six",
+    "date": "2026-12-29",
+    "updated_date": "2026-12-29",
+    "scholar_date": "2026/12/29",
+    "context": "Quantum foundations",
+    "description": "Gives an exact computer-assisted proof that the I3322 maximum is 1/4 in local dimensions five and six for arbitrary complex states and binary effects.",
+    "keywords": "I3322, Bell inequalities, quantum nonlocality, dimension witnesses, Schmidt number, Jordan decomposition, finite-dimensional quantum correlations, computer-assisted proof, exact verification",
+    "subjects": [
+      "Quantum foundations",
+      "Measurement and entanglement"
+    ],
+    "research_groups": [],
+    "repository_layout": "current-paper-with-collapsed-history",
+    "zenodo_record": "https://zenodo.org/records/25749657",
+    "preferred_edition": {
+      "doi": "10.5281/zenodo.25749657",
+      "publisher_publication_date": "2026-12-29",
+      "publication_status": "published_on_zenodo",
+      "publisher_url": "https://zenodo.org/records/25749657"
+    },
+    "reading_edition_label": "Current published edition",
+    "publication_records": [
+      {
+        "title": "The maximum of I3322 in local dimensions five and six",
+        "concept_doi": "10.5281/zenodo.25749656",
+        "exact_release_doi": "10.5281/zenodo.25749657",
+        "publisher_url": "https://zenodo.org/records/25749657",
+        "publisher_publication_date": "2026-12-29",
+        "metadata_url": "https://zenodo.org/api/records/25749657",
+        "edition_role": "publisher_record"
+      }
+    ]
+  },
+  {
+    "work_id": "csi:work:phase-repair-on-a-graph",
+    "title": "Phase Repair on a Graph Orientation, Scheduling and the Value of Feedback",
+    "doi": "10.5281/zenodo.25740248",
+    "doi_url": "https://doi.org/10.5281/zenodo.25740248",
+    "url": "https://constraintsystemsinstitute.org/papers/phase-repair-on-a-graph/",
+    "slug": "phase-repair-on-a-graph",
+    "date": "2026-12-29",
+    "updated_date": "2026-12-29",
+    "scholar_date": "2026/12/29",
+    "context": "Quantum foundations",
+    "description": "Determines the orientation information missing from calibrated interference records, with exact scheduling results and conditions under which feedback helps for the stated Gaussian phase model.",
+    "keywords": "Phase retrieval, angular synchronization, fermionic Gaussian unitaries, Clifford hierarchy, interferometric calibration, matching schedules, adaptive measurements, minimax error, Arithmetic Tensor Geometry",
+    "subjects": [
+      "Quantum foundations",
+      "Mathematics"
+    ],
+    "research_groups": [],
+    "repository_layout": "current-paper-with-collapsed-history",
+    "zenodo_record": "https://zenodo.org/records/25740249",
+    "preferred_edition": {
+      "doi": "10.5281/zenodo.25740249",
+      "publisher_publication_date": "2026-12-29",
+      "publication_status": "published_on_zenodo",
+      "publisher_url": "https://zenodo.org/records/25740249",
+      "pdf_url": "https://zenodo.org/api/records/25740249/files/Phase-Repair-Graph.pdf/content",
+      "pages": 19,
+      "sha256": "290f3d667a3630118992afc4281d57a6af65a08f31925c322112c2cfc930359a"
+    },
+    "reading_edition_label": "Current published edition",
+    "publication_records": [
+      {
+        "title": "Phase Repair on a Graph Orientation, Scheduling and the Value of Feedback",
+        "concept_doi": "10.5281/zenodo.25740248",
+        "exact_release_doi": "10.5281/zenodo.25740249",
+        "publisher_url": "https://zenodo.org/records/25740249",
+        "publisher_publication_date": "2026-12-29",
+        "metadata_url": "https://zenodo.org/api/records/25740249",
+        "edition_role": "publisher_record",
+        "sha256": "290f3d667a3630118992afc4281d57a6af65a08f31925c322112c2cfc930359a",
+        "applies_to_edition_sha256": "290f3d667a3630118992afc4281d57a6af65a08f31925c322112c2cfc930359a"
+      }
+    ]
+  },
+  {
+    "work_id": "csi:work:visibility-and-sharp-bias-threshold-in-a-two-source-network",
+    "title": "Visibility and the sharp bias threshold for separable measurements in a two-source network",
+    "doi": "10.5281/zenodo.25739915",
+    "doi_url": "https://doi.org/10.5281/zenodo.25739915",
+    "url": "https://constraintsystemsinstitute.org/papers/visibility-and-sharp-bias-threshold-in-a-two-source-network/",
+    "slug": "visibility-and-sharp-bias-threshold-in-a-two-source-network",
+    "date": "2026-12-29",
+    "updated_date": "2026-12-29",
+    "scholar_date": "2026/12/29",
+    "context": "Quantum foundations",
+    "description": "Derives a sharp bias threshold for separable central measurements in a specified two-source Bell network, with a finite exclusion test and matching simulations.",
+    "keywords": "Quantum networks, network nonlocality, separable measurements, entangled measurement certification, independent sources, entanglement swapping, CHSH inequality, visibility, outcome bias, finite-sample inference",
+    "subjects": [
+      "Quantum foundations",
+      "Measurement and entanglement"
+    ],
+    "research_groups": [],
+    "repository_layout": "current-paper-with-collapsed-history",
+    "zenodo_record": "https://zenodo.org/records/25739916",
+    "preferred_edition": {
+      "doi": "10.5281/zenodo.25739916",
+      "publisher_publication_date": "2026-12-29",
+      "publication_status": "published_on_zenodo",
+      "publisher_url": "https://zenodo.org/records/25739916",
+      "pdf_url": "https://zenodo.org/api/records/25739916/files/Visibility%20and%20the%20sharp%20bias%20threshold%20for%20separable%20measurements%20in%20a%20two-source%20netwo.pdf/content",
+      "pages": 16,
+      "sha256": "35717c94f33dea2b45ce0a7c18697464d37504cfe6b7b92f6b533912bd4dfd4b"
+    },
+    "reading_edition_label": "Current published edition",
+    "publication_records": [
+      {
+        "title": "Visibility and the sharp bias threshold for separable measurements in a two-source network",
+        "concept_doi": "10.5281/zenodo.25739915",
+        "exact_release_doi": "10.5281/zenodo.25739916",
+        "publisher_url": "https://zenodo.org/records/25739916",
+        "publisher_publication_date": "2026-12-29",
+        "metadata_url": "https://zenodo.org/api/records/25739916",
+        "edition_role": "publisher_record",
+        "sha256": "35717c94f33dea2b45ce0a7c18697464d37504cfe6b7b92f6b533912bd4dfd4b",
+        "applies_to_edition_sha256": "35717c94f33dea2b45ce0a7c18697464d37504cfe6b7b92f6b533912bd4dfd4b"
+      }
+    ]
+  },
+  {
+    "work_id": "csi:work:seven-binary-qubit-measurements",
+    "title": "Seven Binary Qubit Measurements: Exact White-Noise Threshold and Uniqueness",
+    "doi": "10.5281/zenodo.25737834",
+    "doi_url": "https://doi.org/10.5281/zenodo.25737834",
+    "url": "https://constraintsystemsinstitute.org/papers/seven-binary-qubit-measurements/",
+    "slug": "seven-binary-qubit-measurements",
+    "date": "2026-12-29",
+    "updated_date": "2026-12-29",
+    "scholar_date": "2026/12/29",
+    "context": "Quantum foundations",
+    "description": "Proves the exact white-noise threshold for seven binary qubit measurements and uniqueness of the extremal configuration of three coordinate axes and four cube diagonals.",
+    "keywords": "Qubit measurements, measurement incompatibility, joint measurability, white-noise threshold, Bloch sphere, cut polytope, extremizer uniqueness, quantum steering",
+    "subjects": [
+      "Quantum foundations",
+      "AASC Extensions of Frontier Research"
+    ],
+    "research_groups": [],
+    "repository_layout": "current-paper-with-collapsed-history",
+    "zenodo_record": "https://zenodo.org/records/25737835",
+    "preferred_edition": {
+      "doi": "10.5281/zenodo.25737835",
+      "publisher_publication_date": "2026-12-29",
+      "publication_status": "published_on_zenodo",
+      "publisher_url": "https://zenodo.org/records/25737835",
+      "pdf_url": "https://zenodo.org/api/records/25737835/files/Seven-Binary-Qubit-Measurements%20Exact%20White-Noise%20Threshold%20and%20Uniqueness.pdf/content",
+      "pages": 141,
+      "sha256": "814e013220f15b513962ee0a8e081c50fbe126eef1ca5f523b76b8e3f2aa0aae"
+    },
+    "reading_edition_label": "Current published edition",
+    "publication_records": [
+      {
+        "title": "Seven Binary Qubit Measurements: Exact White-Noise Threshold and Uniqueness",
+        "concept_doi": "10.5281/zenodo.25737834",
+        "exact_release_doi": "10.5281/zenodo.25737835",
+        "publisher_url": "https://zenodo.org/records/25737835",
+        "publisher_publication_date": "2026-12-29",
+        "metadata_url": "https://zenodo.org/api/records/25737835",
+        "edition_role": "publisher_record",
+        "sha256": "814e013220f15b513962ee0a8e081c50fbe126eef1ca5f523b76b8e3f2aa0aae",
+        "applies_to_edition_sha256": "814e013220f15b513962ee0a8e081c50fbe126eef1ca5f523b76b8e3f2aa0aae"
+      }
+    ]
+  },
+  {
+    "work_id": "csi:work:retrieving-sparse-answers-by-a-deadline",
+    "title": "Retrieving Sparse Answers by a Deadline",
+    "doi": "10.5281/zenodo.25736088",
+    "doi_url": "https://doi.org/10.5281/zenodo.25736088",
+    "url": "https://constraintsystemsinstitute.org/papers/retrieving-sparse-answers-by-a-deadline/",
+    "slug": "retrieving-sparse-answers-by-a-deadline",
+    "date": "2026-12-29",
+    "updated_date": "2026-12-29",
+    "scholar_date": "2026/12/29",
+    "context": "AASC Extensions of Frontier Research",
+    "description": "Separates storage and address count under a fixed probe deadline, showing how a second independently chosen address changes the cost of retrieving sparse answers.",
+    "keywords": "Arithmetic Tensor Geometry, locally decodable source coding, sparse retrieval, cell-probe complexity, storage rates, address selection, memory access, deadline constraints, finite verification",
+    "subjects": [
+      "AASC Extensions of Frontier Research",
+      "Mathematics"
+    ],
+    "research_groups": [],
+    "repository_layout": "current-paper-with-collapsed-history",
+    "zenodo_record": "https://zenodo.org/records/25736089",
+    "preferred_edition": {
+      "doi": "10.5281/zenodo.25736089",
+      "publisher_publication_date": "2026-12-29",
+      "publication_status": "published_on_zenodo",
+      "publisher_url": "https://zenodo.org/records/25736089",
+      "pdf_url": "https://zenodo.org/api/records/25736089/files/Retrieving-Sparse-Answers-by-a-Deadline.pdf/content",
+      "pages": 29,
+      "sha256": "3b2a912fd12217a952510556ec574b8c6108b8d68f8dd3f97642da4e3785f7d5"
+    },
+    "reading_edition_label": "Current published edition",
+    "publication_records": [
+      {
+        "title": "Retrieving Sparse Answers by a Deadline",
+        "concept_doi": "10.5281/zenodo.25736088",
+        "exact_release_doi": "10.5281/zenodo.25736089",
+        "publisher_url": "https://zenodo.org/records/25736089",
+        "publisher_publication_date": "2026-12-29",
+        "metadata_url": "https://zenodo.org/api/records/25736089",
+        "edition_role": "publisher_record",
+        "sha256": "3b2a912fd12217a952510556ec574b8c6108b8d68f8dd3f97642da4e3785f7d5",
+        "applies_to_edition_sha256": "3b2a912fd12217a952510556ec574b8c6108b8d68f8dd3f97642da4e3785f7d5"
+      }
+    ]
+  },
+  {
+    "work_id": "csi:work:from-static-approximation-to-timed-decisions-in-arithmetic-tensor-geometry",
+    "title": "From Static Approximation to Timed Decisions in Arithmetic Tensor Geometry",
+    "doi": "10.5281/zenodo.25735098",
+    "doi_url": "https://doi.org/10.5281/zenodo.25735098",
+    "url": "https://constraintsystemsinstitute.org/papers/from-static-approximation-to-timed-decisions-in-arithmetic-tensor-geometry/",
+    "slug": "from-static-approximation-to-timed-decisions-in-arithmetic-tensor-geometry",
+    "date": "2026-12-29",
+    "updated_date": "2026-12-29",
+    "scholar_date": "2026/12/29",
+    "context": "AASC Extensions of Frontier Research",
+    "description": "Shows why static tensor-approximation guarantees can miss later decision error, and gives conditions under which those guarantees do transfer to timed decisions.",
+    "keywords": "Arithmetic Tensor Geometry, tensor approximation, timed decisions, comparison of experiments, delayed side information, zero-error coding, quantum instruments, quantum memory, dimension bounds",
+    "subjects": [
+      "AASC Extensions of Frontier Research",
+      "Mathematics"
+    ],
+    "research_groups": [],
+    "repository_layout": "current-paper-with-collapsed-history",
+    "zenodo_record": "https://zenodo.org/records/25735099",
+    "preferred_edition": {
+      "doi": "10.5281/zenodo.25735099",
+      "publisher_publication_date": "2026-12-29",
+      "publication_status": "published_on_zenodo",
+      "publisher_url": "https://zenodo.org/records/25735099"
+    },
+    "reading_edition_label": "Current published edition",
+    "publication_records": [
+      {
+        "title": "From Static Approximation to Timed Decisions in Arithmetic Tensor Geometry",
+        "concept_doi": "10.5281/zenodo.25735098",
+        "exact_release_doi": "10.5281/zenodo.25735099",
+        "publisher_url": "https://zenodo.org/records/25735099",
+        "publisher_publication_date": "2026-12-29",
+        "metadata_url": "https://zenodo.org/api/records/25735099",
+        "edition_role": "publisher_record"
+      }
+    ]
+  },
+  {
+    "work_id": "csi:work:finite-catalysts-for-converting-two-weak-phase-gates",
+    "title": "Finite catalysts for converting two weak phase gates into a controlled broadcast",
+    "doi": "10.5281/zenodo.25697465",
+    "doi_url": "https://doi.org/10.5281/zenodo.25697465",
+    "url": "https://constraintsystemsinstitute.org/papers/finite-catalysts-for-converting-two-weak-phase-gates/",
+    "slug": "finite-catalysts-for-converting-two-weak-phase-gates",
+    "date": "2026-12-27",
+    "updated_date": "2026-12-27",
+    "scholar_date": "2026/12/27",
+    "context": "Quantum foundations",
+    "description": "Studies exact conversion of two weak phase gates into a controlled broadcast when a borrowed finite catalyst must be returned in its original joint state.",
+    "keywords": "Entanglement catalysis, controlled-phase gates, controlled broadcast, Choi states, GHZ distillation, heralded gate conversion, catalyst dimension, Schmidt tails, local operations and classical communication, Arithmetic Tensor Geometry",
+    "subjects": [
+      "Quantum foundations",
+      "Measurement and entanglement"
+    ],
+    "research_groups": [],
+    "repository_layout": "current-paper-with-collapsed-history",
+    "zenodo_record": "https://zenodo.org/records/25697466",
+    "preferred_edition": {
+      "doi": "10.5281/zenodo.25697466",
+      "publisher_publication_date": "2026-12-27",
+      "publication_status": "published_on_zenodo",
+      "publisher_url": "https://zenodo.org/records/25697466",
+      "pdf_url": "https://zenodo.org/api/records/25697466/files/Finite%20catalysts%20for%20converting%20two%20weak%20phase%20gates%20into%20a%20controlled%20broadcast.pdf/content",
+      "pages": 14,
+      "sha256": "570d93001ab0d5563de7a06c42f77f99cc47e06157e1f113c2f01919fa1465f9"
+    },
+    "reading_edition_label": "Current published edition",
+    "publication_records": [
+      {
+        "title": "Finite catalysts for converting two weak phase gates into a controlled broadcast",
+        "concept_doi": "10.5281/zenodo.25697465",
+        "exact_release_doi": "10.5281/zenodo.25697466",
+        "publisher_url": "https://zenodo.org/records/25697466",
+        "publisher_publication_date": "2026-12-27",
+        "metadata_url": "https://zenodo.org/api/records/25697466",
+        "edition_role": "publisher_record",
+        "sha256": "570d93001ab0d5563de7a06c42f77f99cc47e06157e1f113c2f01919fa1465f9",
+        "applies_to_edition_sha256": "570d93001ab0d5563de7a06c42f77f99cc47e06157e1f113c2f01919fa1465f9"
+      }
+    ]
+  },
+  {
+    "work_id": "csi:work:ccz-and-controlled-phases",
+    "title": "CCZ and controlled phases",
+    "doi": "10.5281/zenodo.25687125",
+    "doi_url": "https://doi.org/10.5281/zenodo.25687125",
+    "url": "https://constraintsystemsinstitute.org/papers/ccz-and-controlled-phases/",
+    "slug": "ccz-and-controlled-phases",
+    "date": "2026-12-27",
+    "updated_date": "2026-12-27",
+    "scholar_date": "2026/12/27",
+    "context": "Quantum foundations",
+    "description": "Compares local equivalence of phase tensors with what three laboratories can implement exactly using a common success flag.",
+    "keywords": "CCZ, controlled-phase gates, controlled broadcast, Choi states, quantum channel simulation, GHZ distillation, local operations and classical communication, entanglement catalysis, binary relative entropy, Arithmetic Tensor Geometry",
+    "subjects": [
+      "Quantum foundations",
+      "Measurement and entanglement"
+    ],
+    "research_groups": [],
+    "repository_layout": "current-paper-with-collapsed-history",
+    "zenodo_record": "https://zenodo.org/records/25687126",
+    "preferred_edition": {
+      "doi": "10.5281/zenodo.25687126",
+      "publisher_publication_date": "2026-12-27",
+      "publication_status": "published_on_zenodo",
+      "publisher_url": "https://zenodo.org/records/25687126",
+      "pdf_url": "https://zenodo.org/api/records/25687126/files/CCZ%20and%20controlled%20phases.pdf/content",
+      "pages": 18,
+      "sha256": "75bdd7039a2dadc1e4c622f5ea055f80f45fd820706e335ef0f84ecd8af7e632"
+    },
+    "reading_edition_label": "Current published edition",
+    "publication_records": [
+      {
+        "title": "CCZ and controlled phases",
+        "concept_doi": "10.5281/zenodo.25687125",
+        "exact_release_doi": "10.5281/zenodo.25687126",
+        "publisher_url": "https://zenodo.org/records/25687126",
+        "publisher_publication_date": "2026-12-27",
+        "metadata_url": "https://zenodo.org/api/records/25687126",
+        "edition_role": "publisher_record",
+        "sha256": "75bdd7039a2dadc1e4c622f5ea055f80f45fd820706e335ef0f84ecd8af7e632",
+        "applies_to_edition_sha256": "75bdd7039a2dadc1e4c622f5ea055f80f45fd820706e335ef0f84ecd8af7e632"
+      }
+    ]
+  },
+  {
+    "work_id": "csi:work:recovery-of-a-cold-extremal-horizon-amplitude-from-two-windows",
+    "title": "Recovery of a cold extremal horizon amplitude from two finite observation windows",
+    "doi": "10.5281/zenodo.25686568",
+    "doi_url": "https://doi.org/10.5281/zenodo.25686568",
+    "url": "https://constraintsystemsinstitute.org/papers/recovery-of-a-cold-extremal-horizon-amplitude-from-two-windows/",
+    "slug": "recovery-of-a-cold-extremal-horizon-amplitude-from-two-windows",
+    "date": "2026-12-27",
+    "updated_date": "2026-12-27",
+    "scholar_date": "2026/12/27",
+    "context": "Black holes",
+    "description": "Studies how two finite observation windows, one at the horizon and one in the exterior, can jointly recover a specified conformal scalar-wave amplitude.",
+    "keywords": "Extremal black holes, Reissner–Nordström–de Sitter, conformal wave equation, horizon amplitude, observability, optimal recovery, minimax error, characteristic data",
+    "subjects": [
+      "Black holes",
+      "Gravity and quantum theory"
+    ],
+    "research_groups": [],
+    "repository_layout": "current-paper-with-collapsed-history",
+    "zenodo_record": "https://zenodo.org/records/25686569",
+    "preferred_edition": {
+      "doi": "10.5281/zenodo.25686569",
+      "publisher_publication_date": "2026-12-27",
+      "publication_status": "published_on_zenodo",
+      "publisher_url": "https://zenodo.org/records/25686569",
+      "pdf_url": "https://zenodo.org/api/records/25686569/files/Recovery%20of%20a%20cold%20extremal%20horizon%20amplitude%20from%20two%20finite%20observation%20windows.pdf/content",
+      "pages": 14,
+      "sha256": "8b309a32078082914e21f125e04ad6452c11aeb14501ae61028fe6dfca79a33f"
+    },
+    "reading_edition_label": "Current published edition",
+    "publication_records": [
+      {
+        "title": "Recovery of a cold extremal horizon amplitude from two finite observation windows",
+        "concept_doi": "10.5281/zenodo.25686568",
+        "exact_release_doi": "10.5281/zenodo.25686569",
+        "publisher_url": "https://zenodo.org/records/25686569",
+        "publisher_publication_date": "2026-12-27",
+        "metadata_url": "https://zenodo.org/api/records/25686569",
+        "edition_role": "publisher_record",
+        "sha256": "8b309a32078082914e21f125e04ad6452c11aeb14501ae61028fe6dfca79a33f",
+        "applies_to_edition_sha256": "8b309a32078082914e21f125e04ad6452c11aeb14501ae61028fe6dfca79a33f"
+      }
+    ]
+  },
+  {
+    "work_id": "csi:work:sharp-observation-times-for-a-cold-extremal-horizon-amplitude",
+    "title": "Sharp observation times and conditional recovery of a cold extremal horizon amplitude",
+    "doi": "10.5281/zenodo.25686146",
+    "doi_url": "https://doi.org/10.5281/zenodo.25686146",
+    "url": "https://constraintsystemsinstitute.org/papers/sharp-observation-times-for-a-cold-extremal-horizon-amplitude/",
+    "slug": "sharp-observation-times-for-a-cold-extremal-horizon-amplitude",
+    "date": "2026-12-27",
+    "updated_date": "2026-12-27",
+    "scholar_date": "2026/12/27",
+    "context": "Black holes",
+    "description": "Determines sharp observation times and conditional recovery for a specified scalar-wave amplitude using horizon or fixed-radius exterior readings.",
+    "keywords": "Extremal black holes, Reissner–Nordström–de Sitter, conformal wave equation, horizon radiation, Abel amplitude, inverse problems, conditional stability, observation time",
+    "subjects": [
+      "Black holes",
+      "Gravity and quantum theory"
+    ],
+    "research_groups": [],
+    "repository_layout": "current-paper-with-collapsed-history",
+    "zenodo_record": "https://zenodo.org/records/25686147",
+    "preferred_edition": {
+      "doi": "10.5281/zenodo.25686147",
+      "publisher_publication_date": "2026-12-27",
+      "publication_status": "published_on_zenodo",
+      "publisher_url": "https://zenodo.org/records/25686147",
+      "pdf_url": "https://zenodo.org/api/records/25686147/files/Sharp%20observation%20times%20and%20conditional%20recovery%20of%20a%20cold%20extremal%20horizon%20amplitud.pdf/content",
+      "pages": 27,
+      "sha256": "a7dfe28eed8739d2321c17e9737ddae75af37c5456228ecc1152ce17242bc195"
+    },
+    "reading_edition_label": "Current published edition",
+    "publication_records": [
+      {
+        "title": "Sharp observation times and conditional recovery of a cold extremal horizon amplitude",
+        "concept_doi": "10.5281/zenodo.25686146",
+        "exact_release_doi": "10.5281/zenodo.25686147",
+        "publisher_url": "https://zenodo.org/records/25686147",
+        "publisher_publication_date": "2026-12-27",
+        "metadata_url": "https://zenodo.org/api/records/25686147",
+        "edition_role": "publisher_record",
+        "sha256": "a7dfe28eed8739d2321c17e9737ddae75af37c5456228ecc1152ce17242bc195",
+        "applies_to_edition_sha256": "a7dfe28eed8739d2321c17e9737ddae75af37c5456228ecc1152ce17242bc195"
+      }
+    ]
+  },
+  {
+    "work_id": "csi:work:constructive-bell-locality-for-anisotropic-two-qubit-states",
+    "title": "Constructive Bell locality for anisotropic two-qubit states beyond circular mixtures",
+    "doi": "10.5281/zenodo.25685718",
+    "doi_url": "https://doi.org/10.5281/zenodo.25685718",
+    "url": "https://constraintsystemsinstitute.org/papers/constructive-bell-locality-for-anisotropic-two-qubit-states/",
+    "slug": "constructive-bell-locality-for-anisotropic-two-qubit-states",
+    "date": "2026-12-27",
+    "updated_date": "2026-12-27",
+    "scholar_date": "2026/12/27",
+    "context": "Quantum foundations",
+    "description": "Gives constructive Bell-local models for anisotropic two-qubit states beyond circular mixtures, allowing finite-outcome qubit measurements on both sides.",
+    "keywords": "Bell locality, anisotropic two-qubit states, local hidden-variable models, qubit POVMs, prolate states, local quantum channels, Werner states, harmonic analysis",
+    "subjects": [
+      "Quantum foundations",
+      "Measurement and entanglement"
+    ],
+    "research_groups": [],
+    "repository_layout": "current-paper-with-collapsed-history",
+    "zenodo_record": "https://zenodo.org/records/25685719",
+    "preferred_edition": {
+      "doi": "10.5281/zenodo.25685719",
+      "publisher_publication_date": "2026-12-27",
+      "publication_status": "published_on_zenodo",
+      "publisher_url": "https://zenodo.org/records/25685719",
+      "pdf_url": "https://zenodo.org/api/records/25685719/files/Constructive%20Bell%20locality%20for%20anisotropic%20two-qubit%20states%20beyond%20circular%20mixtures.pdf/content",
+      "pages": 21,
+      "sha256": "4ca937cebea29963b6931a63c4e0dc698d624e7c890faee54cbf68a295af3d39"
+    },
+    "reading_edition_label": "Current published edition",
+    "publication_records": [
+      {
+        "title": "Constructive Bell locality for anisotropic two-qubit states beyond circular mixtures",
+        "concept_doi": "10.5281/zenodo.25685718",
+        "exact_release_doi": "10.5281/zenodo.25685719",
+        "publisher_url": "https://zenodo.org/records/25685719",
+        "publisher_publication_date": "2026-12-27",
+        "metadata_url": "https://zenodo.org/api/records/25685719",
+        "edition_role": "publisher_record",
+        "sha256": "4ca937cebea29963b6931a63c4e0dc698d624e7c890faee54cbf68a295af3d39",
+        "applies_to_edition_sha256": "4ca937cebea29963b6931a63c4e0dc698d624e7c890faee54cbf68a295af3d39"
+      }
+    ]
+  },
+  {
+    "work_id": "csi:work:bell-locality-for-two-qubit-werner-states-with-one-fixed-plane",
+    "title": "Bell locality for two-qubit Werner states with one fixed measurement plane",
+    "doi": "10.5281/zenodo.25685453",
+    "doi_url": "https://doi.org/10.5281/zenodo.25685453",
+    "url": "https://constraintsystemsinstitute.org/papers/bell-locality-for-two-qubit-werner-states-with-one-fixed-plane/",
+    "slug": "bell-locality-for-two-qubit-werner-states-with-one-fixed-plane",
+    "date": "2026-12-27",
+    "updated_date": "2026-12-27",
+    "scholar_date": "2026/12/27",
+    "context": "Quantum foundations",
+    "description": "Proves that the planar Werner-state locality threshold stays at 1/√2 when Alice’s measurements are confined to one plane and Bob may use arbitrary finite-outcome qubit measurements.",
+    "keywords": "Bell locality, Werner states, planar qubit measurements, POVMs, local hidden-variable models, CHSH, Grothendieck constants, anisotropic correlations",
+    "subjects": [
+      "Quantum foundations",
+      "Measurement and entanglement"
+    ],
+    "research_groups": [],
+    "repository_layout": "current-paper-with-collapsed-history",
+    "zenodo_record": "https://zenodo.org/records/25685454",
+    "preferred_edition": {
+      "doi": "10.5281/zenodo.25685454",
+      "publisher_publication_date": "2026-12-27",
+      "publication_status": "published_on_zenodo",
+      "publisher_url": "https://zenodo.org/records/25685454",
+      "pdf_url": "https://zenodo.org/api/records/25685454/files/Bell%20locality%20for%20two-qubit%20Werner%20states%20with%20one%20fixed%20measurement%20plane.pdf/content",
+      "pages": 29,
+      "sha256": "49ac190f91ada69a58491a4a9a52650b4f055ea8cd7a35887a5a5fb5ebb96807"
+    },
+    "reading_edition_label": "Current published edition",
+    "publication_records": [
+      {
+        "title": "Bell locality for two-qubit Werner states with one fixed measurement plane",
+        "concept_doi": "10.5281/zenodo.25685453",
+        "exact_release_doi": "10.5281/zenodo.25685454",
+        "publisher_url": "https://zenodo.org/records/25685454",
+        "publisher_publication_date": "2026-12-27",
+        "metadata_url": "https://zenodo.org/api/records/25685454",
+        "edition_role": "publisher_record",
+        "sha256": "49ac190f91ada69a58491a4a9a52650b4f055ea8cd7a35887a5a5fb5ebb96807",
+        "applies_to_edition_sha256": "49ac190f91ada69a58491a4a9a52650b4f055ea8cd7a35887a5a5fb5ebb96807"
       }
     ]
   }
