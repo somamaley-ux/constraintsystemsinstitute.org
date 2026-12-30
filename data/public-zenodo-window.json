@@ -6,6 +6,45 @@
   "record_scope": "Public Zenodo paper releases in the publication-date window. Software and other related releases are separate. New records verified through public exact-version DOI metadata link to the publisher; no local PDF is implied.",
   "releases": [
     {
+      "title": "The maximum of the I3322 Bell inequality in local dimension ten",
+      "work_title": "The maximum of the I3322 Bell inequality in local dimension ten",
+      "work_url": "https://constraintsystemsinstitute.org/papers/i3322-bell-inequality-local-dimension-ten/",
+      "work_doi": "10.5281/zenodo.25768837",
+      "exact_release_doi": "10.5281/zenodo.25768838",
+      "publisher_url": "https://zenodo.org/records/25768838",
+      "publisher_publication_date": "2026-12-29",
+      "pdf_url": "https://zenodo.org/api/records/25768838/files/The%20maximum%20of%20the%20I3322%20Bell%20inequality%20in%20local%20dimension%20ten.pdf/content",
+      "pages": 21,
+      "sha256": "045a7af8c14782568474831919d438957ae0127a564683b794aaa1dac7a590f3",
+      "metadata_source": "Public exact Zenodo record and PDF checksum"
+    },
+    {
+      "title": "The maximum of the I3322 Bell inequality in local dimension nine",
+      "work_title": "The maximum of the I3322 Bell inequality in local dimension nine",
+      "work_url": "https://constraintsystemsinstitute.org/papers/i3322-bell-inequality-local-dimension-nine/",
+      "work_doi": "10.5281/zenodo.25762842",
+      "exact_release_doi": "10.5281/zenodo.25762843",
+      "publisher_url": "https://zenodo.org/records/25762843",
+      "publisher_publication_date": "2026-12-29",
+      "pdf_url": "https://zenodo.org/api/records/25762843/files/The%20maximum%20of%20the%20I3322%20Bell%20inequality%20in%20local%20dimension%20nine.pdf/content",
+      "pages": 31,
+      "sha256": "24f1b5d6343bb4843399b283660843916105662239addc55222e21c31eaf9f2e",
+      "metadata_source": "Public exact Zenodo record and PDF checksum"
+    },
+    {
+      "title": "The maximum of the I3322 Bell inequality in local dimension eight",
+      "work_title": "The maximum of the I3322 Bell inequality in local dimension eight",
+      "work_url": "https://constraintsystemsinstitute.org/papers/i3322-bell-inequality-local-dimension-eight/",
+      "work_doi": "10.5281/zenodo.25760318",
+      "exact_release_doi": "10.5281/zenodo.25760319",
+      "publisher_url": "https://zenodo.org/records/25760319",
+      "publisher_publication_date": "2026-12-29",
+      "pdf_url": "https://zenodo.org/api/records/25760319/files/The%20maximum%20of%20the%20I3322%20Bell%20inequality%20in%20local%20dimension%20eight.pdf/content",
+      "pages": 24,
+      "sha256": "25f35e035c133e0d1495df54a36488d0fcc094afc68e6de327fdb5581253045e",
+      "metadata_source": "Public exact Zenodo record and PDF checksum"
+    },
+    {
       "title": "Eight or Eleven Symbols for the Same CHSH Correlators",
       "work_title": "Eight or Eleven Symbols for the Same CHSH Correlators",
       "work_url": "https://constraintsystemsinstitute.org/papers/eight-or-eleven-symbols-for-the-same-chsh-correlators/",

@@ -2776,5 +2776,35 @@
     "url": "/papers/non-degenerate-construction-and-the-kernel-of-admissibility-10-5281-zenodo-19324199/",
     "work_doi": "10.5281/zenodo.19324199",
     "title": "Non-Degenerate Construction and the Kernel of Admissibility: An Exhaustion Theorem for Standing, Reference, and Irreversibility"
+  },
+  "10.5281/zenodo.25760318": {
+    "url": "/papers/i3322-bell-inequality-local-dimension-eight/",
+    "work_doi": "10.5281/zenodo.25760318",
+    "title": "The maximum of the I3322 Bell inequality in local dimension eight"
+  },
+  "10.5281/zenodo.25760319": {
+    "url": "/papers/i3322-bell-inequality-local-dimension-eight/",
+    "work_doi": "10.5281/zenodo.25760318",
+    "title": "The maximum of the I3322 Bell inequality in local dimension eight"
+  },
+  "10.5281/zenodo.25762842": {
+    "url": "/papers/i3322-bell-inequality-local-dimension-nine/",
+    "work_doi": "10.5281/zenodo.25762842",
+    "title": "The maximum of the I3322 Bell inequality in local dimension nine"
+  },
+  "10.5281/zenodo.25762843": {
+    "url": "/papers/i3322-bell-inequality-local-dimension-nine/",
+    "work_doi": "10.5281/zenodo.25762842",
+    "title": "The maximum of the I3322 Bell inequality in local dimension nine"
+  },
+  "10.5281/zenodo.25768837": {
+    "url": "/papers/i3322-bell-inequality-local-dimension-ten/",
+    "work_doi": "10.5281/zenodo.25768837",
+    "title": "The maximum of the I3322 Bell inequality in local dimension ten"
+  },
+  "10.5281/zenodo.25768838": {
+    "url": "/papers/i3322-bell-inequality-local-dimension-ten/",
+    "work_doi": "10.5281/zenodo.25768837",
+    "title": "The maximum of the I3322 Bell inequality in local dimension ten"
   }
 }

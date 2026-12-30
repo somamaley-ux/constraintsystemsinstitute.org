@@ -12538,6 +12538,147 @@
     ]
   },
   {
+    "work_id": "csi:work:i3322-bell-inequality-local-dimension-ten",
+    "title": "The maximum of the I3322 Bell inequality in local dimension ten",
+    "doi": "10.5281/zenodo.25768837",
+    "doi_url": "https://doi.org/10.5281/zenodo.25768837",
+    "url": "https://constraintsystemsinstitute.org/papers/i3322-bell-inequality-local-dimension-ten/",
+    "slug": "i3322-bell-inequality-local-dimension-ten",
+    "date": "2026-12-29",
+    "updated_date": "2026-12-29",
+    "scholar_date": "2026/12/29",
+    "context": "Quantum foundations",
+    "description": "Gives an exact computer-assisted proof that the I3322 maximum is 1/4 through local dimension ten, for arbitrary complex bipartite states and binary measurement effects. Together with the known dimension-twelve witness, this narrows the first dimension with a strict excess to eleven or twelve.",
+    "keywords": "I3322, Bell inequalities, quantum nonlocality, dimension witnesses, Schmidt number, Jordan decomposition, Stein equation, computer-assisted proof, exact verification",
+    "subjects": [
+      "Quantum foundations",
+      "Measurement and entanglement",
+      "AASC Extensions of Frontier Research"
+    ],
+    "research_groups": [
+      "i3322-dimension-threshold"
+    ],
+    "repository_layout": "current-paper-with-collapsed-history",
+    "zenodo_record": "https://zenodo.org/records/25768838",
+    "preferred_edition": {
+      "doi": "10.5281/zenodo.25768838",
+      "publisher_publication_date": "2026-12-29",
+      "publication_status": "published_on_zenodo",
+      "publisher_url": "https://zenodo.org/records/25768838",
+      "pdf_url": "https://zenodo.org/api/records/25768838/files/The%20maximum%20of%20the%20I3322%20Bell%20inequality%20in%20local%20dimension%20ten.pdf/content",
+      "pages": 21,
+      "sha256": "045a7af8c14782568474831919d438957ae0127a564683b794aaa1dac7a590f3"
+    },
+    "reading_edition_label": "Current published edition",
+    "publication_records": [
+      {
+        "title": "The maximum of the I3322 Bell inequality in local dimension ten",
+        "concept_doi": "10.5281/zenodo.25768837",
+        "exact_release_doi": "10.5281/zenodo.25768838",
+        "publisher_url": "https://zenodo.org/records/25768838",
+        "publisher_publication_date": "2026-12-29",
+        "metadata_url": "https://zenodo.org/api/records/25768838",
+        "edition_role": "publisher_record",
+        "sha256": "045a7af8c14782568474831919d438957ae0127a564683b794aaa1dac7a590f3",
+        "applies_to_edition_sha256": "045a7af8c14782568474831919d438957ae0127a564683b794aaa1dac7a590f3"
+      }
+    ]
+  },
+  {
+    "work_id": "csi:work:i3322-bell-inequality-local-dimension-nine",
+    "title": "The maximum of the I3322 Bell inequality in local dimension nine",
+    "doi": "10.5281/zenodo.25762842",
+    "doi_url": "https://doi.org/10.5281/zenodo.25762842",
+    "url": "https://constraintsystemsinstitute.org/papers/i3322-bell-inequality-local-dimension-nine/",
+    "slug": "i3322-bell-inequality-local-dimension-nine",
+    "date": "2026-12-29",
+    "updated_date": "2026-12-29",
+    "scholar_date": "2026/12/29",
+    "context": "Quantum foundations",
+    "description": "Gives an exact computer-assisted proof that the I3322 maximum is 1/4 through local dimension nine, including arbitrary complex mixed states and binary measurement effects. The first dimension with a strict excess is narrowed to ten through twelve.",
+    "keywords": "I3322, Bell inequalities, quantum nonlocality, dimension witnesses, Schmidt number, Jordan decomposition, Stein equation, computer-assisted proof, exact verification",
+    "subjects": [
+      "Quantum foundations",
+      "Measurement and entanglement",
+      "AASC Extensions of Frontier Research"
+    ],
+    "research_groups": [
+      "i3322-dimension-threshold"
+    ],
+    "repository_layout": "current-paper-with-collapsed-history",
+    "zenodo_record": "https://zenodo.org/records/25762843",
+    "preferred_edition": {
+      "doi": "10.5281/zenodo.25762843",
+      "publisher_publication_date": "2026-12-29",
+      "publication_status": "published_on_zenodo",
+      "publisher_url": "https://zenodo.org/records/25762843",
+      "pdf_url": "https://zenodo.org/api/records/25762843/files/The%20maximum%20of%20the%20I3322%20Bell%20inequality%20in%20local%20dimension%20nine.pdf/content",
+      "pages": 31,
+      "sha256": "24f1b5d6343bb4843399b283660843916105662239addc55222e21c31eaf9f2e"
+    },
+    "reading_edition_label": "Current published edition",
+    "publication_records": [
+      {
+        "title": "The maximum of the I3322 Bell inequality in local dimension nine",
+        "concept_doi": "10.5281/zenodo.25762842",
+        "exact_release_doi": "10.5281/zenodo.25762843",
+        "publisher_url": "https://zenodo.org/records/25762843",
+        "publisher_publication_date": "2026-12-29",
+        "metadata_url": "https://zenodo.org/api/records/25762843",
+        "edition_role": "publisher_record",
+        "sha256": "24f1b5d6343bb4843399b283660843916105662239addc55222e21c31eaf9f2e",
+        "applies_to_edition_sha256": "24f1b5d6343bb4843399b283660843916105662239addc55222e21c31eaf9f2e"
+      }
+    ]
+  },
+  {
+    "work_id": "csi:work:i3322-bell-inequality-local-dimension-eight",
+    "title": "The maximum of the I3322 Bell inequality in local dimension eight",
+    "doi": "10.5281/zenodo.25760318",
+    "doi_url": "https://doi.org/10.5281/zenodo.25760318",
+    "url": "https://constraintsystemsinstitute.org/papers/i3322-bell-inequality-local-dimension-eight/",
+    "slug": "i3322-bell-inequality-local-dimension-eight",
+    "date": "2026-12-29",
+    "updated_date": "2026-12-29",
+    "scholar_date": "2026/12/29",
+    "context": "Quantum foundations",
+    "description": "Gives an exact computer-assisted proof that the I3322 maximum is 1/4 through local dimension eight, for arbitrary complex bipartite states and binary measurement effects. The result narrows the first dimension with a strict excess to nine through twelve.",
+    "keywords": "I3322, Bell inequalities, quantum nonlocality, dimension witnesses, Schmidt number, Jordan decomposition, Stein equation, computer-assisted proof, exact verification",
+    "subjects": [
+      "Quantum foundations",
+      "Measurement and entanglement",
+      "AASC Extensions of Frontier Research"
+    ],
+    "research_groups": [
+      "i3322-dimension-threshold"
+    ],
+    "repository_layout": "current-paper-with-collapsed-history",
+    "zenodo_record": "https://zenodo.org/records/25760319",
+    "preferred_edition": {
+      "doi": "10.5281/zenodo.25760319",
+      "publisher_publication_date": "2026-12-29",
+      "publication_status": "published_on_zenodo",
+      "publisher_url": "https://zenodo.org/records/25760319",
+      "pdf_url": "https://zenodo.org/api/records/25760319/files/The%20maximum%20of%20the%20I3322%20Bell%20inequality%20in%20local%20dimension%20eight.pdf/content",
+      "pages": 24,
+      "sha256": "25f35e035c133e0d1495df54a36488d0fcc094afc68e6de327fdb5581253045e"
+    },
+    "reading_edition_label": "Current published edition",
+    "publication_records": [
+      {
+        "title": "The maximum of the I3322 Bell inequality in local dimension eight",
+        "concept_doi": "10.5281/zenodo.25760318",
+        "exact_release_doi": "10.5281/zenodo.25760319",
+        "publisher_url": "https://zenodo.org/records/25760319",
+        "publisher_publication_date": "2026-12-29",
+        "metadata_url": "https://zenodo.org/api/records/25760319",
+        "edition_role": "publisher_record",
+        "sha256": "25f35e035c133e0d1495df54a36488d0fcc094afc68e6de327fdb5581253045e",
+        "applies_to_edition_sha256": "25f35e035c133e0d1495df54a36488d0fcc094afc68e6de327fdb5581253045e"
+      }
+    ]
+  },
+  {
     "work_id": "csi:work:i3322-bell-inequality-local-dimension-seven",
     "title": "The maximum of the I3322 Bell inequality in local dimension seven",
     "doi": "10.5281/zenodo.25754474",
@@ -12552,9 +12693,12 @@
     "keywords": "I3322, Bell inequalities, quantum nonlocality, dimension witnesses, Schmidt number, Jordan decomposition, Stein equation, computer-assisted proof, exact verification",
     "subjects": [
       "Quantum foundations",
-      "Measurement and entanglement"
+      "Measurement and entanglement",
+      "AASC Extensions of Frontier Research"
     ],
-    "research_groups": [],
+    "research_groups": [
+      "i3322-dimension-threshold"
+    ],
     "repository_layout": "current-paper-with-collapsed-history",
     "zenodo_record": "https://zenodo.org/records/25754475",
     "preferred_edition": {
@@ -12596,9 +12740,12 @@
     "keywords": "I3322, Bell inequalities, quantum nonlocality, dimension witnesses, Schmidt number, Jordan decomposition, finite-dimensional quantum correlations, computer-assisted proof, exact verification",
     "subjects": [
       "Quantum foundations",
-      "Measurement and entanglement"
+      "Measurement and entanglement",
+      "AASC Extensions of Frontier Research"
     ],
-    "research_groups": [],
+    "research_groups": [
+      "i3322-dimension-threshold"
+    ],
     "repository_layout": "current-paper-with-collapsed-history",
     "zenodo_record": "https://zenodo.org/records/25749657",
     "preferred_edition": {
